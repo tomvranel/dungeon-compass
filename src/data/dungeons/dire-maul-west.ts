@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Dire Maul: West",
   abbr: "DM West",
   isNew: false,
+  classicSources: true,
   complex: { slug: "dire-maul", name: "Dire Maul", wing: "West (Capital Gardens)" },
   levels: { min: 56, max: 60 },
   zone: "Feralas",

@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Scholomance",
   abbr: "Scholo",
   isNew: false,
+  classicSources: true,
   levels: { min: 58, max: 60 },
   zone: "Western Plaguelands",
   continent: "Eastern Kingdoms",

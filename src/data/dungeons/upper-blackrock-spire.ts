@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Upper Blackrock Spire",
   abbr: "UBRS",
   isNew: false,
+  classicSources: true,
   complex: { slug: "blackrock-spire", name: "Blackrock Spire", wing: "Upper" },
   levels: { min: 59, max: 60 },
   zone: "Blackrock Mountain",

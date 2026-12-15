@@ -37,6 +37,8 @@ export interface Dungeon {
   abbr: string;
   /** True if the dungeon is brand new in WoW: Forever (not in original Classic). */
   isNew: boolean;
+  /** True when the guide is built from Classic-era sources because the dungeon wasn't open in the Forever beta. */
+  classicSources?: boolean;
   /** Set when the dungeon is one wing of a bigger complex. */
   complex?: { slug: string; name: string; wing: string };
   levels: {

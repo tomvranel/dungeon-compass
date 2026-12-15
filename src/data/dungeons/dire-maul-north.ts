@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Dire Maul: North",
   abbr: "DM North",
   isNew: false,
+  classicSources: true,
   complex: { slug: "dire-maul", name: "Dire Maul", wing: "North (Gordok Commons)" },
   levels: { min: 56, max: 60 },
   zone: "Feralas",

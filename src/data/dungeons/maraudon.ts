@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Maraudon",
   abbr: "Mara",
   isNew: false,
+  classicSources: true,
   levels: { min: 46, max: 55, bosses: "47-50+" },
   zone: "Desolace",
   continent: "Kalimdor",

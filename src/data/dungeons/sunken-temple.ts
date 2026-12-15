@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Sunken Temple",
   abbr: "ST",
   isNew: false,
+  classicSources: true,
   levels: { min: 50, max: 60, bosses: "50-55" },
   zone: "Swamp of Sorrows",
   continent: "Eastern Kingdoms",

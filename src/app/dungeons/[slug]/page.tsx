@@ -23,6 +23,7 @@ import {
   ExternalLink,
   ChevronRight,
   Lightbulb,
+  Info,
   type LucideIcon,
 } from "lucide-react";
 import { getAllDungeons, getDungeon, getWings, questCount, questFactionMap } from "@/lib/dungeons";
@@ -227,6 +228,16 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_15rem]">
         <div className="min-w-0">
           <Section id="overview" title="Overview">
+            {d.classicSources && (
+              <div className="card mb-4 flex gap-3 border-arcane/30 bg-arcane/[0.06] p-4 text-sm leading-relaxed text-parch-2">
+                <Info className="mt-0.5 h-4 w-4 shrink-0 text-arcane" aria-hidden />
+                <p>
+                  <span className="font-semibold text-parch">Built from Classic-era guides.</span> {d.name} wasn’t open
+                  in the WoW: Forever beta, so this guide follows guides written for original Classic. Expect some
+                  differences in Forever, and treat anything marked Classic tip as unconfirmed.
+                </p>
+              </div>
+            )}
             <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr]">
               <div className="card p-5">
                 <p className="kicker mb-3">What to know</p>

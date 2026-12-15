@@ -57,6 +57,8 @@ export default function AboutPage() {
       <p className="mt-4 text-sm text-dim">
         Shortcuts and tips marked <span className="rounded border border-edge-2 px-1 text-xs">Classic tip</span> come
         from the original 2004 version of a dungeon. They usually still work, but haven’t been confirmed in Forever yet.
+        The guides for Zul’Farrak and the dungeons after it are built from Classic-era guides, because those dungeons
+        weren’t open in the Forever beta. Each of those guides says so at the top.
       </p>
 
       <h2 className="section-title mt-12">Spotted a mistake?</h2>

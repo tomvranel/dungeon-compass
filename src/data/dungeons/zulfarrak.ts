@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Zul'Farrak",
   abbr: "ZF",
   isNew: false,
+  classicSources: true,
   levels: { min: 44, max: 54, bosses: "46-48" },
   zone: "Tanaris",
   continent: "Kalimdor",

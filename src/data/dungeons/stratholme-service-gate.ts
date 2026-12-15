@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Stratholme: Service Gate",
   abbr: "Strat UD",
   isNew: false,
+  classicSources: true,
   complex: { slug: "stratholme", name: "Stratholme", wing: "Service Gate (Undead side)" },
   levels: { min: 58, max: 60 },
   zone: "Eastern Plaguelands",

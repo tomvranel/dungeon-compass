@@ -5,6 +5,7 @@ const dungeon: Dungeon = {
   name: "Blackrock Depths",
   abbr: "BRD",
   isNew: false,
+  classicSources: true,
   levels: { min: 52, max: 60 },
   zone: "Blackrock Mountain",
   continent: "Eastern Kingdoms",
