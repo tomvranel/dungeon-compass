@@ -244,14 +244,6 @@ const dungeon: Dungeon = {
         { text: "Kill Scarabs for 5 Uncracked Scarab Shells", quest: "Scarab Shells" },
         { text: "Loot 20 Troll Temper from elite trolls as you go", quest: "Troll Temper" },
       ],
-      shortcuts: [
-        {
-          kind: "skip",
-          text: "Short on time? Skip the left turn and go straight for the pyramid. Theka, Antu'sul and Zum'rah aren't needed for the stairs event or the Chief.",
-          toStep: "s6",
-          fromClassic: true,
-        },
-      ],
     },
     {
       id: "s3",
@@ -334,7 +326,7 @@ const dungeon: Dungeon = {
       title: "Gahz'rilla's courtyard",
       kind: "boss",
       text:
-        "Next, make your way to the courtyard with the big pool. Hydromancer Velratha stands just around the corner from the archway into the courtyard, so it's easy to pull her early with extra trash. Step in slowly. The rare Dustwraith may also be near the pool.",
+        "Next, make your way to the courtyard with the big pool. Hydromancer Velratha is tucked around a corner near the entrance, so it's easy to pull her early along with the trash around her. Step in slowly. The rare Dustwraith may also be near the pool.",
       bossIds: ["hydromancer-velratha", "dustwraith"],
       objectives: [
         { text: "Loot the Tiara of the Deep from Hydromancer Velratha", quest: "Tiara of the Deep" },
@@ -390,11 +382,11 @@ const dungeon: Dungeon = {
           counter: "Line-of-sight (LoS) pull him: hide behind a corner so he has to walk to you.",
         },
       ],
-      adds: "A few regular troll adds that you can crowd-control (CC) or kill first.",
+      adds: "A few of the usual trash mobs come with him. Crowd-control (CC) them or kill them right away.",
       strategy: [
-        "Pull him with line of sight to a safe spot. The hilltop by the door works well.",
+        "Line-of-sight pull him to a safe spot away from other packs. The top of the hill near the door works well.",
         "CC or kill his adds.",
-        "Then tank him and burn him down.",
+        "Then tank him and burn him down. There's nothing else to watch for.",
       ],
     },
     {
@@ -457,9 +449,9 @@ const dungeon: Dungeon = {
         },
       ],
       strategy: [
-        "Kill him quickly. The tank builds as much threat as possible.",
+        "The tank builds as much threat as possible so the DPS can go all out.",
         "Have a stun ready as he nears 30% health.",
-        "If he transforms, physical and shadow damage stop working for 30 seconds. Everyone else keeps going while the tank holds him.",
+        "If he transforms anyway, physical and shadow damage do nothing for 30 seconds and the tank can lose threat. Watch your threat until it ends.",
       ],
     },
     {
@@ -546,7 +538,6 @@ const dungeon: Dungeon = {
       id: "nekrum-gutchewer",
       name: "Nekrum Gutchewer",
       npcId: 7796,
-      creatureType: "Humanoid (troll)",
       kind: "event",
       location: "Bottom of the pyramid stairs, next to Shadowpriest Sezz'ziz",
       trigger: "Arrives with Sezz'ziz as the last wave of the stairs event.",
@@ -575,7 +566,7 @@ const dungeon: Dungeon = {
       ],
       roles: {
         tank: "Grab as many of them as you can and leave Bly for last.",
-        healer: "Lots of group damage at the start. It eases off once the first two are down.",
+        healer: "Expect damage on several people early on. It eases off once Murta and Oro are down.",
       },
     },
     {
@@ -618,7 +609,7 @@ const dungeon: Dungeon = {
       name: "Hydromancer Velratha",
       creatureType: "Humanoid (troll)",
       kind: "boss",
-      location: "The courtyard with Gahz'rilla's pool, just around the corner from its archway",
+      location: "The courtyard with Gahz'rilla's pool, tucked around a corner near the entrance",
       summary: "A water caster with totems who is easy to pull by accident along with the trash around her.",
       abilities: [
         {
@@ -638,7 +629,6 @@ const dungeon: Dungeon = {
       id: "gahzrilla",
       name: "Gahz'rilla",
       level: "46 Elite",
-      creatureType: "Beast (hydra)",
       kind: "event",
       location: "Rises from the big pool in the courtyard",
       trigger: "Ring the gong at his pool with the Mallet of Zul'Farrak.",
@@ -755,7 +745,7 @@ const dungeon: Dungeon = {
     },
     {
       role: "tank",
-      text: "Line-of-sight pull Zerillis around a corner, or he'll stand back and shoot at you.",
+      text: "Line-of-sight pull Zerillis around a corner. If he can see you from a distance, he stays back and uses only ranged attacks.",
     },
     {
       role: "healer",

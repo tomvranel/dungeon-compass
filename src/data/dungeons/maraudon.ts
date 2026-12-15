@@ -24,7 +24,7 @@ const dungeon: Dungeon = {
     "It's enormous. A full clear takes a couple of hours, so set aside the time.",
   ],
   legacy: { challenge: "Master Spelunker", requirement: "Kill Princess Theradras." },
-  tags: ["key", "shortcut", "jump", "swim", "optional-bosses", "rare-spawn", "long", "dangerous-approach"],
+  tags: ["key", "item-required", "event", "shortcut", "jump", "swim", "optional-bosses", "rare-spawn", "long", "multi-wing", "dangerous-approach"],
 
   gettingThere: {
     entrance: {
@@ -173,7 +173,6 @@ const dungeon: Dungeon = {
       shareable: true,
       objectives: ["Take An'she's Radiance from the Shard of Pure Light behind Landslide"],
       turnIn: "Olana Brighthoof",
-      notes: "A new quest in WoW: Forever.",
     },
     {
       id: 7068,
@@ -283,7 +282,6 @@ const dungeon: Dungeon = {
         "Take it back and use it to put out Woodwyrd's burning body, the big Ancient next to him",
       ],
       turnIn: "Woodwyrd",
-      notes: "A new quest in WoW: Forever.",
     },
     {
       id: 7066,
@@ -314,7 +312,7 @@ const dungeon: Dungeon = {
       title: "Outer caves and the fork",
       kind: "travel",
       text:
-        "Follow the tunnels down past elite elementals until the path splits by two statues. Right, with orange crystals, leads to the orange portal. Left, with purple crystals, leads to the purple portal. The middle path leads to the Scepter teleport room. On a first run, go right.",
+        "Follow the tunnels down past level 40+ elites until the path splits by two statues. Right, with orange crystals, leads to the orange portal. Left, with purple crystals, leads to the purple portal. The middle path leads to the Scepter teleport room. On a first run, go right.",
       objectives: [
         { text: "Accept Legends of Maraudon from Cavindra", quest: "Legends of Maraudon" },
         { text: "Collect 10 Shadowshard Fragments from Shadowshard Rumblers and Smashers", quest: "Shadowshard Fragments" },
@@ -390,8 +388,7 @@ const dungeon: Dungeon = {
       shortcuts: [
         {
           kind: "jump",
-          text: "Don't hunt for a way around. Classic groups simply jump down from here and carry on to Celebras.",
-          toStep: "s8",
+          text: "Classic groups jump down from the top of the falls to reach Celebras the Cursed.",
           fromClassic: true,
         },
       ],
@@ -415,27 +412,29 @@ const dungeon: Dungeon = {
         { text: "Talk to Celebras the Redeemed and hand in Legends of Maraudon", quest: "Legends of Maraudon" },
         { text: "Follow Celebras the Redeemed and wait for the ritual to finish", quest: "The Scepter of Celebras" },
       ],
+      shortcuts: [
+        {
+          kind: "jump",
+          text: "Past Celebras, jump down the waterfalls and land in the lake of Earth Song Falls. That's the quick way in.",
+          toStep: "s10",
+          fromClassic: true,
+        },
+      ],
     },
     {
       id: "s10",
       title: "Earth Song Falls",
       kind: "travel",
       text:
-        "Carry on past Celebras into Earth Song Falls, a huge cavern around a lake. Groups using the Scepter arrive here directly. Big earth elementals and behemoths roam the paths, so clear a safe spot before each pull.",
-      shortcuts: [
-        {
-          kind: "jump",
-          text: "Past Celebras, jump down the waterfalls into Earth Song Falls. Classic guides use this as the way in, and you land in the lake below.",
-          fromClassic: true,
-        },
-      ],
+        "Earth Song Falls is a huge cavern around a lake, and groups using the Scepter arrive here directly. Clear the paths one pack at a time. The big Primordial Behemoths here look a lot like Landslide, so check names before you pull.",
     },
     {
       id: "s11",
       title: "Landslide",
       kind: "boss",
+      optional: true,
       text:
-        "Where the path splits, turn right and climb the spiral ramp to Landslide (left leads toward the Princess). Horde: An'she's Radiance waits behind him, in the Shard of Pure Light.",
+        "Where the path splits, turn right and climb the spiral ramp to Landslide (left leads toward the Princess). He's a side trip, but Horde on An'she's Radiance need him: the quest item sits behind him in the Shard of Pure Light.",
       bossIds: ["landslide"],
       objectives: [{ text: "Take An'she's Radiance from the Shard of Pure Light behind Landslide", quest: "An'she's Radiance" }],
     },
@@ -445,7 +444,7 @@ const dungeon: Dungeon = {
       kind: "boss",
       optional: true,
       text:
-        "Tinkerer Gizlock has a chamber at the bottom of Landslide's ramp, before the Princess. If you skip him now, you can still reach him from the lake later: swim to the side of the pool opposite the Princess and follow the ramp up onto the ledge into his chamber.",
+        "Tinkerer Gizlock waits at the bottom of that same ramp and in the chamber beyond it, before you reach the Princess. If you skip him now, you can still get to him from the lake later: swim to the side of the pool opposite the Princess and follow the ramp up onto the ledge into his chamber.",
       bossIds: ["tinkerer-gizlock"],
     },
     {
@@ -459,7 +458,7 @@ const dungeon: Dungeon = {
         { text: "Kill Princess Theradras", quest: "Corruption of Earth and Seed" },
         { text: "Accept Seed of Life from Zaetar's Spirit", quest: "Seed of Life" },
       ],
-      warnings: ["Dust Field pushes you back. Keep your back away from the platform's edge, or you can be knocked off."],
+      warnings: ["Bring fear protection. Repulsive Gaze sends players running, and Dust Field hurts and pushes back anyone close to her."],
     },
     {
       id: "s14",
@@ -625,14 +624,14 @@ const dungeon: Dungeon = {
       kind: "boss",
       location: "Below Poison Falls, the last boss of the front half",
       summary:
-        "A cursed keeper who roots players, channels damage on the group and keeps adds around him. Defeat him to free Celebras the Redeemed.",
+        "A cursed keeper who roots players, damages the whole group and keeps summoning adds. Defeat him to free Celebras the Redeemed.",
       abilities: [
         {
           name: "Twisted Tranquility",
           spellId: 21793,
-          description: "A channeled spell that hurts the group while it lasts.",
+          description: "Damage that spreads across the group, so several people need healing at once.",
           danger: "medium",
-          counter: "Interrupt it. Healers, use group heals and spread your healing while it runs.",
+          counter: "Healers, use group heals and switch targets often while it lasts.",
         },
         {
           name: "Entangling Roots",
@@ -659,7 +658,7 @@ const dungeon: Dungeon = {
       id: "landslide",
       name: "Landslide",
       level: "50 Elite",
-      kind: "boss",
+      kind: "optional",
       location: "Top of the spiral ramp in Earth Song Falls, the right turn where the Princess is to the left",
       summary: "A huge, hard-hitting rock behemoth with high armor who calls in small shardling adds.",
       abilities: [
@@ -791,7 +790,6 @@ const dungeon: Dungeon = {
   dangers: [
     {
       name: "Shadowshard Rumbler and Shadowshard Smasher",
-      npcId: 11777,
       where: "The outer caves, before the portals",
       threat: "Elite elementals you have to pass to reach any portal.",
       counter: "Pull them one at a time. They also drop the Shadowshard Fragments for your quest.",
@@ -884,11 +882,6 @@ const dungeon: Dungeon = {
     {
       role: "dps",
       text: "Stand behind Tinkerer Gizlock in melee range, even as a ranged player. From there he can't shoot or flame you.",
-    },
-    {
-      role: "all",
-      text: "Past Celebras, the quick way into Earth Song Falls is to jump down the waterfalls into the lake.",
-      fromClassic: true,
     },
   ],
 

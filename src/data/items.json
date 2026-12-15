@@ -626,6 +626,19 @@
   "icon": "inv_misc_leatherscrap_08",
   "ilvl": 40
  },
+ "4411": {
+  "name": "Schematic: Flame Deflector",
+  "quality": 2,
+  "icon": "inv_scroll_03",
+  "ilvl": 25,
+  "reqLevel": 15
+ },
+ "4413": {
+  "name": "Schematic: Discombobulator Ray",
+  "quality": 2,
+  "icon": "inv_scroll_06",
+  "ilvl": 32
+ },
  "4438": {
   "name": "Pugilist Bracers",
   "quality": 3,
@@ -1270,6 +1283,13 @@
   "type": "Mail",
   "bind": "BoP"
  },
+ "6672": {
+  "name": "Schematic: Flash Bomb",
+  "quality": 2,
+  "icon": "inv_scroll_06",
+  "ilvl": 37,
+  "reqLevel": 27
+ },
  "6679": {
   "name": "Armor Piercer",
   "quality": 2,
@@ -1437,6 +1457,13 @@
   "ilvl": 1,
   "bind": "Quest"
  },
+ "6893": {
+  "name": "Workshop Key",
+  "quality": 1,
+  "icon": "inv_misc_key_06",
+  "ilvl": 1,
+  "bind": "BoP"
+ },
  "6898": {
   "name": "Orb of Soran'ruk",
   "quality": 3,
@@ -1569,6 +1596,15 @@
   "icon": "inv_misc_key_01",
   "ilvl": 1,
   "bind": "BoP"
+ },
+ "7192": {
+  "name": "Schematic: Goblin Rocket Boots",
+  "quality": 2,
+  "icon": "inv_scroll_03",
+  "ilvl": 26,
+  "slot": "Feet",
+  "type": "Cloth",
+  "bind": "BoE"
  },
  "7230": {
   "name": "Smite's Mighty Hammer",
@@ -2043,6 +2079,13 @@
   "ilvl": 42,
   "reqLevel": 32
  },
+ "9173": {
+  "name": "Goblin Transponder",
+  "quality": 1,
+  "icon": "inv_battery_01",
+  "ilvl": 1,
+  "bind": "Quest"
+ },
  "9214": {
   "name": "Grimoire of Inferno",
   "quality": 2,
@@ -2055,6 +2098,20 @@
   "name": "Mallet of Zul'Farrak",
   "quality": 2,
   "icon": "inv_hammer_19",
+  "ilvl": 1,
+  "bind": "BoP"
+ },
+ "9299": {
+  "name": "Thermaplugg's Safe Combination",
+  "quality": 1,
+  "icon": "inv_misc_note_05",
+  "ilvl": 1,
+  "bind": "Quest"
+ },
+ "9363": {
+  "name": "Sparklematic-Wrapped Box",
+  "quality": 1,
+  "icon": "inv_misc_gift_01",
   "ilvl": 1,
   "bind": "BoP"
  },
@@ -2415,6 +2472,156 @@
   "type": "Plate",
   "bind": "BoE"
  },
+ "9445": {
+  "name": "Grubbis Paws",
+  "quality": 3,
+  "icon": "inv_gauntlets_17",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Hands",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "9446": {
+  "name": "Electrocutioner Leg",
+  "quality": 3,
+  "icon": "inv_sword_30",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Main Hand",
+  "type": "Sword",
+  "bind": "BoP"
+ },
+ "9447": {
+  "name": "Electrocutioner Lagnut",
+  "quality": 3,
+  "icon": "inv_misc_gear_04",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "9448": {
+  "name": "Spidertank Oilrag",
+  "quality": 3,
+  "icon": "inv_misc_bandage_09",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Wrist",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "9449": {
+  "name": "Manual Crowd Pummeler",
+  "quality": 3,
+  "icon": "inv_mace_14",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Two-Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "9450": {
+  "name": "Gnomebot Operating Boots",
+  "quality": 3,
+  "icon": "inv_boots_03",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Feet",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "9452": {
+  "name": "Hydrocane",
+  "quality": 3,
+  "icon": "inv_staff_15",
+  "ilvl": 32,
+  "reqLevel": 27,
+  "slot": "Two-Hand",
+  "type": "Staff",
+  "bind": "BoP"
+ },
+ "9453": {
+  "name": "Toxic Revenger",
+  "quality": 3,
+  "icon": "inv_weapon_shortblade_02",
+  "ilvl": 32,
+  "reqLevel": 27,
+  "slot": "One-Hand",
+  "type": "Dagger",
+  "bind": "BoP"
+ },
+ "9454": {
+  "name": "Acidic Walkers",
+  "quality": 3,
+  "icon": "inv_boots_05",
+  "ilvl": 32,
+  "reqLevel": 27,
+  "slot": "Feet",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "9455": {
+  "name": "Emissary Cuffs",
+  "quality": 3,
+  "icon": "inv_bracer_09",
+  "ilvl": 35,
+  "reqLevel": 30,
+  "slot": "Wrist",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "9456": {
+  "name": "Glass Shooter",
+  "quality": 3,
+  "icon": "inv_weapon_rifle_02",
+  "ilvl": 35,
+  "reqLevel": 30,
+  "slot": "Ranged",
+  "type": "Gun",
+  "bind": "BoP"
+ },
+ "9457": {
+  "name": "Royal Diplomatic Scepter",
+  "quality": 3,
+  "icon": "inv_mace_08",
+  "ilvl": 35,
+  "reqLevel": 30,
+  "slot": "Main Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "9458": {
+  "name": "Thermaplugg's Central Core",
+  "quality": 3,
+  "icon": "inv_shield_10",
+  "ilvl": 36,
+  "reqLevel": 31,
+  "slot": "Off Hand",
+  "type": "Shield",
+  "bind": "BoP"
+ },
+ "9459": {
+  "name": "Thermaplugg's Left Arm",
+  "quality": 3,
+  "icon": "inv_axe_03",
+  "ilvl": 36,
+  "reqLevel": 31,
+  "slot": "Two-Hand",
+  "type": "Axe",
+  "bind": "BoP"
+ },
+ "9461": {
+  "name": "Charged Gear",
+  "quality": 3,
+  "icon": "inv_misc_gear_01",
+  "ilvl": 36,
+  "reqLevel": 31,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
  "9465": {
   "name": "Digmaster 5000",
   "quality": 3,
@@ -2543,6 +2750,116 @@
   "reqLevel": 42,
   "slot": "Two-Hand",
   "type": "Staff",
+  "bind": "BoE"
+ },
+ "9485": {
+  "name": "Vibroblade",
+  "quality": 3,
+  "icon": "inv_axe_14",
+  "ilvl": 30,
+  "reqLevel": 25,
+  "slot": "One-Hand",
+  "type": "Axe",
+  "bind": "BoE"
+ },
+ "9486": {
+  "name": "Supercharger Battle Axe",
+  "quality": 3,
+  "icon": "inv_axe_21",
+  "ilvl": 28,
+  "reqLevel": 23,
+  "slot": "Two-Hand",
+  "type": "Axe",
+  "bind": "BoE"
+ },
+ "9487": {
+  "name": "Hi-Tech Supergun",
+  "quality": 3,
+  "icon": "inv_weapon_rifle_06",
+  "ilvl": 29,
+  "reqLevel": 24,
+  "slot": "Ranged",
+  "type": "Gun",
+  "bind": "BoE"
+ },
+ "9488": {
+  "name": "Oscillating Power Hammer",
+  "quality": 3,
+  "icon": "inv_hammer_08",
+  "ilvl": 28,
+  "reqLevel": 23,
+  "slot": "One-Hand",
+  "type": "Mace",
+  "bind": "BoE"
+ },
+ "9489": {
+  "name": "Gyromatic Icemaker",
+  "quality": 3,
+  "icon": "inv_wand_05",
+  "ilvl": 31,
+  "reqLevel": 26,
+  "slot": "Ranged",
+  "type": "Wand",
+  "bind": "BoP"
+ },
+ "9490": {
+  "name": "Gizmotron Megachopper",
+  "quality": 3,
+  "icon": "inv_sword_37",
+  "ilvl": 29,
+  "reqLevel": 24,
+  "slot": "Two-Hand",
+  "type": "Sword",
+  "bind": "BoE"
+ },
+ "9491": {
+  "name": "Hotshot Pilot's Gloves",
+  "quality": 3,
+  "icon": "inv_gauntlets_16",
+  "ilvl": 32,
+  "reqLevel": 27,
+  "slot": "Hands",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
+ "9492": {
+  "name": "Electromagnetic Gigaflux Reactivator",
+  "quality": 3,
+  "icon": "inv_gizmo_01",
+  "ilvl": 36,
+  "reqLevel": 31,
+  "slot": "Head",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "9508": {
+  "name": "Mechbuilder's Overalls",
+  "quality": 3,
+  "icon": "inv_shirt_14",
+  "ilvl": 31,
+  "reqLevel": 26,
+  "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
+ "9509": {
+  "name": "Petrolspill Leggings",
+  "quality": 3,
+  "icon": "inv_pants_08",
+  "ilvl": 30,
+  "reqLevel": 25,
+  "slot": "Legs",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "9510": {
+  "name": "Caverndeep Trudgers",
+  "quality": 3,
+  "icon": "inv_boots_01",
+  "ilvl": 32,
+  "reqLevel": 27,
+  "slot": "Feet",
+  "type": "Mail",
   "bind": "BoE"
  },
  "9511": {
@@ -3601,6 +3918,13 @@
   "type": "",
   "bind": "BoP"
  },
+ "12368": {
+  "name": "Dawn's Gambit",
+  "quality": 1,
+  "icon": "inv_box_03",
+  "ilvl": 1,
+  "bind": "Quest"
+ },
  "12462": {
   "name": "Embrace of the Wind Serpent",
   "quality": 4,
@@ -4610,6 +4934,26 @@
   "type": "Axe",
   "bind": "BoP"
  },
+ "13314": {
+  "name": "Alanna's Embrace",
+  "quality": 4,
+  "icon": "inv_chest_cloth_12",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "13398": {
+  "name": "Boots of the Shrieker",
+  "quality": 3,
+  "icon": "inv_boots_08",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Feet",
+  "type": "Leather",
+  "bind": "BoP"
+ },
  "13494": {
   "name": "Recipe: Greater Fire Protection Potion",
   "quality": 2,
@@ -4625,6 +4969,14 @@
   "reqLevel": 55,
   "slot": "Legs",
   "type": "Plate",
+  "bind": "BoP"
+ },
+ "13501": {
+  "name": "Recipe: Major Mana Potion",
+  "quality": 2,
+  "icon": "inv_scroll_06",
+  "ilvl": 59,
+  "reqLevel": 49,
   "bind": "BoP"
  },
  "13502": {
@@ -4644,12 +4996,197 @@
   "ilvl": 60,
   "reqLevel": 50
  },
+ "13521": {
+  "name": "Recipe: Flask of Supreme Power",
+  "quality": 2,
+  "icon": "inv_scroll_06",
+  "ilvl": 60,
+  "reqLevel": 50
+ },
  "13522": {
   "name": "Recipe: Flask of Chromatic Resistance",
   "quality": 2,
   "icon": "inv_scroll_06",
   "ilvl": 60,
   "reqLevel": 50
+ },
+ "13523": {
+  "name": "Blood of Innocents",
+  "quality": 1,
+  "icon": "inv_potion_24",
+  "ilvl": 1,
+  "bind": "BoP"
+ },
+ "13704": {
+  "name": "Skeleton Key",
+  "quality": 1,
+  "icon": "inv_misc_key_11",
+  "ilvl": 1,
+  "bind": "Quest"
+ },
+ "13752": {
+  "name": "Soulbound Keepsake",
+  "quality": 1,
+  "icon": "inv_misc_book_04",
+  "ilvl": 1,
+  "bind": "Quest"
+ },
+ "13873": {
+  "name": "Viewing Room Key",
+  "quality": 1,
+  "icon": "inv_misc_key_14",
+  "ilvl": 1,
+  "bind": "BoP"
+ },
+ "13937": {
+  "name": "Headmaster's Charge",
+  "quality": 4,
+  "icon": "inv_jewelry_talisman_12",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Two-Hand",
+  "type": "Staff",
+  "bind": "BoP"
+ },
+ "13938": {
+  "name": "Bonecreeper Stylus",
+  "quality": 3,
+  "icon": "inv_misc_bone_taurenskull_01",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Ranged",
+  "type": "Wand",
+  "bind": "BoP"
+ },
+ "13944": {
+  "name": "Tombstone Breastplate",
+  "quality": 3,
+  "icon": "inv_chest_chain_17",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Chest",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "13951": {
+  "name": "Vigorsteel Vambraces",
+  "quality": 3,
+  "icon": "inv_bracer_18",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Wrist",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "13952": {
+  "name": "Iceblade Hacker",
+  "quality": 3,
+  "icon": "inv_axe_03",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Main Hand",
+  "type": "Axe",
+  "bind": "BoP"
+ },
+ "13953": {
+  "name": "Silent Fang",
+  "quality": 3,
+  "icon": "inv_sword_41",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Main Hand",
+  "type": "Sword",
+  "bind": "BoP"
+ },
+ "13955": {
+  "name": "Stoneform Shoulders",
+  "quality": 3,
+  "icon": "inv_shoulder_25",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Shoulder",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "13956": {
+  "name": "Clutch of Andros",
+  "quality": 3,
+  "icon": "inv_belt_12",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Waist",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "13957": {
+  "name": "Gargoyle Slashers",
+  "quality": 3,
+  "icon": "inv_gauntlets_09",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Hands",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "13960": {
+  "name": "Heart of the Fiend",
+  "quality": 3,
+  "icon": "inv_misc_orb_03",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Neck",
+  "type": "",
+  "bind": "BoP"
+ },
+ "13964": {
+  "name": "Witchblade",
+  "quality": 3,
+  "icon": "inv_weapon_shortblade_25",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Main Hand",
+  "type": "Dagger",
+  "bind": "BoP"
+ },
+ "13967": {
+  "name": "Windreaver Greaves",
+  "quality": 3,
+  "icon": "inv_boots_plate_04",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Feet",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "13969": {
+  "name": "Loomguard Armbraces",
+  "quality": 3,
+  "icon": "inv_bracer_16",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Wrist",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "13983": {
+  "name": "Gravestone War Axe",
+  "quality": 3,
+  "icon": "inv_weapon_halberd_09",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Two-Hand",
+  "type": "Axe",
+  "bind": "BoP"
+ },
+ "14024": {
+  "name": "Frightalon",
+  "quality": 3,
+  "icon": "inv_weapon_shortblade_16",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "One-Hand",
+  "type": "Dagger",
+  "bind": "BoP"
  },
  "14145": {
   "name": "Cursed Felblade",
@@ -4719,6 +5256,46 @@
   "type": "Cloth",
   "bind": "BoE"
  },
+ "14340": {
+  "name": "Freezing Lich Robes",
+  "quality": 3,
+  "icon": "inv_chest_cloth_46",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14487": {
+  "name": "Bonechill Hammer",
+  "quality": 3,
+  "icon": "inv_hammer_13",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "One-Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "14502": {
+  "name": "Frostbite Girdle",
+  "quality": 3,
+  "icon": "inv_belt_10",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Waist",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "14503": {
+  "name": "Death's Clutch",
+  "quality": 3,
+  "icon": "inv_shoulder_25",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Shoulder",
+  "type": "Leather",
+  "bind": "BoP"
+ },
  "14511": {
   "name": "Pattern: Gloves of Spell Mastery",
   "quality": 4,
@@ -4739,12 +5316,132 @@
   "type": "Cloth",
   "bind": "BoP"
  },
+ "14514": {
+  "name": "Pattern: Robe of the Void",
+  "quality": 4,
+  "icon": "inv_scroll_03",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14522": {
+  "name": "Maelstrom Leggings",
+  "quality": 3,
+  "icon": "inv_pants_04",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Legs",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "14525": {
+  "name": "Boneclenched Gauntlets",
+  "quality": 3,
+  "icon": "inv_gauntlets_29",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Hands",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14528": {
+  "name": "Rattlecage Buckler",
+  "quality": 3,
+  "icon": "inv_shield_02",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Off Hand",
+  "type": "Shield",
+  "bind": "BoP"
+ },
+ "14531": {
+  "name": "Frightskull Shaft",
+  "quality": 3,
+  "icon": "inv_hammer_13",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Two-Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "14536": {
+  "name": "Bonebrace Hauberk",
+  "quality": 3,
+  "icon": "inv_chest_chain_14",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Chest",
+  "type": "Mail",
+  "bind": "BoE"
+ },
+ "14537": {
+  "name": "Corpselight Greaves",
+  "quality": 3,
+  "icon": "inv_boots_plate_09",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Feet",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14538": {
+  "name": "Deadwalker Mantle",
+  "quality": 3,
+  "icon": "inv_shoulder_02",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Shoulder",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14539": {
+  "name": "Bone Ring Helm",
+  "quality": 3,
+  "icon": "inv_helmet_14",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoP"
+ },
  "14540": {
   "name": "Taragaman the Hungerer's Heart",
   "quality": 1,
   "icon": "inv_misc_organ_01",
   "ilvl": 1,
   "bind": "Quest"
+ },
+ "14541": {
+  "name": "Barovian Family Sword",
+  "quality": 3,
+  "icon": "inv_sword_03",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Two-Hand",
+  "type": "Sword",
+  "bind": "BoP"
+ },
+ "14545": {
+  "name": "Ghostloom Leggings",
+  "quality": 3,
+  "icon": "inv_pants_11",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Legs",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "14548": {
+  "name": "Royal Cap Spaulders",
+  "quality": 3,
+  "icon": "inv_shoulder_11",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Shoulder",
+  "type": "Mail",
+  "bind": "BoP"
  },
  "14555": {
   "name": "Alcor's Sunrazor",
@@ -4775,6 +5472,226 @@
   "slot": "Neck",
   "type": "",
   "bind": "BoE"
+ },
+ "14576": {
+  "name": "Ebon Hilt of Marduk",
+  "quality": 3,
+  "icon": "inv_sword_15",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Main Hand",
+  "type": "Sword",
+  "bind": "BoP"
+ },
+ "14577": {
+  "name": "Skullsmoke Pants",
+  "quality": 3,
+  "icon": "inv_pants_08",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Legs",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14611": {
+  "name": "Bloodmail Hauberk",
+  "quality": 3,
+  "icon": "inv_chest_leather_05",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Chest",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "14612": {
+  "name": "Bloodmail Legguards",
+  "quality": 3,
+  "icon": "inv_pants_06",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Legs",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "14614": {
+  "name": "Bloodmail Belt",
+  "quality": 3,
+  "icon": "inv_belt_23",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Waist",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "14615": {
+  "name": "Bloodmail Gauntlets",
+  "quality": 3,
+  "icon": "inv_gauntlets_26",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Hands",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "14616": {
+  "name": "Bloodmail Boots",
+  "quality": 3,
+  "icon": "inv_boots_01",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Feet",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "14620": {
+  "name": "Deathbone Girdle",
+  "quality": 3,
+  "icon": "inv_belt_12",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Waist",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14621": {
+  "name": "Deathbone Sabatons",
+  "quality": 3,
+  "icon": "inv_boots_01",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Feet",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14622": {
+  "name": "Deathbone Gauntlets",
+  "quality": 3,
+  "icon": "inv_gauntlets_28",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Hands",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14623": {
+  "name": "Deathbone Legguards",
+  "quality": 3,
+  "icon": "inv_pants_04",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Legs",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14624": {
+  "name": "Deathbone Chestplate",
+  "quality": 3,
+  "icon": "inv_chest_chain_15",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Chest",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "14626": {
+  "name": "Necropile Robe",
+  "quality": 3,
+  "icon": "inv_chest_cloth_43",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14629": {
+  "name": "Necropile Cuffs",
+  "quality": 3,
+  "icon": "inv_bracer_07",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Wrist",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14631": {
+  "name": "Necropile Boots",
+  "quality": 3,
+  "icon": "inv_boots_05",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Feet",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14632": {
+  "name": "Necropile Leggings",
+  "quality": 3,
+  "icon": "inv_pants_08",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Legs",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14633": {
+  "name": "Necropile Mantle",
+  "quality": 3,
+  "icon": "inv_shoulder_02",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Shoulder",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "14636": {
+  "name": "Cadaverous Belt",
+  "quality": 3,
+  "icon": "inv_belt_16",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Waist",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "14637": {
+  "name": "Cadaverous Armor",
+  "quality": 3,
+  "icon": "inv_chest_leather_03",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Chest",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "14638": {
+  "name": "Cadaverous Leggings",
+  "quality": 3,
+  "icon": "inv_pants_07",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Legs",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "14640": {
+  "name": "Cadaverous Gloves",
+  "quality": 3,
+  "icon": "inv_gauntlets_15",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Hands",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "14641": {
+  "name": "Cadaverous Walkers",
+  "quality": 3,
+  "icon": "inv_boots_05",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Feet",
+  "type": "Leather",
+  "bind": "BoP"
  },
  "15109": {
   "name": "Staff of Soran'ruk",
@@ -4926,6 +5843,16 @@
   "type": "Leather",
   "bind": "BoE"
  },
+ "15773": {
+  "name": "Pattern: Wicked Leather Armor",
+  "quality": 2,
+  "icon": "inv_scroll_06",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Chest",
+  "type": "Leather",
+  "bind": "BoE"
+ },
  "15775": {
   "name": "Pattern: Volcanic Shoulders",
   "quality": 2,
@@ -4933,6 +5860,16 @@
   "ilvl": 61,
   "reqLevel": 56,
   "slot": "Shoulder",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "15776": {
+  "name": "Pattern: Runic Leather Armor",
+  "quality": 2,
+  "icon": "inv_scroll_06",
+  "ilvl": 61,
+  "reqLevel": 57,
+  "slot": "Chest",
   "type": "Leather",
   "bind": "BoE"
  },
@@ -4960,6 +5897,18 @@
   "icon": "inv_misc_note_01",
   "ilvl": 60
  },
+ "16254": {
+  "name": "Formula: Enchant Weapon - Lifestealing",
+  "quality": 3,
+  "icon": "inv_misc_note_01",
+  "ilvl": 62
+ },
+ "16255": {
+  "name": "Formula: Enchant 2H Weapon - Major Spirit",
+  "quality": 2,
+  "icon": "inv_misc_note_01",
+  "ilvl": 62
+ },
  "16666": {
   "name": "Vest of Elements",
   "quality": 3,
@@ -4967,6 +5916,16 @@
   "ilvl": 63,
   "reqLevel": 58,
   "slot": "Chest",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "16667": {
+  "name": "Coif of Elements",
+  "quality": 3,
+  "icon": "inv_helmet_04",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
   "type": "Mail",
   "bind": "BoP"
  },
@@ -5030,6 +5989,16 @@
   "type": "Mail",
   "bind": "BoE"
  },
+ "16677": {
+  "name": "Beaststalker's Cap",
+  "quality": 3,
+  "icon": "inv_helmet_24",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Mail",
+  "bind": "BoP"
+ },
  "16679": {
   "name": "Beaststalker's Mantle",
   "quality": 3,
@@ -5070,6 +6039,16 @@
   "type": "Cloth",
   "bind": "BoE"
  },
+ "16684": {
+  "name": "Magister's Gloves",
+  "quality": 3,
+  "icon": "inv_gauntlets_17",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Hands",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
  "16685": {
   "name": "Magister's Belt",
   "quality": 3,
@@ -5079,6 +6058,16 @@
   "slot": "Waist",
   "type": "Cloth",
   "bind": "BoE"
+ },
+ "16686": {
+  "name": "Magister's Crown",
+  "quality": 3,
+  "icon": "inv_crown_02",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Cloth",
+  "bind": "BoP"
  },
  "16688": {
   "name": "Magister's Robes",
@@ -5090,6 +6079,16 @@
   "type": "Cloth",
   "bind": "BoP"
  },
+ "16689": {
+  "name": "Magister's Mantle",
+  "quality": 3,
+  "icon": "inv_shoulder_23",
+  "ilvl": 60,
+  "reqLevel": 55,
+  "slot": "Shoulder",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
  "16690": {
   "name": "Devout Robe",
   "quality": 3,
@@ -5097,6 +6096,16 @@
   "ilvl": 63,
   "reqLevel": 58,
   "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "16693": {
+  "name": "Devout Crown",
+  "quality": 3,
+  "icon": "inv_crown_01",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
   "type": "Cloth",
   "bind": "BoP"
  },
@@ -5120,6 +6129,16 @@
   "type": "Cloth",
   "bind": "BoE"
  },
+ "16698": {
+  "name": "Dreadmist Mask",
+  "quality": 3,
+  "icon": "inv_helmet_29",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
  "16700": {
   "name": "Dreadmist Robe",
   "quality": 3,
@@ -5129,6 +6148,26 @@
   "slot": "Chest",
   "type": "Cloth",
   "bind": "BoP"
+ },
+ "16701": {
+  "name": "Dreadmist Mantle",
+  "quality": 3,
+  "icon": "inv_misc_bone_taurenskull_01",
+  "ilvl": 60,
+  "reqLevel": 55,
+  "slot": "Shoulder",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "16702": {
+  "name": "Dreadmist Belt",
+  "quality": 3,
+  "icon": "inv_belt_12",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Waist",
+  "type": "Cloth",
+  "bind": "BoE"
  },
  "16703": {
   "name": "Dreadmist Bracers",
@@ -5140,6 +6179,16 @@
   "type": "Cloth",
   "bind": "BoE"
  },
+ "16705": {
+  "name": "Dreadmist Wraps",
+  "quality": 3,
+  "icon": "inv_gauntlets_32",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Hands",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
  "16706": {
   "name": "Wildheart Vest",
   "quality": 3,
@@ -5147,6 +6196,36 @@
   "ilvl": 63,
   "reqLevel": 58,
   "slot": "Chest",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "16707": {
+  "name": "Shadowcraft Cap",
+  "quality": 3,
+  "icon": "inv_helmet_41",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "16710": {
+  "name": "Shadowcraft Bracers",
+  "quality": 3,
+  "icon": "inv_bracer_07",
+  "ilvl": 57,
+  "reqLevel": 52,
+  "slot": "Wrist",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "16711": {
+  "name": "Shadowcraft Boots",
+  "quality": 3,
+  "icon": "inv_boots_08",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Feet",
   "type": "Leather",
   "bind": "BoP"
  },
@@ -5190,6 +6269,16 @@
   "type": "Leather",
   "bind": "BoP"
  },
+ "16720": {
+  "name": "Wildheart Cowl",
+  "quality": 3,
+  "icon": "inv_helmet_27",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoP"
+ },
  "16721": {
   "name": "Shadowcraft Tunic",
   "quality": 3,
@@ -5200,6 +6289,16 @@
   "type": "Leather",
   "bind": "BoP"
  },
+ "16722": {
+  "name": "Lightforge Bracers",
+  "quality": 3,
+  "icon": "inv_bracer_14",
+  "ilvl": 57,
+  "reqLevel": 52,
+  "slot": "Wrist",
+  "type": "Plate",
+  "bind": "BoE"
+ },
  "16726": {
   "name": "Lightforge Breastplate",
   "quality": 3,
@@ -5207,6 +6306,16 @@
   "ilvl": 63,
   "reqLevel": 58,
   "slot": "Chest",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "16727": {
+  "name": "Lightforge Helm",
+  "quality": 3,
+  "icon": "inv_helmet_08",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
   "type": "Plate",
   "bind": "BoP"
  },
@@ -5230,6 +6339,16 @@
   "type": "Plate",
   "bind": "BoP"
  },
+ "16731": {
+  "name": "Helm of Valor",
+  "quality": 3,
+  "icon": "inv_helmet_02",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Head",
+  "type": "Plate",
+  "bind": "BoP"
+ },
  "16733": {
   "name": "Spaulders of Valor",
   "quality": 3,
@@ -5237,6 +6356,16 @@
   "ilvl": 60,
   "reqLevel": 55,
   "slot": "Shoulder",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "16734": {
+  "name": "Boots of Valor",
+  "quality": 3,
+  "icon": "inv_boots_plate_03",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Feet",
   "type": "Plate",
   "bind": "BoP"
  },
@@ -5700,6 +6829,244 @@
   "type": "",
   "bind": "BoE"
  },
+ "18680": {
+  "name": "Ancient Bone Bow",
+  "quality": 3,
+  "icon": "inv_weapon_bow_08",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Ranged",
+  "type": "Bow",
+  "bind": "BoP"
+ },
+ "18681": {
+  "name": "Burial Shawl",
+  "quality": 3,
+  "icon": "inv_shoulder_05",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Shoulder",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "18682": {
+  "name": "Ghoul Skin Leggings",
+  "quality": 3,
+  "icon": "inv_pants_02",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Legs",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "18683": {
+  "name": "Hammer of the Vesper",
+  "quality": 3,
+  "icon": "inv_hammer_13",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "One-Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "18684": {
+  "name": "Dimly Opalescent Ring",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_15",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18686": {
+  "name": "Bone Golem Shoulders",
+  "quality": 3,
+  "icon": "inv_shoulder_03",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Shoulder",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "18689": {
+  "name": "Phantasmal Cloak",
+  "quality": 3,
+  "icon": "inv_misc_cape_20",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "bind": "BoP"
+ },
+ "18690": {
+  "name": "Wraithplate Leggings",
+  "quality": 3,
+  "icon": "inv_pants_04",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Legs",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "18691": {
+  "name": "Dark Advisor's Pendant",
+  "quality": 3,
+  "icon": "inv_jewelry_necklace_06",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Neck",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18692": {
+  "name": "Death Knight Sabatons",
+  "quality": 3,
+  "icon": "inv_boots_plate_08",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Feet",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "18693": {
+  "name": "Shivery Handwraps",
+  "quality": 3,
+  "icon": "inv_gauntlets_16",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Hands",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "18694": {
+  "name": "Shadowy Mail Greaves",
+  "quality": 3,
+  "icon": "inv_boots_01",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Feet",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "18695": {
+  "name": "Spellbound Tome",
+  "quality": 3,
+  "icon": "inv_misc_book_06",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Held In Off-hand",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18696": {
+  "name": "Intricately Runed Shield",
+  "quality": 3,
+  "icon": "inv_shield_02",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Off Hand",
+  "type": "Shield",
+  "bind": "BoP"
+ },
+ "18697": {
+  "name": "Coldstone Slippers",
+  "quality": 3,
+  "icon": "inv_boots_fabric_01",
+  "ilvl": 55,
+  "reqLevel": 50,
+  "slot": "Feet",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
+ "18698": {
+  "name": "Tattered Leather Hood",
+  "quality": 3,
+  "icon": "inv_helmet_41",
+  "ilvl": 56,
+  "reqLevel": 51,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "18699": {
+  "name": "Icy Tomb Spaulders",
+  "quality": 3,
+  "icon": "inv_shoulder_27",
+  "ilvl": 57,
+  "reqLevel": 52,
+  "slot": "Shoulder",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "18700": {
+  "name": "Malefic Bracers",
+  "quality": 3,
+  "icon": "inv_bracer_07",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Wrist",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "18701": {
+  "name": "Innervating Band",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_24",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoE"
+ },
+ "18702": {
+  "name": "Belt of the Ordained",
+  "quality": 3,
+  "icon": "inv_belt_28",
+  "ilvl": 60,
+  "reqLevel": 55,
+  "slot": "Waist",
+  "type": "Plate",
+  "bind": "BoE"
+ },
+ "18758": {
+  "name": "Specter's Blade",
+  "quality": 3,
+  "icon": "inv_weapon_shortblade_18",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "One-Hand",
+  "type": "Dagger",
+  "bind": "BoP"
+ },
+ "18759": {
+  "name": "Malicious Axe",
+  "quality": 3,
+  "icon": "inv_axe_18",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Two-Hand",
+  "type": "Axe",
+  "bind": "BoP"
+ },
+ "18760": {
+  "name": "Necromantic Band",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_09",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18761": {
+  "name": "Oblivion's Touch",
+  "quality": 3,
+  "icon": "inv_wand_12",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Ranged",
+  "type": "Wand",
+  "bind": "BoP"
+ },
  "19507": {
   "name": "Inquisitor's Shawl",
   "quality": 3,
@@ -5900,6 +7267,12 @@
   "type": "Plate",
   "bind": "BoP"
  },
+ "20520": {
+  "name": "Dark Rune",
+  "quality": 2,
+  "icon": "spell_shadow_sealofkings",
+  "ilvl": 55
+ },
  "20521": {
   "name": "Fury Visor",
   "quality": 3,
@@ -6058,6 +7431,16 @@
   "type": "Cloth",
   "bind": "BoP"
  },
+ "22303": {
+  "name": "Ironweave Pants",
+  "quality": 3,
+  "icon": "inv_pants_08",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Legs",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
  "22306": {
   "name": "Ironweave Belt",
   "quality": 3,
@@ -6128,6 +7511,46 @@
   "type": "Leather",
   "bind": "BoP"
  },
+ "22326": {
+  "name": "Amalgam's Band",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_19",
+  "ilvl": 63,
+  "reqLevel": 58,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "22331": {
+  "name": "Band of the Steadfast Hero",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_33",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "22332": {
+  "name": "Blade of Necromancy",
+  "quality": 3,
+  "icon": "inv_sword_25",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Main Hand",
+  "type": "Sword",
+  "bind": "BoP"
+ },
+ "22333": {
+  "name": "Hammer of Divine Might",
+  "quality": 3,
+  "icon": "inv_hammer_04",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Two-Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
  "22335": {
   "name": "Lord Valthalak's Staff of Command",
   "quality": 3,
@@ -6196,6 +7619,16 @@
   "type": "Mail",
   "bind": "BoP"
  },
+ "22394": {
+  "name": "Staff of Metanoia",
+  "quality": 3,
+  "icon": "inv_staff_29",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Two-Hand",
+  "type": "Staff",
+  "bind": "BoP"
+ },
  "22398": {
   "name": "Idol of Rejuvenation",
   "quality": 3,
@@ -6204,6 +7637,16 @@
   "reqLevel": 57,
   "slot": "Relic",
   "type": "Idol",
+  "bind": "BoP"
+ },
+ "22433": {
+  "name": "Don Mauricio's Band of Domination",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_16",
+  "ilvl": 63,
+  "reqLevel": 58,
+  "slot": "Finger",
+  "type": "",
   "bind": "BoP"
  },
  "22458": {
@@ -6223,6 +7666,26 @@
   "reqLevel": 30,
   "slot": "Neck",
   "type": "",
+  "bind": "BoP"
+ },
+ "23200": {
+  "name": "Totem of Sustaining",
+  "quality": 3,
+  "icon": "inv_relics_totemoflife",
+  "ilvl": 65,
+  "reqLevel": 60,
+  "slot": "Relic",
+  "type": "Totem",
+  "bind": "BoP"
+ },
+ "23201": {
+  "name": "Libram of Divinity",
+  "quality": 3,
+  "icon": "inv_relics_libramofhope",
+  "ilvl": 65,
+  "reqLevel": 60,
+  "slot": "Relic",
+  "type": "Libram",
   "bind": "BoP"
  },
  "23320": {
@@ -6274,6 +7737,13 @@
   "reqLevel": 50,
   "slot": "Trinket",
   "type": "",
+  "bind": "BoP"
+ },
+ "249523": {
+  "name": "Formula: Enchant 2H Weapon - Strength",
+  "quality": 2,
+  "icon": "inv_misc_note_01",
+  "ilvl": 58,
   "bind": "BoP"
  },
  "249692": {
@@ -6376,6 +7846,16 @@
   "ilvl": 60,
   "reqLevel": 56,
   "slot": "Head",
+  "type": "Mail",
+  "bind": "BoE"
+ },
+ "252940": {
+  "name": "Pattern: Pristine Scorpid Leggings",
+  "quality": 4,
+  "icon": "inv_scroll_06",
+  "ilvl": 60,
+  "reqLevel": 56,
+  "slot": "Legs",
   "type": "Mail",
   "bind": "BoE"
  },
@@ -7352,6 +8832,12 @@
   "icon": "inv_garrison_blueprints3",
   "ilvl": 60
  },
+ "273112": {
+  "name": "Blueprint: Alchemy Laboratory",
+  "quality": 2,
+  "icon": "inv_garrison_blueprints3",
+  "ilvl": 60
+ },
  "273115": {
   "name": "Blueprint: Iron Oven",
   "quality": 2,
@@ -7364,16 +8850,40 @@
   "icon": "inv_garrison_blueprints3",
   "ilvl": 60
  },
+ "273118": {
+  "name": "Blueprint: Plague Doctor's Laboratory",
+  "quality": 2,
+  "icon": "inv_garrison_blueprints3",
+  "ilvl": 60
+ },
  "273119": {
   "name": "Blueprint: Fishing Hut",
   "quality": 2,
   "icon": "inv_garrison_blueprints3",
   "ilvl": 60
  },
+ "273121": {
+  "name": "Blueprint: Sewing Machine",
+  "quality": 2,
+  "icon": "inv_garrison_blueprints3",
+  "ilvl": 60
+ },
+ "273125": {
+  "name": "Lich's Index Finger",
+  "quality": 2,
+  "icon": "inv_misc_bone_10",
+  "ilvl": 60
+ },
  "273128": {
   "name": "Maker's Spark",
   "quality": 2,
   "icon": "inv_enchant_essencecosmicgreater",
+  "ilvl": 60
+ },
+ "273130": {
+  "name": "Undeath Engine",
+  "quality": 2,
+  "icon": "inv_axe_2h_undeadguitar_c_01",
   "ilvl": 60
  },
  "273137": {
@@ -7729,6 +9239,44 @@
   "quality": 1,
   "icon": "inv_misc_treasurechest01b",
   "ilvl": 1,
+  "bind": "BoP"
+ },
+ "274042": {
+  "name": "Skullduggery Belt",
+  "quality": 3,
+  "icon": "inv_belt_12",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Waist",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "274043": {
+  "name": "Irradiated Shield",
+  "quality": 3,
+  "icon": "inv_shield_03",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Off Hand",
+  "type": "Shield",
+  "bind": "BoP"
+ },
+ "274049": {
+  "name": "Schematic: 9-60 Battery Pack",
+  "quality": 2,
+  "icon": "inv_scroll_03",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "bind": "BoP"
+ },
+ "274068": {
+  "name": "Thermaplugg Medal of Honor",
+  "quality": 3,
+  "icon": "inv_jewelry_amulet_03",
+  "ilvl": 34,
+  "reqLevel": 29,
+  "slot": "Neck",
+  "type": "",
   "bind": "BoP"
  },
  "274092": {
@@ -8516,6 +10064,44 @@
   "quality": 2,
   "icon": "inv_misc_book_04",
   "ilvl": 1,
+  "bind": "BoP"
+ },
+ "276069": {
+  "name": "Gravetoll Gavel",
+  "quality": 3,
+  "icon": "inv_mace_14",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Two-Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "276071": {
+  "name": "The Black Helm",
+  "quality": 3,
+  "icon": "inv_helmet_25",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Head",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "276072": {
+  "name": "Soulwoven Drape",
+  "quality": 3,
+  "icon": "inv_misc_cape_20",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "bind": "BoP"
+ },
+ "276073": {
+  "name": "Band of the Damned",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_17",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Finger",
+  "type": "",
   "bind": "BoP"
  },
  "276732": {

@@ -20,7 +20,7 @@ const dungeon: Dungeon = {
     "The dungeon is a maze of thorn tunnels that pass over and under each other. Follow your tank and don't wander.",
     "Razorfen Groundshakers stun everyone near them. Kill them first in any pack.",
     "Kraul Bats near the end silence everyone close by for 10 seconds. Casters and healers keep their distance.",
-    "Charlga Razorflank's Chain Bolt jumps between players, so spread out. Don't waste DoTs on her: her Purity wipes them.",
+    "Charlga Razorflank's Chain Bolt jumps between players, so spread out. Don't waste damage-over-time spells (DoTs) on her: her Purity wipes them.",
     "After Charlga, escort Willix the Importer out for easy XP.",
   ],
   legacy: {
@@ -308,7 +308,7 @@ const dungeon: Dungeon = {
       title: "Plateaus",
       kind: "boss",
       text:
-        "Past Ramtusk, check the plateaus ahead. The rare Earthcaller Halmgar stands on one of them in some runs. If he's up, kill him for his loot.",
+        "Past Ramtusk, check the plateaus ahead. The rare Earthcaller Halmgar stands on one of them in some runs and is worth killing for the loot.",
       bossIds: ["earthcaller-halmgar"],
       optional: true,
     },

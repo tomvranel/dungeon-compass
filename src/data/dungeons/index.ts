@@ -7,6 +7,7 @@ import d_city_of_dalaran from "./city-of-dalaran";
 import d_deadmines from "./deadmines";
 import d_drowned_city from "./drowned-city";
 import d_excavation_site_wetlands from "./excavation-site-wetlands";
+import d_gnomeregan from "./gnomeregan";
 import d_hall_of_thanes from "./hall-of-thanes";
 import d_kroldok_stronghold from "./kroldok-stronghold";
 import d_lower_blackrock_spire from "./lower-blackrock-spire";
@@ -19,6 +20,7 @@ import d_scarlet_monastery_armory from "./scarlet-monastery-armory";
 import d_scarlet_monastery_cathedral from "./scarlet-monastery-cathedral";
 import d_scarlet_monastery_graveyard from "./scarlet-monastery-graveyard";
 import d_scarlet_monastery_library from "./scarlet-monastery-library";
+import d_scholomance from "./scholomance";
 import d_shadowfang_keep from "./shadowfang-keep";
 import d_shapers_terrace from "./shapers-terrace";
 import d_stockade from "./stockade";
@@ -36,6 +38,7 @@ export const dungeons: Dungeon[] = [
   d_deadmines,
   d_drowned_city,
   d_excavation_site_wetlands,
+  d_gnomeregan,
   d_hall_of_thanes,
   d_kroldok_stronghold,
   d_lower_blackrock_spire,
@@ -48,6 +51,7 @@ export const dungeons: Dungeon[] = [
   d_scarlet_monastery_cathedral,
   d_scarlet_monastery_graveyard,
   d_scarlet_monastery_library,
+  d_scholomance,
   d_shadowfang_keep,
   d_shapers_terrace,
   d_stockade,

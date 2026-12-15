@@ -545,7 +545,7 @@ const dungeon: Dungeon = {
         },
         {
           name: "Slow",
-          description: "Slows a random player, and anyone who tries to kite her.",
+          description: "Slows a random player, and anyone who tries to fight her from range while running away.",
           danger: "low",
         },
       ],

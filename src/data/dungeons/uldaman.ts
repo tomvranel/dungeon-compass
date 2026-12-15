@@ -24,7 +24,7 @@ const dungeon: Dungeon = {
     "The Lost Dwarves are friendly quest NPCs for Alliance, but a three-dwarf boss fight for Horde.",
   ],
   legacy: { challenge: "Master Spelunker", requirement: "Kill Archaedas, the last boss." },
-  tags: ["key", "item-required", "event", "shortcut", "optional-bosses", "long", "dangerous-approach"],
+  tags: ["item-required", "event", "shortcut", "optional-bosses", "long", "dangerous-approach"],
 
   gettingThere: {
     entrance: {
@@ -388,7 +388,7 @@ const dungeon: Dungeon = {
       title: "Revelosh",
       kind: "boss",
       text:
-        "Keep following the halls deeper into trogg territory. Revelosh, a trogg shaman, stands with two Stonevault Rockchewers, and all three come as one pull. Loot The Shaft of Tsol from him, then let one player combine it with the medallion.",
+        "Keep following the halls deeper into trogg territory. Revelosh, a trogg caster, stands with two Stonevault Rockchewers, and all three come as one pull. Loot The Shaft of Tsol from him, then let one player combine it with the medallion.",
       bossIds: ["revelosh"],
       objectives: [
         { text: "Loot The Shaft of Tsol from Revelosh" },
@@ -469,13 +469,6 @@ const dungeon: Dungeon = {
       text:
         "After Grimlok you reach a large round room with columns, right above Archaedas. In Classic, four dark stone golems called Stonekeepers stand around an altar in the middle. Click the altar to wake them, kill all four, and the way down opens. Remember this room: you'll drag Archaedas back up here.",
       objectives: [{ text: "Wake and kill the four Stonekeepers to open the way down (Classic behavior)" }],
-      shortcuts: [
-        {
-          kind: "door",
-          text: "If the way down is shut, look for the altar in the middle of the room. In Classic it wakes the Stonekeepers, and killing them opens the door.",
-          fromClassic: true,
-        },
-      ],
     },
     {
       id: "s12",
@@ -492,7 +485,7 @@ const dungeon: Dungeon = {
       title: "Vault of the Discs",
       kind: "loot",
       text:
-        "When Archaedas dies, the sealed room behind his chamber opens. Inside are the Discs of Norgannon. Everyone can start and finish 'The Platinum Discs' right there.",
+        "When Archaedas dies, the vault behind his chamber opens. Inside are the Discs of Norgannon. Everyone can start and finish 'The Platinum Discs' right there.",
       objectives: [{ text: "Activate the Discs of Norgannon", quest: "The Platinum Discs" }],
     },
     {
@@ -585,7 +578,6 @@ const dungeon: Dungeon = {
         { name: "Lightning Bolt", spellId: 9532, description: "A single nature bolt.", danger: "low" },
         {
           name: "Enrage (Rockchewers)",
-          spellId: 8599,
           description: "The two Rockchewers enrage when their health gets low.",
           danger: "medium",
           counter: "Don't leave them half dead. CC them, or kill Revelosh first and then finish each add quickly.",
@@ -606,7 +598,7 @@ const dungeon: Dungeon = {
       kind: "event",
       location: "Behind a sealed door in the Map Room, the room with the miniature town",
       trigger: "Use the Staff of Prehistoria on the keystone machine above the miniature town. Her door opens and she comes out.",
-      summary: "A tough stone guardian with lots of health and armor who knocks people around. Easy if the tank faces her away.",
+      summary: "A tough guardian with high armor and lots of health who knocks people around. Straightforward if the tank faces her away from the group.",
       abilities: [
         {
           name: "Knock Away",
@@ -665,7 +657,7 @@ const dungeon: Dungeon = {
       name: "Ancient Stone Keeper",
       kind: "boss",
       location: "Walks a loop around his room in the second half",
-      summary: "A stone guardian whose Sand Storms slow and silence anyone they touch. Harmless alone, deadly together with trash.",
+      summary: "A stone guardian whose Sand Storms slow and silence anyone they touch. Manageable on his own, but dangerous if you pull him with trash.",
       abilities: [
         {
           name: "Sand Storms",
@@ -695,7 +687,7 @@ const dungeon: Dungeon = {
           name: "Amplify Flames",
           spellId: 9482,
           description: "A magic debuff that makes the target take more fire damage.",
-          danger: "high",
+          danger: "medium",
           counter: "Dispel it every time it lands.",
         },
         {
@@ -789,22 +781,22 @@ const dungeon: Dungeon = {
         {
           name: "Awaken Earthen Guardians",
           spellId: 10252,
-          description: "Wakes Earthen Guardians around his chamber, and they come for you.",
-          danger: "high",
-          counter: "Fight away from his chamber so they take a while to arrive, and pick them up as they come.",
+          description: "Wakes non-elite Earthen Guardians in his chamber, and they walk over to join the fight.",
+          danger: "medium",
+          counter: "Fight him up in the round room so they take a while to arrive. The tank picks them up as they come in.",
         },
         {
           name: "Awaken Vault Warder",
           spellId: 10258,
           description: "Wakes Vault Warders in his chamber as well.",
-          danger: "high",
-          counter: "The tank grabs them. DPS give the tank a few seconds before attacking.",
+          danger: "medium",
+          counter: "Give the tank a few seconds to grab each one before you attack it.",
         },
         {
-          name: "Last stand",
+          name: "Elite guardians at 20%",
           description: "At 20% health he wakes four elite guardians at once. They die when he dies.",
           danger: "high",
-          counter: "Save cooldowns and burn him from 20% to 0.",
+          counter: "Save your cooldowns for this point and burn him from 20% to 0.",
         },
       ],
       strategy: [
