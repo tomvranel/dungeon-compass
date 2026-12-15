@@ -27,7 +27,7 @@ const dungeon: Dungeon = {
     challenge: "Master Spelunker",
     requirement: "Kill Alzzin the Wildshaper. Each Dire Maul wing counts as its own entry.",
   },
-  tags: ["multi-wing", "key", "event", "shortcut", "jump", "optional-bosses", "item-required", "dangerous-approach"],
+  tags: ["multi-wing", "key", "event", "shortcut", "jump", "optional-bosses", "dangerous-approach"],
 
   gettingThere: {
     entrance: {
@@ -59,7 +59,7 @@ const dungeon: Dungeon = {
           "Fly to Thalanaar on the eastern border of Feralas.",
           "Ride west to the Dire Maul ruins in the middle of the zone and go through the main gate (59, 45).",
           "Walk up Eldreth Row to the courtyard and take the portal on the east side.",
-          "Optional: Azj'Tordin's quest starts at Lariss Pavilion, north-east of Camp Mojache. It's a Horde town, so approach from the north side.",
+          "Optional: Azj'Tordin's quest starts at Lariss Pavilion, just north-east of Camp Mojache. Camp Mojache is a Horde town, so keep clear of it.",
         ],
       },
       {
@@ -132,7 +132,7 @@ const dungeon: Dungeon = {
   quests: [
     {
       id: 7488,
-      name: "Lethtendris's Web (Alliance)",
+      name: "Lethtendris's Web",
       faction: "alliance",
       minLevel: 54,
       giver: "Latronicus Moonspear, Feathermoon Stronghold, Feralas",
@@ -146,7 +146,7 @@ const dungeon: Dungeon = {
     },
     {
       id: 7489,
-      name: "Lethtendris's Web (Horde)",
+      name: "Lethtendris's Web",
       faction: "horde",
       minLevel: 54,
       giver: "Talo Thornhoof, Camp Mojache, Feralas",
@@ -167,7 +167,7 @@ const dungeon: Dungeon = {
       objectives: ["Chase down Pusillin and loot the Book of Incantations"],
       turnIn: "Azj'Tordin at Lariss Pavilion",
       notes:
-        "The exit tunnel behind Pusillin's platform comes out right next to Azj'Tordin. You can hand in mid-run and come back in through that door, since Pusillin has just given you the Crescent Key it needs.",
+        "Pusillin's platform is close to the back door, which opens right next to Azj'Tordin. You can hand in mid-run and come back in through that door, since Pusillin has just given you the Crescent Key it needs.",
     },
     {
       id: 5526,
@@ -202,9 +202,8 @@ const dungeon: Dungeon = {
     {
       name: "The Left Piece of Lord Valthalak's Amulet",
       faction: "both",
-      giver: "Bodley, a ghost by the entrance to Upper Blackrock Spire (you need the Extra-Dimensional Ghost Revealer to see him)",
+      giver: "Bodley, a ghost by the entrance to Upper Blackrock Spire in Blackrock Mountain (Burning Steppes 32.3, 25.8). You need the Extra-Dimensional Ghost Revealer to see him.",
       giverNpcId: 16033,
-      shareable: false,
       prerequisite:
         "Part of the Tier 0.5 (Dungeon Set 2) chain, after 'Components of Importance'. Druids and Warlocks summon Isalien for this piece. The chain needs level 58 and Honored with the Argent Dawn.",
       objectives: [
@@ -216,9 +215,8 @@ const dungeon: Dungeon = {
     {
       name: "The Right Piece of Lord Valthalak's Amulet",
       faction: "both",
-      giver: "Bodley, a ghost by the entrance to Upper Blackrock Spire (you need the Extra-Dimensional Ghost Revealer to see him)",
+      giver: "Bodley, a ghost by the entrance to Upper Blackrock Spire in Blackrock Mountain (Burning Steppes 32.3, 25.8). You need the Extra-Dimensional Ghost Revealer to see him.",
       giverNpcId: 16033,
-      shareable: false,
       prerequisite:
         "Part of the Tier 0.5 (Dungeon Set 2) chain, after 'More Components of Importance'. Rogues and Warriors summon Isalien for this piece.",
       objectives: [
@@ -237,8 +235,8 @@ const dungeon: Dungeon = {
       text:
         "Come in through the east portal of the Dire Maul courtyard. All the quests here are picked up outside, so grab them first: Lethtendris's Web, Azj'Tordin's quest at Lariss Pavilion, Shards of the Felvine in Moonglade, and Arcane Refreshment if you're a Mage with Athenaeum access.",
       objectives: [
-        { text: "Accept Lethtendris's Web from Latronicus Moonspear", quest: "Lethtendris's Web (Alliance)" },
-        { text: "Accept Lethtendris's Web from Talo Thornhoof", quest: "Lethtendris's Web (Horde)" },
+        { text: "Alliance: accept Lethtendris's Web from Latronicus Moonspear", quest: "Lethtendris's Web" },
+        { text: "Horde: accept Lethtendris's Web from Talo Thornhoof", quest: "Lethtendris's Web" },
         { text: "Accept Pusillin and the Elder Azj'Tordin", quest: "Pusillin and the Elder Azj'Tordin" },
         { text: "Accept Shards of the Felvine (Moonglade)", quest: "Shards of the Felvine", optional: true },
         { text: "Mages: accept Arcane Refreshment from Lorekeeper Lydros", quest: "Arcane Refreshment", optional: true },
@@ -277,7 +275,7 @@ const dungeon: Dungeon = {
         {
           kind: "door",
           text:
-            "The tunnel at the back of this room leads out the back door to Azj'Tordin at Lariss Pavilion. Hand in the book now and come back in with your new key.",
+            "The back door is close to this platform and opens right next to Azj'Tordin at Lariss Pavilion. Hand in the book now and come back in with your new key.",
         },
       ],
     },
@@ -290,8 +288,7 @@ const dungeon: Dungeon = {
       bossIds: ["lethtendris"],
       optional: true,
       objectives: [
-        { text: "Loot Lethtendris's Web", quest: "Lethtendris's Web (Alliance)" },
-        { text: "Loot Lethtendris's Web", quest: "Lethtendris's Web (Horde)" },
+        { text: "Loot Lethtendris's Web", quest: "Lethtendris's Web" },
       ],
     },
     {
@@ -336,7 +333,7 @@ const dungeon: Dungeon = {
         "Go through the broken door. Kill every Warpwood Crusher on the ramp down, then clear the lashers in the open area below. Lashers come in big groups, so let your AoE (area damage) classes handle them.",
       warnings: [
         "Any Warpwood Crusher left alive on the ramp joins the fight when you pull Alzzin.",
-        "Phase Lashers switch between magic schools and blast the area with a matching spell. Don't pull more than you can handle at once.",
+        "The lasher groups are big. Don't pull more than your group can AoE down at once.",
       ],
     },
     {
@@ -372,8 +369,8 @@ const dungeon: Dungeon = {
       text:
         "Leave the wing and hand everything in. Lethtendris's Web goes back to Feathermoon or Camp Mojache, the book to Azj'Tordin at Lariss Pavilion (if you didn't already), the shard to Moonglade, and the essence to Lorekeeper Lydros in the Athenaeum.",
       objectives: [
-        { text: "Turn in Lethtendris's Web to Latronicus Moonspear", quest: "Lethtendris's Web (Alliance)" },
-        { text: "Turn in Lethtendris's Web to Talo Thornhoof", quest: "Lethtendris's Web (Horde)" },
+        { text: "Alliance: turn in Lethtendris's Web to Latronicus Moonspear", quest: "Lethtendris's Web" },
+        { text: "Horde: turn in Lethtendris's Web to Talo Thornhoof", quest: "Lethtendris's Web" },
         { text: "Turn in the Book of Incantations to Azj'Tordin", quest: "Pusillin and the Elder Azj'Tordin" },
         { text: "Turn in the sealed shard to Rabine Saturna", quest: "Shards of the Felvine" },
         { text: "Turn in the Hydrospawn Essence to Lorekeeper Lydros", quest: "Arcane Refreshment" },
@@ -515,7 +512,7 @@ const dungeon: Dungeon = {
       abilities: [
         {
           name: "Sacrifice",
-          description: "Teleports a player onto his altar and drains them. They can die fast without help.",
+          description: "Teleports a player onto his altar, where they take heavy damage. They can die fast without help.",
           danger: "high",
           counter: "Heal them hard. Paladins can Divine Shield and Mages can Ice Block to get out of it.",
         },
@@ -597,7 +594,7 @@ const dungeon: Dungeon = {
         },
         {
           name: "Healing spells",
-          description: "She heals herself.",
+          description: "She casts healing spells during the fight.",
           danger: "medium",
           counter: "Interrupt her heals.",
         },
@@ -620,7 +617,7 @@ const dungeon: Dungeon = {
     {
       name: "Lasher packs",
       where: "The Conservatory",
-      threat: "Lashers come in large groups. Phase Lashers also change magic school and cast a matching area spell.",
+      threat: "Lashers come in large groups.",
       counter: "The tank gathers them and AoE classes burn them down. Pull one group at a time.",
     },
   ],
@@ -670,7 +667,7 @@ const dungeon: Dungeon = {
     { itemId: 22401, name: "Libram of Hope", slot: "Relic", type: "Libram", source: { kind: "boss", bossId: "isalien" } },
     { itemId: 22345, name: "Totem of Tides", slot: "Relic", type: "Totem", source: { kind: "boss", bossId: "isalien" } },
     { itemId: 18295, name: "Phasing Boots", slot: "Feet", type: "Cloth", source: { kind: "trash", label: "Phase Lasher" } },
-    { itemId: 252891, name: "Pattern: Living Crown", slot: "Recipe", type: "Leatherworking", source: { kind: "trash", label: "Warpwood Treant" } },
+    { itemId: 252891, name: "Pattern: Living Crown", slot: "Recipe", type: "Leatherworking", source: { kind: "trash", label: "Warpwood Treant" }, note: "The sources only say Dire Maul. Listed here because of the mob's Warpwood name." },
     {
       itemId: 18289,
       name: "Barbed Thorn Necklace",
@@ -716,6 +713,11 @@ const dungeon: Dungeon = {
       role: "all",
       text: "Gatherers: Dreamfoil, Ghost Mushroom and Gromsblood grow here, and the veins behind Alzzin can hold Arcane Crystals. Satyrs can drop Demonic Runes and Felcloth.",
     },
+    {
+      role: "all",
+      text: "Phase Lashers in the Conservatory switch between magic schools and blast the area with a matching spell, so expect mixed damage types when you AoE them.",
+      fromClassic: true,
+    },
   ],
 
   sources: [
@@ -727,6 +729,9 @@ const dungeon: Dungeon = {
     { label: "allthings.how: WoW Forever Dire Maul", url: "https://allthings.how/wow-forever-dire-maul/" },
     { label: "Warcraft Wiki: Warpwood Quarter", url: "https://warcraft.wiki.gg/wiki/Dire_Maul_East" },
     { label: "Warcraft Wiki: Unbridled Leggings (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Unbridled_Leggings" },
+    { label: "Warcraft Wiki: Marksman Bands (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Marksman_Bands" },
+    { label: "Warcraft Wiki: Barbed Thorn Necklace (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Barbed_Thorn_Necklace" },
+    { label: "Warcraft Wiki: Phase Lasher", url: "https://warcraft.wiki.gg/wiki/Phase_Lasher" },
   ],
   updated: "2026-12-15",
 };

@@ -6383,6 +6383,14 @@
   "type": "Cloth",
   "bind": "BoP"
  },
+ "13335": {
+  "name": "Deathcharger's Reins",
+  "quality": 3,
+  "icon": "ability_mount_undeadhorse",
+  "ilvl": 60,
+  "reqLevel": 60,
+  "bind": "BoP"
+ },
  "13340": {
   "name": "Cape of the Black Baron",
   "quality": 3,

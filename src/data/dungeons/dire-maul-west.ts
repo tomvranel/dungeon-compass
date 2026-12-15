@@ -1,0 +1,721 @@
+import type { Dungeon } from "@/lib/types";
+
+const dungeon: Dungeon = {
+  slug: "dire-maul-west",
+  name: "Dire Maul: West",
+  abbr: "DM West",
+  isNew: false,
+  complex: { slug: "dire-maul", name: "Dire Maul", wing: "West (Capital Gardens)" },
+  levels: { min: 56, max: 60 },
+  zone: "Feralas",
+  continent: "Kalimdor",
+  groupSize: 5,
+  biome: "Ruined elven gardens and halls haunted by Highborne ghosts and arcane elementals",
+  estMinutes: [50, 80],
+  newPlayerDifficulty: 4,
+  questFaction: "both",
+  summary:
+    "The Capital Gardens, Dire Maul's western wing, where the last Highborne guard their great library and keep the monster Immol'thar sealed away behind five crystal pylons. You need the Crescent Key from Dire Maul East to get in.",
+  atAGlance: [
+    "You need a Crescent Key, which drops from Pusillin in Dire Maul East. Anyone who has already opened the door can use the torch just inside to let others in.",
+    "Five crystal pylons keep Immol'thar sealed away. Kill every Arcane Aberration and Mana Remnant around each pylon to shut it down. Skip one and you can't reach Immol'thar or Prince Tortheldrin.",
+    "Kill the wandering Ancients in the gardens before you pull Tendris Warpwood, or he calls them all to help him.",
+    "Immol'thar teleports people (the tank too) to the middle of the room, summons eyes around the room and enrages at 50%. Assign someone to kill the eyes.",
+    "The wing ends in the Athenaeum, Dire Maul's library. Finish Elven Legends there to unlock the Lorekeepers for class books, Librams and the Mage water quest.",
+  ],
+  legacy: {
+    challenge: "Master Spelunker",
+    requirement:
+      "Kill Immol'thar. Prince Tortheldrin is the wing's last boss, but the Legacy entry for Dire Maul West is tied to Immol'thar.",
+  },
+  tags: ["multi-wing", "key", "event", "item-required", "optional-bosses", "rare-spawn"],
+
+  gettingThere: {
+    entrance: {
+      zone: "Feralas",
+      subzone: "Dire Maul, west side of the central courtyard",
+      coords: [59, 45],
+      description:
+        "The coordinates are the main gate of the Dire Maul ruins. Walk through it and up Eldreth Row into the central courtyard. The West wing door is on the courtyard's west wall. There are two doors close together, and either one works. A tunnel from the west side of The Maul arena also comes out near this door.",
+    },
+    flightPaths: {
+      alliance: "Thalanaar (eastern edge of Feralas), or Feathermoon Stronghold off the west coast",
+      horde: "Camp Mojache, Feralas",
+    },
+    routes: [
+      {
+        faction: "horde",
+        from: "Camp Mojache",
+        steps: [
+          "Find Sage Korolusk, who walks around Camp Mojache, and take Elven Legends.",
+          "Head north-west to the Dire Maul ruins and go through the main gate (59, 45).",
+          "Walk up Eldreth Row into the courtyard and open the door on the west wall with your Crescent Key.",
+        ],
+      },
+      {
+        faction: "alliance",
+        from: "Feathermoon Stronghold",
+        steps: [
+          "Find Scholar Runethorn, who walks the road in Feathermoon Stronghold, and take Elven Legends.",
+          "Take the boat to The Forgotten Coast, then travel east to the Dire Maul ruins (59, 45). Flying to Thalanaar and riding west is faster if you have that flight path.",
+          "Walk up Eldreth Row into the courtyard and open the door on the west wall with your Crescent Key.",
+        ],
+      },
+    ],
+    warnings: [
+      "Level 52-54 elite ogres guard the ruins outside the dungeons. Stick to the main path through the gate and Eldreth Row.",
+      "The Maul, the arena in the middle of the courtyard, is a PvP area. The tunnel on its west side is a shortcut, but expect company.",
+    ],
+  },
+
+  requirements: [
+    {
+      kind: "key",
+      name: "Crescent Key",
+      itemId: 18249,
+      mandatory: true,
+      unlocks: "The door to Dire Maul West.",
+      howToGet:
+        "Loot it from Pusillin in Dire Maul East. Once someone has been through the door, they can use the torch on the wall just inside to open it for the rest of the group.",
+    },
+  ],
+
+  mechanics: [
+    {
+      kind: "unlock",
+      title: "The five crystal pylons",
+      description:
+        "Five big crystal pylons stand around the wing, and all of them have to be shut down before you can get to Immol'thar. A pylon shuts down when every Arcane Aberration and Mana Remnant around it is dead. One is in the middle of the Capital Gardens, right in front of the entrance. Two are upstairs in the Court of the Highborne. The last two stand on either side of the doorway into the Prison of Immol'thar. Once all five are dark, the way to Immol'thar is open. If you skip them, Prince Tortheldrin won't be in the Athenaeum either.",
+      stepId: "s2",
+    },
+    {
+      kind: "summon",
+      title: "Lord Hel'nurath (Warlock epic mount)",
+      description:
+        "The last step of the Warlock epic mount chain is a ritual in Immol'thar's room. Waves of demons attack while the Warlock uses J'eevee's Jar, the Black Lodestone and the Xorothian Glyphs at the right moments. Then Lord Hel'nurath and the Xorothian Dreadsteed appear. If the Warlock dies, the ritual has to start over.",
+      stepId: "s13",
+      optional: true,
+    },
+    {
+      kind: "other",
+      title: "The Athenaeum",
+      description:
+        "The library at the end of this wing. Clicking Kariel Winthalus's remains for Elven Legends unlocks its Lorekeepers. Lorekeeper Lydros takes Librams (plus other materials) for Arcanums, which are head and leg enchantments. He also gives the Mage quest Arcane Refreshment and offers Blacksmithing plans if you bring both halves of an Armorsmithing Volume. Dusty Tome class books are handed in here as well. The Athenaeum connects straight to Dire Maul North, with no portal in between.",
+      stepId: "s12",
+    },
+    {
+      kind: "item",
+      title: "Dusty Tomes",
+      description:
+        "Red books called A Dusty Tome sometimes lie on the floor anywhere in Dire Maul, and enemies can drop them too. Most hold Pocket Lint, but some contain a class book that starts a quest here in the Athenaeum for a class trinket. Nostro's Compendium of Dragon Slaying leads to an epic weapon instead. The books can be traded and sold.",
+      optional: true,
+    },
+  ],
+
+  quests: [
+    {
+      id: 7482,
+      name: "Elven Legends",
+      faction: "alliance",
+      minLevel: 54,
+      giver: "Scholar Runethorn, Feathermoon Stronghold, Feralas (she walks along the road)",
+      giverNpcId: 14374,
+      shareable: true,
+      objectives: ["Find the Skeletal Remains of Kariel Winthalus in the Athenaeum and choose 'Mourn the great loss'"],
+      turnIn: "Scholar Runethorn",
+      notes:
+        "The remains lie on the floor next to Lorekeeper Lydros. Finishing this unlocks the Athenaeum's Lorekeepers. Take the boat from The Forgotten Coast to reach Feathermoon.",
+    },
+    {
+      id: 7481,
+      name: "Elven Legends",
+      faction: "horde",
+      minLevel: 54,
+      giver: "Sage Korolusk, Camp Mojache, Feralas (he walks around town)",
+      giverNpcId: 14373,
+      shareable: true,
+      objectives: ["Find the Skeletal Remains of Kariel Winthalus in the Athenaeum and choose 'Mourn the great loss'"],
+      turnIn: "Sage Korolusk",
+      notes: "The remains lie on the floor next to Lorekeeper Lydros. Finishing this unlocks the Athenaeum's Lorekeepers.",
+    },
+    {
+      id: 7461,
+      name: "The Madness Within",
+      faction: "both",
+      minLevel: 56,
+      giver: "Shen'dralar Ancient, a friendly ghost on the bridge in the upper level of the Court of the Highborne",
+      giverNpcId: 14358,
+      startsInside: true,
+      shareable: true,
+      objectives: ["Kill Immol'thar", "Kill Prince Tortheldrin"],
+      turnIn: "Shen'dralar Ancient",
+    },
+    {
+      id: 7877,
+      name: "The Treasure of the Shen'dralar",
+      faction: "both",
+      minLevel: 56,
+      giver: "Shen'dralar Ancient, on the bridge in the Court of the Highborne",
+      giverNpcId: 14358,
+      startsInside: true,
+      shareable: false,
+      prerequisite: "Finish The Madness Within.",
+      objectives: ["Open the Treasure of the Shen'dralar chest under the ramp in the Athenaeum"],
+      turnIn: "The Treasure of the Shen'dralar chest",
+    },
+    {
+      name: "Anthion's Old Friend",
+      faction: "both",
+      giver: "Anthion Harmon, a ghost at Stratholme's main gate (you need the Extra-Dimensional Ghost Revealer to see him)",
+      prerequisite:
+        "Part of the Tier 0.5 (Dungeon Set 2) chain, after 'Anthion's Strange Request'. The chain needs level 58 and Honored with the Argent Dawn.",
+      objectives: ["Bring the Incomplete Banner of Provocation to Falrin Treeshaper in the Athenaeum"],
+      turnIn: "Falrin Treeshaper, in the Athenaeum",
+      notes:
+        "You can reach Falrin through this wing or Dire Maul North. Either way you need a Crescent Key, or a group that clears the way for you. Falrin's next quest, Falrin's Vendetta, is on the Dire Maul North page.",
+    },
+    {
+      name: "The Instigator's Enchantment",
+      faction: "both",
+      giver: "Falrin Treeshaper, in the Athenaeum",
+      startsInside: true,
+      prerequisite: "Part of the Tier 0.5 (Dungeon Set 2) chain, after 'Falrin's Vendetta'.",
+      objectives: [
+        "Loot a Jeering Spectre's Essence from the ghosts in Dire Maul West",
+        "Bring 4 Dark Runes (dropped by casters in Scholomance, or buy them)",
+        "Bring 8 Large Brilliant Shards",
+      ],
+      turnIn: "Falrin Treeshaper",
+      notes: "The next step, The Challenge, is fought in Blackrock Depths.",
+    },
+  ],
+
+  route: [
+    {
+      id: "s1",
+      title: "West wing door",
+      kind: "entrance",
+      text:
+        "Open the door on the courtyard's west wall with your Crescent Key. Elven Legends is picked up outside, at Feathermoon (Alliance) or Camp Mojache (Horde). The other quests here start inside.",
+      objectives: [
+        { text: "Alliance: accept Elven Legends from Scholar Runethorn", quest: "Elven Legends" },
+        { text: "Horde: accept Elven Legends from Sage Korolusk", quest: "Elven Legends" },
+        { text: "Tier 0.5: bring the Incomplete Banner of Provocation", quest: "Anthion's Old Friend", optional: true },
+      ],
+    },
+    {
+      id: "s2",
+      title: "First pylon",
+      kind: "trash",
+      text:
+        "The first pylon glows in the middle of the Capital Gardens, right in front of you. Kill every Arcane Aberration and Mana Remnant around it until it goes dark.",
+      objectives: [{ text: "Shut down pylon 1 of 5" }],
+      warnings: ["Several elementals guard each pylon. Pull them in small groups instead of charging into all of them."],
+    },
+    {
+      id: "s3",
+      title: "Wandering Ancients",
+      kind: "trash",
+      text:
+        "Big Ancients patrol the gardens. Kill each one on its own as it walks by. Don't go near Tendris Warpwood until they're all dead.",
+      warnings: ["Every Ancient still alive comes to help Tendris as soon as you pull him."],
+    },
+    {
+      id: "s4",
+      title: "Tendris Warpwood",
+      kind: "boss",
+      text:
+        "Tendris is the first boss, standing in the gardens. With the patrols gone, the tank pulls him away from the healer and ranged.",
+      bossIds: ["tendris-warpwood"],
+    },
+    {
+      id: "s5",
+      title: "Court of the Highborne",
+      kind: "trash",
+      text:
+        "Head upstairs into the Court of the Highborne. Two more pylons are up here, so clear the elementals around both. The Shen'dralar Ancient, a friendly ghost, stands on the bridge on this upper level. Take his quest.",
+      objectives: [
+        { text: "Shut down pylons 2 and 3" },
+        { text: "Accept The Madness Within from the Shen'dralar Ancient", quest: "The Madness Within" },
+        { text: "Loot a Jeering Spectre's Essence from the ghosts", quest: "The Instigator's Enchantment", optional: true },
+      ],
+    },
+    {
+      id: "s6",
+      title: "Illyanna Ravenoak",
+      kind: "boss",
+      text:
+        "Take the ramps up from the Court of the Highborne to the ledge above Tendris's area. Illyanna and her bear Ferra are up here. You can skip her if you don't want her loot.",
+      bossIds: ["illyanna-ravenoak"],
+      optional: true,
+    },
+    {
+      id: "s7",
+      title: "Magister Kalendris",
+      kind: "boss",
+      text:
+        "Go down the ramps. Magister Kalendris, a ghostly shadow priest, waits at the bottom. The rare Tsu'zee sometimes spawns nearby, so look around before you pull.",
+      bossIds: ["magister-kalendris", "tsuzee"],
+    },
+    {
+      id: "s8",
+      title: "Prison doorway pylons",
+      kind: "trash",
+      text:
+        "Ahead is the doorway into the Prison of Immol'thar, with one pylon on each side. Clear the elementals at both. When the fifth pylon goes dark, the way to Immol'thar is open.",
+      objectives: [{ text: "Shut down pylons 4 and 5" }],
+    },
+    {
+      id: "s9",
+      title: "Immol'thar",
+      kind: "boss",
+      text:
+        "Walk into the prison. With all five pylons down, Immol'thar can be attacked. The tank holds him just off the middle of the room.",
+      bossIds: ["immolthar"],
+      objectives: [{ text: "Kill Immol'thar", quest: "The Madness Within" }],
+    },
+    {
+      id: "s10",
+      title: "Prince Tortheldrin",
+      kind: "boss",
+      text:
+        "Take the small tunnel out of the prison into the Athenaeum. Prince Tortheldrin is in its south-west corner. After he dies, open the Prince's Chest behind him.",
+      bossIds: ["prince-tortheldrin"],
+      objectives: [
+        { text: "Kill Prince Tortheldrin", quest: "The Madness Within" },
+        { text: "Unfinished Gordok Business (Dire Maul North): take the Gauntlet of Gordok Might from the Prince's Chest", optional: true },
+      ],
+    },
+    {
+      id: "s11",
+      title: "Back to the Shen'dralar Ancient",
+      kind: "travel",
+      text:
+        "Walk back to the Shen'dralar Ancient on the bridge in the Court of the Highborne. Hand in The Madness Within and take his follow-up quest.",
+      objectives: [
+        { text: "Turn in The Madness Within", quest: "The Madness Within" },
+        { text: "Accept The Treasure of the Shen'dralar", quest: "The Treasure of the Shen'dralar" },
+      ],
+    },
+    {
+      id: "s12",
+      title: "The Athenaeum",
+      kind: "loot",
+      text:
+        "Return to the Athenaeum. Open the Treasure of the Shen'dralar chest under the ramp. Click Kariel Winthalus's remains on the floor next to Lorekeeper Lydros. Hand in any class books or Librams, and visit Falrin Treeshaper if you're on the Tier 0.5 chain.",
+      objectives: [
+        { text: "Open the Treasure of the Shen'dralar chest under the ramp", quest: "The Treasure of the Shen'dralar" },
+        { text: "Mourn at Kariel Winthalus's remains", quest: "Elven Legends" },
+        { text: "Give Falrin Treeshaper the banner", quest: "Anthion's Old Friend", optional: true },
+        { text: "Turn in the essence, runes and shards to Falrin", quest: "The Instigator's Enchantment", optional: true },
+      ],
+    },
+    {
+      id: "s13",
+      title: "Lord Hel'nurath ritual",
+      kind: "event",
+      text:
+        "Only for a Warlock finishing the epic mount chain. Go back to Immol'thar's room and start the ritual. Fight off the demon waves, then kill Lord Hel'nurath and the Xorothian Dreadsteed.",
+      bossIds: ["lord-helnurath"],
+      optional: true,
+    },
+    {
+      id: "s14",
+      title: "Leave and hand in",
+      kind: "exit",
+      text:
+        "Leave through the West door, or walk through the Athenaeum into Dire Maul North if you're going there next. Hand in Elven Legends at Feathermoon Stronghold or Camp Mojache.",
+      objectives: [
+        { text: "Alliance: turn in Elven Legends to Scholar Runethorn", quest: "Elven Legends" },
+        { text: "Horde: turn in Elven Legends to Sage Korolusk", quest: "Elven Legends" },
+      ],
+    },
+  ],
+
+  bosses: [
+    {
+      id: "tendris-warpwood",
+      name: "Tendris Warpwood",
+      kind: "boss",
+      location: "The Capital Gardens, the first big courtyard",
+      summary: "A huge corrupted ancient who knocks down everyone in melee range and roots people in place.",
+      abilities: [
+        {
+          name: "Trample",
+          spellId: 5568,
+          description: "Knocks down everyone in melee range.",
+          danger: "medium",
+          counter: "Only the tank and melee DPS stand close. Healers expect bursts of damage on melee.",
+        },
+        {
+          name: "Entangle",
+          spellId: 22994,
+          description: "Roots a player in place. It can't be dispelled.",
+          danger: "medium",
+          counter: "Just wait it out. Stand where being rooted won't leave you out of range.",
+        },
+      ],
+      strategy: [
+        "Kill every wandering Ancient in the gardens first.",
+        "The tank pulls Tendris away from the ranged players and the healer.",
+        "Play through Trample and Entangle. Neither can be avoided, so heal through them.",
+      ],
+    },
+    {
+      id: "illyanna-ravenoak",
+      name: "Illyanna Ravenoak",
+      kind: "optional",
+      location: "On the ledge above Tendris's area, up the ramps from the Court of the Highborne",
+      summary: "A hunter with her bear Ferra. Her ranged attacks are useless if everyone stands in melee range.",
+      abilities: [
+        {
+          name: "Immolation Trap",
+          spellId: 22910,
+          description: "A fire trap that burns whoever triggers it.",
+          danger: "medium",
+          counter: "Watch where you step and heal through the burn.",
+        },
+        {
+          name: "Volley",
+          spellId: 14295,
+          description: "Arrows rain down on an area.",
+          danger: "medium",
+          counter: "Stand in melee range so she can't use it on you.",
+        },
+      ],
+      adds: "Ferra, her bear.",
+      strategy: [
+        "The tank pulls Ferra on top of Illyanna so both are fought in one spot.",
+        "Everyone stands in melee range to shut down her ranged attacks.",
+        "Druids can put Ferra to sleep with Hibernate.",
+        "Kill Illyanna first, then Ferra.",
+      ],
+    },
+    {
+      id: "magister-kalendris",
+      name: "Magister Kalendris",
+      creatureType: "Undead (ghost)",
+      kind: "boss",
+      location: "At the bottom of the ramps down from the Court of the Highborne",
+      summary: "A ghostly shadow priest who takes control of one player at a time.",
+      abilities: [
+        {
+          name: "Mind Blast",
+          spellId: 17287,
+          description: "A shadow nuke.",
+          danger: "medium",
+          counter: "Interrupt it.",
+        },
+        {
+          name: "Mind Flay",
+          spellId: 22919,
+          description: "Channeled shadow damage that also slows.",
+          danger: "medium",
+          counter: "Interrupt it.",
+        },
+        {
+          name: "Dominate Mind",
+          spellId: 7645,
+          description: "He takes control of a player, who then fights for him.",
+          danger: "high",
+          counter: "Crowd-control (CC) that player, for example with Polymorph, until it wears off. If it's the tank, they taunt him back afterwards.",
+        },
+        {
+          name: "Shadow Word: Pain",
+          description: "A shadow damage-over-time effect.",
+          danger: "low",
+          counter: "Dispel it.",
+        },
+      ],
+      strategy: [
+        "Buff Prayer of Shadow Protection or turn on Shadow Resistance Aura before the pull.",
+        "The tank pulls him away from the group. Everyone interrupts Mind Blast and Mind Flay.",
+        "CC whoever he dominates, then heal them back up.",
+      ],
+    },
+    {
+      id: "tsuzee",
+      name: "Tsu'zee",
+      kind: "rare",
+      location: "Near Magister Kalendris, at the bottom of the ramps",
+      summary: "A rare spawn that fights like a rogue. She hits hard, stuns the tank and blinds players.",
+      abilities: [
+        {
+          name: "Backstab",
+          spellId: 7159,
+          description: "Big damage when she's behind her target.",
+          danger: "medium",
+          counter: "The tank keeps her facing them.",
+        },
+        {
+          name: "Gouge",
+          spellId: 12540,
+          description: "Stuns the tank for a moment. She attacks the next person on her threat list.",
+          danger: "medium",
+          counter: "The tank taunts her back as soon as the stun ends.",
+        },
+        {
+          name: "Blind",
+          spellId: 21060,
+          description: "Disorients a player.",
+          danger: "low",
+          counter: "Dispel it.",
+        },
+      ],
+      strategy: [
+        "The tank keeps her turned away from the group.",
+        "When she Gouges the tank, whoever she turns to survives a few seconds until the tank takes her back.",
+        "Dispel Blind.",
+      ],
+    },
+    {
+      id: "immolthar",
+      name: "Immol'thar",
+      kind: "boss",
+      location: "The Prison of Immol'thar, behind the last two pylons",
+      summary: "A trapped beast that teleports players to the middle of the room, calls eyes to help him and enrages at half health.",
+      abilities: [
+        {
+          name: "Teleport",
+          description: "Teleports a player to the middle of the room and wipes their threat. If it's the tank, he attacks whoever is second on threat.",
+          danger: "high",
+          counter: "If the tank gets ported, DPS stop until the tank has him back. Anyone else just walks back to their spot.",
+        },
+        {
+          name: "Infected Bite",
+          spellId: 16128,
+          description: "A bite on the tank that adds extra damage.",
+          danger: "medium",
+          counter: "Tank uses a defensive cooldown; healers focus the tank.",
+        },
+        {
+          name: "Enrage",
+          spellId: 8269,
+          description: "He enrages at 50% health and hits much harder.",
+          danger: "high",
+          counter: "Save cooldowns and big heals for the second half.",
+        },
+        {
+          name: "Eyes",
+          description: "He summons eye adds around the room.",
+          danger: "medium",
+          counter: "Assign one player, ideally a Hunter, to kill them.",
+        },
+      ],
+      strategy: [
+        "Shut down all five pylons first, or you can't get to him.",
+        "Tank him just off the middle of the room.",
+        "One player kills the eyes he summons around the room.",
+        "Save defensive and healing cooldowns for the enrage at 50%.",
+      ],
+      roles: {
+        tank: "Use cooldowns during Infected Bite and the enrage. If you get teleported, run back and taunt.",
+      },
+    },
+    {
+      id: "prince-tortheldrin",
+      name: "Prince Tortheldrin",
+      kind: "final",
+      location: "South-west corner of the Athenaeum, through a short tunnel from Immol'thar's prison",
+      summary: "The last Highborne prince. His Arcane Blast throws people back and resets his threat, so the fight is about patience.",
+      abilities: [
+        {
+          name: "Arcane Blast",
+          spellId: 22920,
+          description: "Knocks back everyone in melee range and wipes his threat.",
+          danger: "high",
+          counter: "Tank him in a corner so you don't fly far. DPS wait until the tank has him again.",
+        },
+        {
+          name: "Whirlwind",
+          spellId: 15578,
+          description: "Spins and hits everyone in melee range.",
+          danger: "medium",
+          counter: "Melee be ready for the damage. Healers keep them topped up.",
+        },
+        {
+          name: "Counterspell",
+          spellId: 20537,
+          description: "Interrupts a caster and locks that spell school.",
+          danger: "low",
+          counter: "Healers, keep a second spell school or a backup heal in mind.",
+        },
+      ],
+      strategy: [
+        "He's only here if all five pylons are down.",
+        "Tank him in a corner to limit the knockback.",
+        "After every Arcane Blast, DPS hold off until the tank has rebuilt threat.",
+        "Open the Prince's Chest behind him afterwards.",
+      ],
+    },
+    {
+      id: "lord-helnurath",
+      name: "Lord Hel'nurath",
+      creatureType: "Demon",
+      kind: "event",
+      location: "Immol'thar's room",
+      summary: "The demon at the end of the Warlock epic mount chain. The ritual's demon waves are the hard part, not Hel'nurath himself.",
+      trigger: "Summoned by the Warlock epic mount ritual in Immol'thar's room, using J'eevee's Jar, the Black Lodestone and the Xorothian Glyphs.",
+      abilities: [
+        {
+          name: "Demon waves",
+          description: "Waves of demons attack during the ritual, including hard-hitting Dread Guards.",
+          danger: "high",
+          counter: "The tank grabs each wave with AoE threat and the group AoEs them down.",
+        },
+      ],
+      adds: "The Xorothian Dreadsteed appears with him.",
+      strategy: [
+        "This is a long event. Healers, save mana.",
+        "The Warlock uses the ritual items at the right times, plus Banish and Enslave Demon. An enslaved Dread Guard helps a lot.",
+        "When Hel'nurath appears, everyone kills him first.",
+        "Then kill the Xorothian Dreadsteed. Keep the Warlock alive the whole time.",
+      ],
+    },
+  ],
+
+  dangers: [
+    {
+      name: "Wandering Ancients",
+      where: "Capital Gardens",
+      threat: "Big patrolling treants. Any that are still alive join the Tendris Warpwood fight.",
+      counter: "Kill each one alone as it walks past, before you pull Tendris.",
+    },
+    {
+      name: "Arcane Aberration",
+      npcId: 11480,
+      where: "Around all five pylons",
+      threat: "Pylon guards. You can't skip them, because every one has to die to shut its pylon down.",
+      counter: "Clear them in small pulls. Watch for patrols wandering into the fight.",
+    },
+    {
+      name: "Mana Remnant",
+      npcId: 11483,
+      where: "Around all five pylons",
+      threat: "The other pylon guard. It also has to die before its pylon goes dark.",
+      counter: "Same as the Aberrations: small pulls, one pylon at a time.",
+    },
+  ],
+
+  loot: [
+    { itemId: 273120, name: "Blueprint: Seed Hybridizer", slot: "Recipe", type: "Herbalism", source: { kind: "boss", bossId: "tendris-warpwood" } },
+    { itemId: 18352, name: "Petrified Bark Shield", slot: "Shield", type: "Shield", source: { kind: "boss", bossId: "tendris-warpwood" } },
+    { itemId: 18353, name: "Stoneflower Staff", slot: "Two-Hand", type: "Staff", source: { kind: "boss", bossId: "tendris-warpwood" } },
+    { itemId: 18390, name: "Tanglemoss Leggings", slot: "Legs", type: "Leather", source: { kind: "boss", bossId: "tendris-warpwood" } },
+    { itemId: 18393, name: "Warpwood Binding", slot: "Waist", type: "Mail", source: { kind: "boss", bossId: "tendris-warpwood" } },
+    { itemId: 18383, name: "Force Imbued Gauntlets", slot: "Hands", type: "Plate", source: { kind: "boss", bossId: "illyanna-ravenoak" } },
+    { itemId: 18349, name: "Gauntlets of Accuracy", slot: "Hands", type: "Mail", source: { kind: "boss", bossId: "illyanna-ravenoak" } },
+    { itemId: 18386, name: "Padre's Trousers", slot: "Legs", type: "Cloth", source: { kind: "boss", bossId: "illyanna-ravenoak" } },
+    { itemId: 18347, name: "Well Balanced Axe", slot: "One-Hand", type: "Axe", source: { kind: "boss", bossId: "illyanna-ravenoak" } },
+    { itemId: 18350, name: "Amplifying Cloak", slot: "Back", type: "Cloak", source: { kind: "boss", bossId: "magister-kalendris" } },
+    { itemId: 18397, name: "Elder Magus Pendant", slot: "Neck", type: "Amulet", source: { kind: "boss", bossId: "magister-kalendris" } },
+    { itemId: 18374, name: "Flamescarred Shoulders", slot: "Shoulder", type: "Leather", source: { kind: "boss", bossId: "magister-kalendris" } },
+    { itemId: 18351, name: "Magically Sealed Bracers", slot: "Wrist", type: "Plate", source: { kind: "boss", bossId: "magister-kalendris" } },
+    { itemId: 18371, name: "Mindtap Talisman", slot: "Trinket", type: "Trinket", source: { kind: "boss", bossId: "magister-kalendris" } },
+    { itemId: 22309, name: "Pattern: Big Bag of Enchantment", slot: "Recipe", type: "Tailoring", source: { kind: "boss", bossId: "magister-kalendris" } },
+    { itemId: 18387, name: "Brightspark Gloves", slot: "Hands", type: "Cloth", source: { kind: "boss", bossId: "tsuzee" } },
+    { itemId: 18345, name: "Murmuring Ring", slot: "Finger", type: "Ring", source: { kind: "boss", bossId: "tsuzee" } },
+    { itemId: 18346, name: "Threadbare Trousers", slot: "Legs", type: "Cloth", source: { kind: "boss", bossId: "tsuzee" } },
+    { itemId: 18384, name: "Bile-etched Spaulders", slot: "Shoulder", type: "Plate", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18372, name: "Blade of the New Moon", slot: "Main Hand", type: "Dagger", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18389, name: "Cloak of the Cosmos", slot: "Back", type: "Cloak", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18394, name: "Demon Howl Wristguards", slot: "Wrist", type: "Mail", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18381, name: "Evil Eye Pendant", slot: "Neck", type: "Amulet", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18391, name: "Eyestalk Cord", slot: "Waist", type: "Leather", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18379, name: "Odious Greaves", slot: "Feet", type: "Mail", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18377, name: "Quickdraw Gloves", slot: "Hands", type: "Leather", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18385, name: "Robe of Everlasting Night", slot: "Chest", type: "Cloth", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18370, name: "Vigilance Charm", slot: "Trinket", type: "Trinket", source: { kind: "boss", bossId: "immolthar" } },
+    { itemId: 18375, name: "Bracers of the Eclipse", slot: "Wrist", type: "Leather", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18373, name: "Chestplate of Tranquility", slot: "Chest", type: "Leather", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18392, name: "Distracting Dagger", slot: "Off Hand", type: "Dagger", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18380, name: "Eldritch Reinforced Legplates", slot: "Legs", type: "Plate", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18395, name: "Emerald Flame Ring", slot: "Finger", type: "Ring", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18382, name: "Fluctuating Cloak", slot: "Back", type: "Cloak", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18396, name: "Mind Carver", slot: "Main Hand", type: "Sword", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18378, name: "Silvermoon Leggings", slot: "Legs", type: "Mail", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18388, name: "Stoneshatter", slot: "Ranged", type: "Crossbow", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18376, name: "Timeworn Mace", slot: "One-Hand", type: "Mace", source: { kind: "boss", bossId: "prince-tortheldrin" } },
+    { itemId: 18757, name: "Diabolic Mantle", slot: "Shoulder", type: "Cloth", source: { kind: "boss", bossId: "lord-helnurath" } },
+    { itemId: 18756, name: "Dreadguard's Protector", slot: "Shield", type: "Shield", source: { kind: "boss", bossId: "lord-helnurath" } },
+    { itemId: 18754, name: "Fel Hardened Bracers", slot: "Wrist", type: "Plate", source: { kind: "boss", bossId: "lord-helnurath" } },
+    { itemId: 18755, name: "Xorothian Firestick", slot: "Ranged", type: "Gun", source: { kind: "boss", bossId: "lord-helnurath" } },
+    { itemId: 252894, name: "Pattern: Warbear Helm", slot: "Recipe", type: "Leatherworking", source: { kind: "trash", label: "Eldreth Seether" } },
+    { itemId: 18344, name: "Stonebark Gauntlets", slot: "Hands", type: "Leather", source: { kind: "trash", label: "Ironbark Protector" } },
+    {
+      itemId: 18337,
+      name: "Orphic Bracers",
+      slot: "Wrist",
+      type: "Cloth",
+      source: { kind: "trash", label: "Zone drop" },
+      note: "Listed as a Dire Maul zone drop. In original Classic it came from arcane elementals in this wing.",
+    },
+    {
+      itemId: 18338,
+      name: "Wand of Arcane Potency",
+      slot: "Ranged",
+      type: "Wand",
+      source: { kind: "trash", label: "Zone drop" },
+      note: "Listed as a Dire Maul zone drop. In original Classic it came from arcane elementals in this wing.",
+    },
+    {
+      itemId: 18339,
+      name: "Eidolon Cloak",
+      slot: "Back",
+      type: "Cloak",
+      source: { kind: "trash", label: "Zone drop" },
+      note: "Listed as a Dire Maul zone drop. In original Classic it came from ghosts in this wing.",
+    },
+    {
+      itemId: 18340,
+      name: "Eidolon Talisman",
+      slot: "Neck",
+      type: "Amulet",
+      source: { kind: "trash", label: "Zone drop" },
+      note: "Listed as a Dire Maul zone drop. In original Classic it came from trash in this wing.",
+    },
+    {
+      itemId: 18343,
+      name: "Petrified Band",
+      slot: "Finger",
+      type: "Ring",
+      source: { kind: "trash", label: "Zone drop" },
+      note: "Listed as a Dire Maul zone drop. In original Classic it came from treants and ancients in this wing.",
+    },
+    { itemId: 282712, name: "Libram of Binding", slot: "", type: "Book", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing. Turn in at the Athenaeum for an Arcanum." },
+    { itemId: 18333, name: "Libram of Focus", slot: "", type: "Book", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing. Turn in at the Athenaeum for an Arcanum." },
+    { itemId: 18334, name: "Libram of Protection", slot: "", type: "Book", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing. Turn in at the Athenaeum for an Arcanum." },
+    { itemId: 18332, name: "Libram of Rapidity", slot: "", type: "Book", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing. Turn in at the Athenaeum for an Arcanum." },
+    { itemId: 15988, name: "Resplendent Orb", slot: "Off Hand", type: "Held In Off-hand", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing." },
+    { itemId: 14326, name: "Resplendent Robes", slot: "Chest", type: "Cloth", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing." },
+    { itemId: 14811, name: "Warstrike Chestguard", slot: "Chest", type: "Mail", source: { kind: "trash", label: "Zone drop" }, note: "Any Dire Maul wing." },
+  ],
+
+  tips: [
+    { role: "all", text: "Count pylons as you go. If even one is still glowing, you can't get to Immol'thar, and Prince Tortheldrin won't show up." },
+    { role: "dps", text: "Hunters are great at killing the eyes Immol'thar summons around the room." },
+    { role: "healer", text: "Bring Prayer of Shadow Protection, or ask a Paladin for Shadow Resistance Aura, before Magister Kalendris." },
+    { role: "tank", text: "Fight Tortheldrin in a corner. After every Arcane Blast he starts again at zero threat, so build it back quickly." },
+    {
+      role: "all",
+      text: "Coming back only for the Athenaeum (Lorekeepers, Falrin, books)? Enter through Dire Maul North and use the door on its lower level instead. With care, you can get there without a fight.",
+    },
+  ],
+
+  sources: [
+    { label: "Warcraft Tavern: Dire Maul overview", url: "https://www.warcrafttavern.com/forever/guides/dire-maul/" },
+    { label: "Warcraft Tavern: Dire Maul West guide", url: "https://www.warcrafttavern.com/forever/guides/dire-maul-west/" },
+    { label: "Warcraft Tavern: Dire Maul West quests", url: "https://www.warcrafttavern.com/forever/guides/dire-maul-west-quests/" },
+    { label: "Warcraft Tavern: Tier 0.5 (Dungeon Set 2) quest chain", url: "https://www.warcrafttavern.com/forever/guides/dungeon-set-2-quests/" },
+    { label: "Warcraft Tavern (Classic): Dire Maul West guide", url: "https://warcrafttavern.com/wow-classic/guides/dire-maul-west" },
+    { label: "Warcraft Wiki: Orphic Bracers (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Orphic_Bracers" },
+    { label: "Warcraft Wiki: Eidolon Cloak (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Eidolon_Cloak" },
+    { label: "Warcraft Wiki: Petrified Band (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Petrified_Band" },
+    { label: "Warcraft Wiki: Wand of Arcane Potency (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Wand_of_Arcane_Potency" },
+    { label: "Warcraft Wiki: Eidolon Talisman (Classic drop source)", url: "https://warcraft.wiki.gg/wiki/Eidolon_Talisman" },
+    { label: "Warcraft Wiki: Eldreth Seether", url: "https://warcraft.wiki.gg/wiki/Eldreth_Seether" },
+  ],
+  updated: "2026-12-15",
+};
+
+export default dungeon;

@@ -7,6 +7,8 @@ import d_blackrock_depths from "./blackrock-depths";
 import d_city_of_dalaran from "./city-of-dalaran";
 import d_deadmines from "./deadmines";
 import d_dire_maul_east from "./dire-maul-east";
+import d_dire_maul_north from "./dire-maul-north";
+import d_dire_maul_west from "./dire-maul-west";
 import d_drowned_city from "./drowned-city";
 import d_excavation_site_wetlands from "./excavation-site-wetlands";
 import d_gnomeregan from "./gnomeregan";
@@ -26,6 +28,8 @@ import d_scholomance from "./scholomance";
 import d_shadowfang_keep from "./shadowfang-keep";
 import d_shapers_terrace from "./shapers-terrace";
 import d_stockade from "./stockade";
+import d_stratholme_main_gate from "./stratholme-main-gate";
+import d_stratholme_service_gate from "./stratholme-service-gate";
 import d_sunken_temple from "./sunken-temple";
 import d_uldaman from "./uldaman";
 import d_upper_blackrock_spire from "./upper-blackrock-spire";
@@ -40,6 +44,8 @@ export const dungeons: Dungeon[] = [
   d_city_of_dalaran,
   d_deadmines,
   d_dire_maul_east,
+  d_dire_maul_north,
+  d_dire_maul_west,
   d_drowned_city,
   d_excavation_site_wetlands,
   d_gnomeregan,
@@ -59,6 +65,8 @@ export const dungeons: Dungeon[] = [
   d_shadowfang_keep,
   d_shapers_terrace,
   d_stockade,
+  d_stratholme_main_gate,
+  d_stratholme_service_gate,
   d_sunken_temple,
   d_uldaman,
   d_upper_blackrock_spire,
