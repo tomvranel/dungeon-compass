@@ -16,7 +16,7 @@ const dungeon: Dungeon = {
   summary:
     "The Temple of Atal'Hakkar: a troll temple half sunk in a swamp lake, where Atal'ai priests tried to summon the blood god Hakkar and green dragons now stand guard. Come for the level 50 class quests and the dragon loot.",
   atAGlance: [
-    "Every class has a level 50 quest here, and most other quests start far away (Tanaris, Feralas, the Hinterlands). Collect them before you travel.",
+    "Every class has its own quest here, and most other quests start far away (Tanaris, Feralas, the Hinterlands). Collect them before you travel.",
     "The portal is hidden deep inside the outer temple, past level 46–48 elites. Follow the step-by-step directions in Getting there.",
     "Kill all six troll mini-bosses on the upper balconies first. That drops the barrier to Jammal'an and starts the chain of dragon bosses that leads to the last boss.",
     "Kill every green dragonkin in the temple before you pull the Shade of Eranikus. Any that are still alive run in to help him.",
@@ -85,7 +85,7 @@ const dungeon: Dungeon = {
     ],
     warnings: [
       "The outer temple is full of level 46–48 elites in narrow halls. Travel there as a group.",
-      "Alliance: Stonard, a guarded Horde town, sits in the middle of the swamp. Ride around it.",
+      "Alliance: Stonard is a Horde town in the swamp and its guards will attack you. Ride around it.",
     ],
   },
 
@@ -105,7 +105,7 @@ const dungeon: Dungeon = {
       kind: "puzzle",
       title: "Statue order for Atal'alarion",
       description:
-        "Six Atal'ai Statues (big stone snakes) stand on the balconies around the Pit of Refuse. Click them in this order: South, North, Southwest, Southeast, Northwest, Northeast. Each one glows green when it's right, and a wrong click earns you a curse. After the sixth, Atal'alarion appears in the pool below.",
+        "Six Atal'ai Statues (big stone snakes) stand on the balconies around the Pit of Refuse. Click them in this order: South, North, Southwest, Southeast, Northwest, Northeast. Each one glows green when it's right, and a wrong click earns you a curse. After the sixth, Atal'alarion appears in the central pit below.",
       stepId: "s3",
       optional: true,
     },
@@ -156,7 +156,6 @@ const dungeon: Dungeon = {
       minLevel: 38,
       giver: "Brohann Caskbelly, Dwarven District, Stormwind",
       giverNpcId: 5384,
-      shareable: true,
       prerequisite:
         "Long chain from Brohann Caskbelly starting with 'In Search of The Temple': find the temple, visit Falstad Wildhammer and Gryphon Master Talonaxe at Aerie Peak, then bring Rhapsody Shindigger (east of Aerie Peak) 3 Roc Gizzards (Tanaris), 3 Ironfur Livers and 3 Groddoc Livers (Feralas).",
       objectives: ["Collect 10 Atal'ai Tablets inside and outside the dungeon"],
@@ -172,7 +171,6 @@ const dungeon: Dungeon = {
       minLevel: 47,
       giver: "Gregan Brewspewer, small camp near the Twin Colossals, Feralas",
       giverNpcId: 7775,
-      shareable: true,
       prerequisite:
         "Do 'Muigin and Larion' for Muigin at Marshal's Refuge, Un'Goro Crater (bring 15 Bloodpetal). He sends you to Gregan.",
       objectives: ["Collect 5 Atal'ai Haze from Deep Lurkers, Murk Worms and Saturated Oozes"],
@@ -197,7 +195,6 @@ const dungeon: Dungeon = {
       minLevel: 38,
       giver: "Fel'zerul, Stonard, Swamp of Sorrows",
       giverNpcId: 1443,
-      shareable: true,
       prerequisite:
         "Do 'Pool of Tears' for Fel'zerul (loot Atal'ai Artifacts from the lake bed around the temple), then speak to the Atal'ai Exile at Shadra'Alor in the Hinterlands and report back.",
       objectives: ["Collect 20 Fetish of Hakkar from trolls inside and outside the dungeon"],
@@ -236,7 +233,6 @@ const dungeon: Dungeon = {
       minLevel: 46,
       giver: "Marvon Rivetseeker, Broken Pillar, central Tanaris",
       giverNpcId: 7771,
-      shareable: true,
       prerequisite: "'The Sunken Temple' from Angelas Moonbreeze (Alliance) or Witch Doctor Uzer'i (Horde).",
       objectives: ["Take the Stone Circle from Marvon's Chest, a gold box outside a goblin house in Ratchet"],
       turnIn: "Marvon Rivetseeker",
@@ -261,7 +257,6 @@ const dungeon: Dungeon = {
       minLevel: 46,
       giver: "Marvon Rivetseeker, Broken Pillar, central Tanaris",
       giverNpcId: 7771,
-      shareable: true,
       prerequisite: "Finish 'The Stone Circle'.",
       objectives: [
         "Click the six Atal'ai Statues in the right order to summon Atal'alarion",
@@ -383,7 +378,6 @@ const dungeon: Dungeon = {
       minLevel: 50,
       giver: "Commander Ashlam Valorfist, Chillwind Camp, Western Plaguelands",
       giverNpcId: 10838,
-      shareable: true,
       prerequisite:
         "Paladin trainer: 'Chillwind Point'. Then 20 Minion's Scourgestones (wear an Argent Dawn Commission to loot them) for High Priest Thel'danis in Uther's Tomb.",
       objectives: ["Loot 2 Amber, 2 Blue and 2 Green Voodoo Feathers from the troll mini-bosses"],
@@ -499,11 +493,28 @@ const dungeon: Dungeon = {
       title: "Outer temple to the portal",
       kind: "entrance",
       text:
-        "Swim to the temple and work down through the flooded outer halls to the portal in the Hall of Bones (full directions in Getting there). The elites out here count for some quests, and the Broken Hall has free tablets.",
+        "Swim out to the temple and work down through the flooded outer halls to the portal in the Hall of Bones (full directions in Getting there). Trolls out here already count for the Fetish of Hakkar, and the Broken Hall has free tablets.",
       objectives: [
+        { text: "(Alliance) Have Into The Temple of Atal'Hakkar from Brohann Caskbelly (Stormwind)", quest: "Into The Temple of Atal'Hakkar" },
+        { text: "(Alliance) Have Haze of Evil from Gregan Brewspewer (Feralas)", quest: "Haze of Evil" },
+        { text: "(Horde) Have The Temple of Atal'Hakkar from Fel'zerul (Stonard)", quest: "The Temple of Atal'Hakkar" },
+        { text: "(Horde) Have Zapper Fuel from Liv Rizzlefix (Ratchet)", quest: "Zapper Fuel" },
+        { text: "Have Into the Depths from Marvon Rivetseeker (Tanaris)", quest: "Into the Depths" },
+        { text: "Have Secret of the Circle from Marvon Rivetseeker (Tanaris)", quest: "Secret of the Circle" },
+        { text: "Have Jammal'an the Prophet from the Atal'ai Exile (The Hinterlands)", quest: "Jammal'an the Prophet" },
+        { text: "Have The God Hakkar from Yeh'kinya (Tanaris), and bring the egg", quest: "The God Hakkar", optional: true },
+        { text: "Druids: have A Better Ingredient", quest: "A Better Ingredient", optional: true },
+        { text: "Hunters: have The Green Drake", quest: "The Green Drake", optional: true },
+        { text: "Mages: have Destroy Morphaz", quest: "Destroy Morphaz", optional: true },
+        { text: "Paladins: have Forging the Mightstone", quest: "Forging the Mightstone", optional: true },
+        { text: "Priests: have Blood of Morphaz", quest: "Blood of Morphaz", optional: true },
+        { text: "Rogues: have The Azure Key", quest: "The Azure Key", optional: true },
+        { text: "Shamans: have Da Voodoo", quest: "Da Voodoo", optional: true },
+        { text: "Warlocks: have Trolls of a Feather", quest: "Trolls of a Feather", optional: true },
+        { text: "Warriors: have Voodoo Feathers", quest: "Voodoo Feathers", optional: true },
         { text: "Pick up the Atal'ai Tablets in the Broken Hall (three spawn there, one underwater)", quest: "Into The Temple of Atal'Hakkar" },
-        { text: "Start looting Fetish of Hakkar from trolls, outside and inside", quest: "The Temple of Atal'Hakkar" },
-        { text: "Grab the library Book on the temple's top level", optional: true },
+        { text: "Start looting Fetish of Hakkar from trolls", quest: "The Temple of Atal'Hakkar" },
+        { text: "Grab the library Book (Sanguine Sorcery) on the temple's top level", optional: true },
       ],
       warnings: ["Level 46–48 elites patrol the narrow outer halls. Don't split up."],
     },
@@ -512,13 +523,14 @@ const dungeon: Dungeon = {
       title: "Pit of Refuse",
       kind: "trash",
       text:
-        "From the portal, head right to the Pit of Refuse: a ring of halls around a pool, with balconies looking down on it. Spawn of Hakkar patrols the ring. Clear your way round and find the Altar of Hakkar at the top of the steps down into the pit.",
+        "From the portal, head right to the Pit of Refuse, the lower part of the temple. A hallway runs in a ring around a central pit, with tunnels off it to balconies that look down into the pit. Spawn of Hakkar patrols the ring. The Altar of Hakkar is at the top of the steps down into the pit.",
       bossIds: ["spawn-of-hakkar"],
       objectives: [
         { text: "Click the Altar of Hakkar", quest: "Into the Depths" },
         { text: "Loot Atal'ai Haze from Deep Lurkers, Murk Worms and Saturated Oozes", quest: "Haze of Evil" },
         { text: "Loot Atal'ai Haze from Deep Lurkers, Murk Worms and Saturated Oozes", quest: "Zapper Fuel" },
       ],
+      warnings: ["Don't try to reach this pit by jumping through the hole in the floor above. The fall will almost certainly kill you."],
       optional: true,
     },
     {
@@ -526,7 +538,7 @@ const dungeon: Dungeon = {
       title: "Atal'alarion",
       kind: "event",
       text:
-        "Go to the balconies around the pit. Click the six Atal'ai Statues in this order: South, North, Southwest, Southeast, Northwest, Northeast. Atal'alarion appears in the pool in the middle. Afterwards, click the Idol of Hakkar in the water behind where he stood.",
+        "Visit the balconies around the pit. Each has a big stone snake statue: click them in this order: South, North, Southwest, Southeast, Northwest, Northeast. Atal'alarion appears in the middle of the pit. Afterwards, click the Idol of Hakkar in the water behind where he stood.",
       bossIds: ["atalalarion"],
       objectives: [
         { text: "Click the statues in order: S, N, SW, SE, NW, NE", quest: "Secret of the Circle" },
@@ -538,17 +550,17 @@ const dungeon: Dungeon = {
     },
     {
       id: "s4",
-      title: "Upper ring",
+      title: "Up to the troll ring",
       kind: "travel",
       text:
-        "Walk back to the portal and take the stairs up to the upper ring, a circular hallway around the middle of the temple. Pick a direction and keep going the same way, so you clear it in one lap.",
+        "Go back past the portal and take the stairs up to the top of the temple, where a circular hallway runs all the way round. Pick a direction and keep going the same way, so you clear the ring in one lap.",
     },
     {
       id: "s5",
       title: "Troll balconies",
       kind: "boss",
       text:
-        "Six troll mini-bosses stand on balconies that look down on the Pit of Sacrifice. Four are up stairways on the outer wall of the ring and two on the inner wall. Clear each landing, then kill the troll. When the sixth dies, Jammal'an's barrier drops.",
+        "Six troll mini-bosses wait on platforms that look down on the Pit of Sacrifice. Stairways lead to them: four from the outer side of the ring and two from the inner side. Clear each landing first, then kill the troll. When the sixth dies, Jammal'an's barrier drops.",
       bossIds: ["troll-mini-bosses"],
       objectives: [
         { text: "Loot 2 Amber (Gasher, Zul'Lor), 2 Blue (Hukku, Mijan) and 2 Green (Loro, Zolo) Voodoo Feathers", quest: "Forging the Mightstone" },
@@ -560,8 +572,7 @@ const dungeon: Dungeon = {
       shortcuts: [
         {
           kind: "jump",
-          text: "After the last troll, jump off its balcony together into the Pit of Sacrifice instead of walking round. Pick one dragonkin pack to land on and be ready to fight straight away with big heals. Aim away from the hole in the middle.",
-          toStep: "s6",
+          text: "After the last troll, jump off its platform together into the Pit of Sacrifice instead of walking all the way round. Choose one dragonkin pack to land on, be ready to fight at once, and keep big heals up. Aim well away from the hole in the middle.",
         },
       ],
     },
@@ -570,23 +581,23 @@ const dungeon: Dungeon = {
       title: "Pit of Sacrifice",
       kind: "trash",
       text:
-        "Get down to the Pit of Sacrifice, the big central room: either jump from the balcony, or walk back to the portal and take the left-hand path. Clear the dragonkin packs, staying well clear of the hole in the middle of the floor.",
+        "Get down into the Pit of Sacrifice, the big central room: either jump from a troll platform, or go back to the portal and take the path on the left. Clear enough dragonkin to reach the eastern passage, and stay well clear of the hole in the middle of the floor.",
       shortcuts: [
         {
           kind: "drop",
-          text: "With Slow Fall or Levitate, you can drop through the central hole straight into the Pit of Refuse pool, where Atal'alarion is summoned.",
+          text: "With Slow Fall or Levitate, you can float down through the central hole. It lands you in the shallow pool where Atal'alarion is summoned.",
           toStep: "s3",
           fromClassic: true,
         },
       ],
-      warnings: ["The hole in the centre drops all the way to the Pit of Refuse. Without Slow Fall or Levitate, the fall kills you."],
+      warnings: ["The hole in the centre drops straight to the Pit of Refuse. Without Slow Fall or Levitate, the fall will probably kill you."],
     },
     {
       id: "s7",
       title: "Lair of the Chosen",
       kind: "boss",
       text:
-        "Take the eastern passage out of the Pit of Sacrifice. It bends north into a hall full of trolls and Atal'ai Deathwalkers. Clear every pack in the room first, then pull Jammal'an the Prophet and Ogom the Wretched together.",
+        "Take the eastern passage out of the Pit of Sacrifice. It bends north into a long room full of trolls and Atal'ai Deathwalkers. Clear every pack in it first, then pull Jammal'an the Prophet and Ogom the Wretched, who fight together.",
       bossIds: ["jammalan-the-prophet", "ogom-the-wretched"],
       objectives: [{ text: "Loot the Head of Jammal'an", quest: "Jammal'an the Prophet" }],
     },
@@ -595,7 +606,7 @@ const dungeon: Dungeon = {
       title: "Weaver and Dreamscythe",
       kind: "boss",
       text:
-        "Back in the Pit of Sacrifice, Weaver and Dreamscythe now fly patrols around the room. Pull them one at a time with a ranged pull and drag each into a side hallway, away from the hole and any other dragonkin.",
+        "Back in the Pit of Sacrifice, Weaver and Dreamscythe now patrol the room along the same path. Pull one at a time with a ranged pull and drag it into a hallway, away from the hole and any other dragonkin.",
       bossIds: ["weaver-and-dreamscythe"],
     },
     {
@@ -603,7 +614,7 @@ const dungeon: Dungeon = {
       title: "Hazzas and Morphaz",
       kind: "boss",
       text:
-        "When both are dead, Hazzas and Morphaz appear and patrol near the southern hallway to the Shade of Eranikus. You can't pull them apart, so pull both into a hallway and fight them together.",
+        "When both are dead, Hazzas and Morphaz appear and patrol together near the southern hallway, the way to the Shade. You can't split them, so pull both into a hallway and fight them at once.",
       bossIds: ["hazzas-and-morphaz"],
       objectives: [
         { text: "Loot the Tooth of Morphaz", quest: "The Green Drake" },
@@ -627,7 +638,7 @@ const dungeon: Dungeon = {
       title: "Shade of Eranikus",
       kind: "boss",
       text:
-        "Take the southern hallway to the Shade's chamber. Before you pull, make sure every dragonkin in the temple is dead, or they all join in. Kill the Shade, then check his loot for the Essence of Eranikus.",
+        "Follow the southern hallway to the large room where the Shade waits alone. Before you pull, make sure every dragonkin in the temple is dead, or they will all rush in. After the kill, check his loot for the Essence of Eranikus.",
       bossIds: ["shade-of-eranikus"],
       objectives: [
         { text: "Kill the Shade of Eranikus (Legacy credit)" },
@@ -637,14 +648,31 @@ const dungeon: Dungeon = {
     },
     {
       id: "s12",
-      title: "Way out",
+      title: "Way out and turn-ins",
       kind: "exit",
       text:
-        "Leave by the north staircase, or hearth. Most turn-ins are far away (Tanaris, Un'Goro, Azshara, Felwood, Stormwind or Stonard), so plan the trip before you go.",
+        "Go back to the Pit of Sacrifice and take the north stairs, or use your Hearthstone. The turn-ins are spread across the world, so plan the trip.",
+      objectives: [
+        { text: "(Alliance) Turn in Into The Temple of Atal'Hakkar to Brohann Caskbelly (Stormwind)", quest: "Into The Temple of Atal'Hakkar" },
+        { text: "(Alliance) Turn in Haze of Evil to Muigin (Un'Goro Crater)", quest: "Haze of Evil" },
+        { text: "(Horde) Turn in The Temple of Atal'Hakkar to Fel'zerul (Stonard)", quest: "The Temple of Atal'Hakkar" },
+        { text: "(Horde) Turn in Zapper Fuel to Larion (Un'Goro Crater)", quest: "Zapper Fuel" },
+        { text: "Turn in Jammal'an the Prophet to the Atal'ai Exile (The Hinterlands)", quest: "Jammal'an the Prophet" },
+        { text: "Turn in The God Hakkar to Yeh'kinya (Tanaris)", quest: "The God Hakkar", optional: true },
+        { text: "Druids: bring the Putrid Vine to Torwa Pathfinder (Un'Goro Crater)", quest: "A Better Ingredient", optional: true },
+        { text: "Hunters: bring the Tooth of Morphaz to Ogtinc (Azshara)", quest: "The Green Drake", optional: true },
+        { text: "Mages: bring the Arcane Shard to Archmage Xylem (Azshara)", quest: "Destroy Morphaz", optional: true },
+        { text: "Paladins: bring the feathers to Commander Ashlam Valorfist (Western Plaguelands)", quest: "Forging the Mightstone", optional: true },
+        { text: "Priests: bring the Blood of Morphaz to Greta Mosshoof (Felwood)", quest: "Blood of Morphaz", optional: true },
+        { text: "Rogues: bring the Azure Key to Lord Jorach Ravenholdt (Alterac Mountains)", quest: "The Azure Key", optional: true },
+        { text: "Shamans: bring the feathers to Bath'rah the Windwatcher (Alterac Mountains)", quest: "Da Voodoo", optional: true },
+        { text: "Warlocks: bring the feathers to Impsy (Felwood)", quest: "Trolls of a Feather", optional: true },
+        { text: "Warriors: bring the feathers to the Fallen Hero of the Horde (Swamp of Sorrows)", quest: "Voodoo Feathers", optional: true },
+      ],
       shortcuts: [
         {
           kind: "drop",
-          text: "With Slow Fall or Levitate, drop through the hole in the Pit of Sacrifice to get back down to the portal level fast.",
+          text: "With Slow Fall or Levitate, float down through the hole in the Pit of Sacrifice to the Pit of Refuse, then walk back to the portal from there.",
           fromClassic: true,
         },
       ],
@@ -659,7 +687,7 @@ const dungeon: Dungeon = {
       creatureType: "Beast (wind serpent)",
       kind: "optional",
       location: "Patrols the ring of halls around the Pit of Refuse",
-      summary: "A wind serpent that puts a long acid damage-over-time effect on people. Hunters often come here to tame it.",
+      summary: "A wind serpent that puts a long acid damage-over-time effect on people. Hunters prize it as a pet.",
       abilities: [
         {
           name: "Acid of Hakkar",
@@ -679,9 +707,9 @@ const dungeon: Dungeon = {
       id: "atalalarion",
       name: "Atal'alarion",
       npcId: 8580,
-      creatureType: "Humanoid (troll)",
+      creatureType: "Humanoid",
       kind: "optional",
-      location: "Summoned in the pool at the bottom of the Pit of Refuse",
+      location: "Summoned in the middle of the Pit of Refuse",
       summary: "The Guardian of the Idol. He hits hard, knocks people flying and can lose track of his target.",
       trigger: "Click the six Atal'ai Statues in the order South, North, Southwest, Southeast, Northwest, Northeast.",
       abilities: [
@@ -855,7 +883,7 @@ const dungeon: Dungeon = {
       npcId: 5720,
       creatureType: "Dragonkin (green drakes)",
       kind: "event",
-      location: "Fly patrols around the Pit of Sacrifice",
+      location: "Patrol the Pit of Sacrifice",
       summary: "Two green drakes that appear when Jammal'an dies. You can pull them one at a time.",
       trigger: "They appear when Jammal'an the Prophet dies.",
       abilities: [
@@ -886,7 +914,7 @@ const dungeon: Dungeon = {
       npcId: 5719,
       creatureType: "Dragonkin (green drakes)",
       kind: "event",
-      location: "Near the southern hallway that leads to the Shade of Eranikus",
+      location: "Patrol near the southern hallway that leads to the Shade of Eranikus",
       summary: "The second drake pair, with the same breath and knockback. They can't be split, so you fight both at once. Morphaz carries several class quest items.",
       trigger: "They appear when Weaver and Dreamscythe are both dead.",
       abilities: [
@@ -1002,11 +1030,11 @@ const dungeon: Dungeon = {
       strategy: [
         "Clear every dragonkin in the temple first, or they run in to help him.",
         "Tank him where he stands, facing away from the group.",
-        "Plan the sleep: a hunter pet can tank until his first Deep Slumber, or a second tank takes over while the main tank sleeps.",
+        "Plan the sleep: let a pet tank him until his first Deep Slumber, or have a second tank take over while the main tank sleeps.",
         "Ranged stay at maximum range and out of the front. Healers save mana for a long fight.",
       ],
       roles: {
-        tank: "Expect to be stunned by War Stomp often, so you can't block or dodge for a while. Use cooldowns early.",
+        tank: "War Stomp stuns you again and again, and you can't block while stunned. Agree beforehand who takes over during Deep Slumber.",
         healer: "Pace your mana. This fight goes on much longer than most 5-player bosses.",
       },
     },
@@ -1099,7 +1127,7 @@ const dungeon: Dungeon = {
     },
     {
       role: "all",
-      text: "Stone troll masks mark the stairways that lead up to the troll mini-bosses' balconies.",
+      text: "Stone blocks carved with masks mark the stairways to the troll mini-bosses. Clear the landing, then take the hallway on that floor rather than carrying on down the stairs.",
       fromClassic: true,
     },
     {
@@ -1123,12 +1151,18 @@ const dungeon: Dungeon = {
       role: "all",
       text: "Collecting library books? The Sanguine Sorcery book lies on the temple's top level, so you can grab it before you head down.",
     },
+    {
+      role: "all",
+      text: "Rogues: the Mossy Footlockers at the temple are good Lockpicking practice from 175 up to 200 skill.",
+    },
   ],
 
   sources: [
     { label: "Warcraft Tavern: Sunken Temple guide", url: "https://www.warcrafttavern.com/forever/guides/sunken-temple/" },
     { label: "Warcraft Tavern: Sunken Temple quests", url: "https://www.warcrafttavern.com/forever/guides/sunken-temple-quests/" },
     { label: "Warcraft Tavern: Library books (temple location)", url: "https://www.warcrafttavern.com/forever/guides/library-books/" },
+    { label: "Warcraft Tavern: Lockpicking guide (Mossy Footlockers)", url: "https://www.warcrafttavern.com/forever/guides/lockpicking/" },
+    { label: "Warcraft Tavern: Zul'Farrak quests (egg chain start)", url: "https://www.warcrafttavern.com/forever/guides/zulfarrak-quests/" },
     { label: "Warcraft DB (Forever): Temple of Atal'Hakkar encounters, loot and quest data", url: "https://forever.warcraftdb.com/data/instance/16" },
     { label: "Warcraft Wiki: original Temple of Atal'Hakkar layout", url: "https://warcraft.wiki.gg/wiki/Temple_of_Atal%27Hakkar_(original)" },
   ],

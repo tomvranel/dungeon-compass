@@ -10,7 +10,6 @@ const dungeon: Dungeon = {
   continent: "Eastern Kingdoms",
   groupSize: 5,
   biome: "Undead-infested sewers, then magic-warped city streets",
-  estMinutes: [60, 90],
   newPlayerDifficulty: 3,
   questFaction: "both",
   summary:
@@ -19,7 +18,7 @@ const dungeon: Dungeon = {
     "Someone in the group needs the Dalaran Sewer Key to open the gate. Alliance gets it after a short breadcrumb from Southshore; Horde must finish an attunement chain from Tarren Mill first, which starts at level 30.",
     "After the sewers you can do the street bosses in any order. You just have to end at the Violet Citadel, where Archmage Modera opens a portal to the last boss.",
     "Most damage on the streets is arcane, which warrior and paladin tanks can't block. Mana Phantoms burn mana, so bring interrupts and plenty of water.",
-    "Lyn the Ignored is a secret boss. Summoning it takes the Tome of Dalaran, which you make from the Black Tome at the end of Shadowfang Keep.",
+    "One of the eight bosses, Lyn the Ignored, is hidden. You can only summon it with the Tome of Dalaran, which you make from the Black Tome in Arugal's room in Shadowfang Keep.",
     "Starving Arcane and Source of Power need more kills than one run usually gives your group, so expect to come back.",
   ],
   legacy: {
@@ -56,7 +55,7 @@ const dungeon: Dungeon = {
         from: "The Sepulcher",
         steps: [
           "Fly to the Sepulcher in Silverpine Forest.",
-          "Head east toward the lake. A short swim takes you to the sewer gate at 69.3, 45.6.",
+          "Run east to the sewer gate at 69.3, 45.6, with a short swim on the way. It's much quicker than coming from Tarren Mill.",
           "You need your own Dalaran Sewer Key from the Tarren Mill attunement chain unless someone in your group has one (see Requirements).",
         ],
       },
@@ -108,7 +107,7 @@ const dungeon: Dungeon = {
       kind: "summon",
       title: "Lyn the Ignored's summoning circle",
       description:
-        "A side passage near the sewer exit leads to a square room with a summoning circle on the floor. Use the circle while carrying the Tome of Dalaran to summon Lyn the Ignored.",
+        "Past the Underbelly, where the ramp leads up out of the sewers, a side passage branches off to a square room. Someone carrying the Tome of Dalaran can use the circle drawn on its floor to summon Lyn the Ignored.",
       stepId: "s4",
       optional: true,
     },
@@ -123,7 +122,7 @@ const dungeon: Dungeon = {
       kind: "event",
       title: "Archmage Modera's portal",
       description:
-        "On the steps of the Violet Citadel, talk to Archmage Modera. She goes inside and opens a portal to the Violet Chamber, where the Shade of the Archmage waits.",
+        "Archmage Modera waits on the front steps of the Violet Citadel. Speak with her and she heads inside and opens a portal into the Violet Chamber. The Shade of the Archmage spawns once you enter.",
       stepId: "s12",
     },
   ],
@@ -175,7 +174,7 @@ const dungeon: Dungeon = {
       id: 92489,
       name: "Power Overwhelming",
       faction: "alliance",
-      giver: "High Sorcerer Andromath, top of the Wizard's Sanctum in the Mage Quarter, Stormwind (48.9, 87.7)",
+      giver: "High Sorcerer Andromath, Wizard's Sanctum (top floor), Mage Quarter, Stormwind (48.9, 87.7)",
       objectives: ["Kill the Arcanic Enigma"],
       turnIn: "High Sorcerer Andromath",
       xp: 9400,
@@ -210,7 +209,7 @@ const dungeon: Dungeon = {
       turnIn: "Image of Archmage Modera",
       xp: 9400,
       notes:
-        "It leads to 'Friend of the Kirin Tor': take the mote into the real Dalaran to Archmage Celindra in the Violet Citadel (14.2, 60.1). That's your introduction to the city.",
+        "It leads to 'Friend of the Kirin Tor': carry the mote into the real Dalaran and hand it to Archmage Celindra, who is in the Violet Citadel (14.2, 60.1). That's your introduction to the city.",
     },
   ],
 
@@ -254,7 +253,7 @@ const dungeon: Dungeon = {
       objectives: [{ text: "Horde: kill Atrexis the Grave Knight", quest: "The Grave Knight" }],
       warnings: [
         "Mindless Horrors cast fear, which can send people running into other packs. A shaman's Tremor Totem helps.",
-        "Kirin Tor Necromancers raise 2 Skeletons at a time and cast Unholy Frenzy on themselves and their allies. The tank holds the Skeletons; a shaman can Purge the Frenzy.",
+        "Kirin Tor Necromancers keep calling up Skeletons in pairs, and their Unholy Frenzy speeds up the whole pack's attacks. The tank holds the Skeletons; a shaman can Purge the Frenzy.",
       ],
     },
     {
@@ -262,7 +261,7 @@ const dungeon: Dungeon = {
       title: "Lyn's summoning room",
       kind: "event",
       text:
-        "Leave the Underbelly through the pipes on the far side. Before you take the ramp up, follow the side passage to a square room with a summoning circle on the floor. If someone has the Tome of Dalaran, use the circle to summon Lyn the Ignored.",
+        "Leave the Underbelly through the pipes on the far side. Before you take the ramp up, follow the side passage. It ends in a square room with a circle drawn on the floor. If someone has the Tome of Dalaran, they can use the circle to summon Lyn the Ignored.",
       bossIds: ["lyn-the-ignored"],
       optional: true,
     },
@@ -299,7 +298,7 @@ const dungeon: Dungeon = {
       title: "Krasus' Landing: Arcane Anomaly",
       kind: "boss",
       text:
-        "Leave the Violet Hold and go right, to the old Krasus' Landing spot. Clear the mobs around it, then fight the Arcane Anomaly with everyone standing close behind it.",
+        "Leave the Violet Hold and head back toward where you came out of the sewers. The Arcane Anomaly holds the old Krasus' Landing spot nearby. Clear the mobs around it, then fight it with everyone standing close behind it.",
       bossIds: ["arcane-anomaly"],
     },
     {
@@ -310,7 +309,7 @@ const dungeon: Dungeon = {
         "Head toward the middle of the city and come at Runeweaver Square from the east. Magic shields block it. Talk to Magus Fansy Goodbringer on the east side to lower them, then fight the Fel Ancient.",
       bossIds: ["fel-ancient"],
       objectives: [
-        { text: "Talk to Magus Fansy Goodbringer to lower the shields" },
+        { text: "Ask Magus Fansy Goodbringer to drop the shields" },
         { text: "Alliance: click one of the big green bulbs in the square for a Fel Infused Blossom", quest: "A Green Sample" },
       ],
     },
@@ -347,7 +346,7 @@ const dungeon: Dungeon = {
       title: "Violet Citadel steps",
       kind: "event",
       text:
-        "Go on to the Violet Citadel. Talk to Archmage Modera on the steps: she goes inside and opens a portal to the Violet Chamber. Drink to full before you step through.",
+        "Finish at the Violet Citadel, where Archmage Modera waits on the front steps. Speak with her: she heads inside and opens a portal to the Violet Chamber. Drink to full before you step through.",
       objectives: [{ text: "Talk to Archmage Modera to open the portal" }],
     },
     {
@@ -425,7 +424,7 @@ const dungeon: Dungeon = {
       id: "lyn-the-ignored",
       name: "Lyn the Ignored",
       kind: "event",
-      location: "Square room with a summoning circle, off a side passage near the sewer exit",
+      location: "A square room off a side passage, just before the ramp out of the sewers",
       summary: "A secret necromancer who keeps raising skeletons, hits the whole group with shadow bolts and curses the tank.",
       trigger: "Use the summoning circle while carrying the Tome of Dalaran.",
       abilities: [
@@ -551,7 +550,7 @@ const dungeon: Dungeon = {
       name: "Arcanic Enigma",
       creatureType: "Elemental (arcane)",
       kind: "boss",
-      location: "Patrols the Path of Renewal in the north-east of the city",
+      location: "Patrols the Path of Renewal, in the city's north-east corner",
       summary: "An arcane elemental that polymorphs and silences, guarded by two Mana Phantoms that burn mana.",
       abilities: [
         {
@@ -675,7 +674,7 @@ const dungeon: Dungeon = {
     {
       name: "Kirin Tor Necromancer",
       where: "Sewers, including around Atrexis",
-      threat: "Raises 2 Skeletons at a time, again and again, and casts Unholy Frenzy (75% faster attacks for 20 seconds) on itself and its allies.",
+      threat: "Keeps calling up Skeletons in pairs. Its Unholy Frenzy makes it and its allies attack 75% faster for 20 seconds.",
       counter: "The tank holds the Skeletons while you kill the Necromancer. A shaman can Purge the Frenzy.",
     },
     {

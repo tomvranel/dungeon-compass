@@ -10,7 +10,6 @@ const dungeon: Dungeon = {
   continent: "Eastern Kingdoms",
   groupSize: 5,
   biome: "Lost-world dig site: marsh, tall-grass thicket and titan ruins",
-  estMinutes: [30, 45],
   newPlayerDifficulty: 3,
   questFaction: "both",
   summary:
@@ -48,7 +47,7 @@ const dungeon: Dungeon = {
         steps: [
           "Leave Menethil Harbor and follow the main road east across the Wetlands.",
           "Keep going until you see the dungeon's meeting stone at about 53.9, 65.4, near the Dun Algaz pass.",
-          "Take the winding path up the hill to the left of Thelgen Rock. The portal is at the top (48.1, 56.5).",
+          "Take the winding path up the hill on the left side of Thelgen Rock. The portal is at the top (48.1, 56.5).",
           "Coming from Loch Modan instead? Take the road north out of Thelsamar through Dun Algaz. The meeting stone is close to where the pass comes out.",
         ],
       },

@@ -228,8 +228,8 @@ export function RunMode({
                   <ul className="space-y-2.5">
                     {[...b.abilities]
                       .sort((a, z) => ["high", "medium", "low"].indexOf(a.danger) - ["high", "medium", "low"].indexOf(z.danger))
-                      .map((a) => (
-                        <li key={a.name} className="text-sm leading-relaxed">
+                      .map((a, ai) => (
+                        <li key={`${a.name}-${ai}`} className="text-sm leading-relaxed">
                           <span className={cn("mr-2 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase", DANGER_CLS[a.danger])}>{a.danger}</span>
                           <span className="font-semibold text-parch">{a.name}</span>
                           {a.counter ? <span className="text-parch-2">: {a.counter}</span> : <span className="text-parch-2">: {a.description}</span>}

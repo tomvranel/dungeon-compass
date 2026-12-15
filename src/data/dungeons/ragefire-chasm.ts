@@ -195,7 +195,7 @@ const dungeon: Dungeon = {
         "The portal sits in Orgrimmar's Cleft of Shadow. Neeru Fireblade stands right outside it: pick up Slaying the Beast. Bring your quests from Thrall, Thunder Bluff and the Undercity too.",
       objectives: [
         { text: "Accept Slaying the Beast from Neeru Fireblade", quest: "Slaying the Beast" },
-        { text: "Have the dungeon part of Hidden Enemies from Thrall", quest: "Hidden Enemies" },
+        { text: "Have part 3 of Hidden Enemies from Thrall", quest: "Hidden Enemies" },
         { text: "Have Testing an Enemy's Strength from Rahauro (Thunder Bluff)", quest: "Testing an Enemy's Strength" },
         { text: "Have Searching for the Lost Satchel from Rahauro (Thunder Bluff)", quest: "Searching for the Lost Satchel" },
         { text: "Have The Power to Destroy... from Varimathras (Undercity)", quest: "The Power to Destroy..." },
@@ -393,7 +393,7 @@ const dungeon: Dungeon = {
         },
         {
           name: "Curse of Weakness",
-          description: "Lowers the damage you deal.",
+          description: "A curse that weakens your melee attacks.",
           danger: "low",
           counter: "Remove Curse if you have it. Otherwise ignore it.",
         },
@@ -483,6 +483,7 @@ const dungeon: Dungeon = {
     { itemId: 14148, name: "Crystalline Cuffs", slot: "Wrist", type: "Cloth", source: { kind: "boss", bossId: "taragaman-the-hungerer" } },
     { itemId: 14145, name: "Cursed Felblade", slot: "Main Hand", type: "Sword", source: { kind: "boss", bossId: "taragaman-the-hungerer" } },
     { itemId: 14149, name: "Subterranean Cape", slot: "Back", type: "Cloak", source: { kind: "boss", bossId: "taragaman-the-hungerer" } },
+    { itemId: 14540, name: "Taragaman the Hungerer's Heart", slot: "Quest Item", type: "Quest Item", source: { kind: "boss", bossId: "taragaman-the-hungerer" }, note: "For Slaying the Beast." },
     { itemId: 14147, name: "Cavedweller Bracers", slot: "Wrist", type: "Mail", source: { kind: "boss", bossId: "jergosh-the-invoker" } },
     { itemId: 14151, name: "Chanting Blade", slot: "One-Hand", type: "Dagger", source: { kind: "boss", bossId: "jergosh-the-invoker" } },
     { itemId: 14150, name: "Robe of Evocation", slot: "Chest", type: "Cloth", source: { kind: "boss", bossId: "jergosh-the-invoker" } },

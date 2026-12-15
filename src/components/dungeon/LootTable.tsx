@@ -142,10 +142,10 @@ export function LootTable({
               </tr>
             </thead>
             <tbody className="divide-y divide-edge/60">
-              {rows.map((l) => {
+              {rows.map((l, li) => {
                 const m = metas[l.itemId];
                 return (
-                  <tr key={`${l.itemId}-${l.source.bossId ?? l.source.label}`} className="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5 sm:table-row sm:px-0 sm:py-0">
+                  <tr key={`${l.itemId}-${l.source.bossId ?? l.source.label ?? l.source.kind}-${li}`} className="flex flex-wrap items-center gap-x-3 gap-y-1 px-4 py-2.5 sm:table-row sm:px-0 sm:py-0">
                     <td className="w-full sm:w-auto sm:px-4 sm:py-2.5">
                       <ItemLink id={l.itemId} name={l.name} meta={m} />
                       {l.note && <p className="mt-0.5 pl-10 text-xs text-dim">{l.note}</p>}

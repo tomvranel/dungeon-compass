@@ -4,6 +4,8 @@
 **World of Warcraft: Forever**: how to get there, what to bring, the route room by room, quest
 objectives pinned to the spot you finish them, shortcuts, boss and trash mechanics, and the loot.
 
+**Live:** https://dungeon-compass.vercel.app
+
 ## What's in a guide
 
 - **Getting there.** Faction-specific travel steps, the nearest flight paths, entrance coordinates and

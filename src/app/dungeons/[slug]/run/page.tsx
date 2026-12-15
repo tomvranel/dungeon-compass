@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getAllDungeons, getDungeon } from "@/lib/dungeons";
+import { getAllDungeons, getDungeon, questFactionMap } from "@/lib/dungeons";
 import { RunMode } from "@/components/run/RunMode";
 
 export function generateStaticParams() {
@@ -25,6 +25,6 @@ export default async function RunPage({ params }: PageProps<"/dungeons/[slug]/ru
   const { slug } = await params;
   const d = getDungeon(slug);
   if (!d) notFound();
-  const questFactions = Object.fromEntries(d.quests.map((q) => [q.name, q.faction]));
+  const questFactions = questFactionMap(d);
   return <RunMode slug={d.slug} name={d.name} steps={d.route} bosses={d.bosses} questFactions={questFactions} />;
 }

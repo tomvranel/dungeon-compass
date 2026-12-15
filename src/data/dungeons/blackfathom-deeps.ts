@@ -107,7 +107,7 @@ const dungeon: Dungeon = {
       kind: "event",
       title: "The four braziers before Aku'mai",
       description:
-        "Aku'mai's lair is sealed. After Twilight Lord Kelris dies, light the four braziers in the middle of his room. Each brazier calls a wave of Aku'mai's creatures from both sides of the room: Aku'mai Servants, Aku'mai Snapjaws, Murkshallow Softshells or Barbed Crustaceans. When all four waves are dead, the door to Aku'mai opens. Light one, kill its wave, then light the next.",
+        "Aku'mai's lair is sealed. After Twilight Lord Kelris dies, light the four braziers in his room, one at a time. Each brazier calls a wave from both sides of the room. Depending on the brazier, that's 2 Aku'mai Servants, 3 Aku'mai Snapjaws, 10 Murkshallow Softshells or 4 Barbed Crustaceans per side. When all four waves are dead, the door to Aku'mai opens.",
       stepId: "s10",
     },
     {
@@ -460,7 +460,7 @@ const dungeon: Dungeon = {
       title: "The four braziers",
       kind: "event",
       text:
-        "With Kelris dead, light the braziers in the middle of his room, one at a time. Each one calls a wave of Aku'mai's creatures from both sides of the room. Kill the whole wave, take a breather, then light the next. After the fourth wave, the big door to Aku'mai opens.",
+        "With Kelris dead, light the four braziers in his room, one at a time. Each one calls a wave of Aku'mai's creatures from both sides of the room. Kill the whole wave, take a breather, then light the next. After the fourth wave, the big door to Aku'mai opens.",
       objectives: [{ text: "Light all four braziers and kill every wave" }],
       warnings: [
         "Never light several at once. The waves stack up and wipe groups.",
@@ -535,7 +535,7 @@ const dungeon: Dungeon = {
           name: "Forked Lightning",
           description: "Lightning in a cone in front of her that jumps from player to player.",
           danger: "high",
-          counter: "Tank faces her away. Everyone else spreads out. Interrupt it when you can.",
+          counter: "Tank faces her away. Everyone else spreads out. Interrupt it when you can, but expect a Frost Nova on anyone close to her after an interrupt.",
         },
         {
           name: "Frost Nova",
@@ -779,6 +779,7 @@ const dungeon: Dungeon = {
     { itemId: 6903, name: "Gaze Dreamer Pants", slot: "Legs", type: "Cloth", source: { kind: "boss", bossId: "twilight-lord-kelris" } },
     { itemId: 1155, name: "Rod of the Sleepwalker", slot: "Two-Hand", type: "Staff", source: { kind: "boss", bossId: "twilight-lord-kelris" } },
     { itemId: 273846, name: "Twilight Lord Girdle", slot: "Waist", type: "Mail", source: { kind: "boss", bossId: "twilight-lord-kelris" } },
+    { itemId: 5881, name: "Head of Kelris", slot: "Quest", type: "Quest Item", source: { kind: "boss", bossId: "twilight-lord-kelris" }, note: "For Blackfathom Villainy." },
     { itemId: 6910, name: "Leech Pants", slot: "Legs", type: "Cloth", source: { kind: "boss", bossId: "akumai" } },
     { itemId: 6911, name: "Moss Cinch", slot: "Waist", type: "Leather", source: { kind: "boss", bossId: "akumai" } },
     { itemId: 6909, name: "Strike of the Hydra", slot: "Two-Hand", type: "Sword", source: { kind: "boss", bossId: "akumai" } },

@@ -10,7 +10,6 @@ const dungeon: Dungeon = {
   continent: "Eastern Kingdoms",
   groupSize: 5,
   biome: "Ruined city streets, graveyards and towers",
-  estMinutes: [50, 75],
   newPlayerDifficulty: 3,
   questFaction: "both",
   summary:
@@ -107,7 +106,7 @@ const dungeon: Dungeon = {
       kind: "item",
       title: "Crest of Lordaeron (random spot)",
       description:
-        "A shield with two crossed swords spawns in one of five places. Click it, then use it from your bags to start 'Crest of Lordaeron'. The spots: (1) go south from the entrance to the fountain and turn right to a crypt door; opening it lets out a Banshee, and the crest may hang on the wall behind her. (2) The top of the tower on the left side of the spider area, on its outside wall. (3) The top of the tower right after The Abandoned, on its outside wall. (4) On the floor under the stairs in the tower to the right of Bjork's patrol. (5) On the wall behind Bjork's patrol area.",
+        "A shield with two crossed swords spawns in one of five places. Click it, then use it from your bags to start 'Crest of Lordaeron'. The spots: (1) go south from the entrance to the fountain and turn right to a crypt door; opening it lets out a Banshee, and the crest may hang on the wall behind her. (2) The tower on the left side of the spider area: climb to the top and check its outside wall. (3) The top of the tower right after The Abandoned, on its outside wall. (4) On the floor under the stairs in the tower to the right of Bjork's patrol. (5) On the wall behind Bjork's patrol area.",
       optional: true,
     },
   ],
@@ -274,7 +273,7 @@ const dungeon: Dungeon = {
       objectives: [
         { text: "Horde: loot the Highly Toxic Strain from Witherfang", quest: "The New Plague" },
         {
-          text: "Crest check: the top of the tower on the left side of the spider area (outside wall)",
+          text: "Crest check: outside wall at the top of the tower left of the spider area",
           quest: "Crest of Lordaeron",
           optional: true,
         },

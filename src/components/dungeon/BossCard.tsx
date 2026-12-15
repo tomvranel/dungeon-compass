@@ -76,8 +76,8 @@ export function BossCard({
                 <Zap className="h-3.5 w-3.5" /> Abilities
               </h4>
               <ul className="space-y-3">
-                {abilities.map((a) => (
-                  <li key={a.name} className="rounded-lg border border-edge bg-night/50 p-3">
+                {abilities.map((a, ai) => (
+                  <li key={`${a.name}-${ai}`} className="rounded-lg border border-edge bg-night/50 p-3">
                     <div className="flex items-center gap-2">
                       <span className={cn("rounded px-1.5 py-0.5 text-[10px] font-bold uppercase", DANGER[a.danger].cls)}>
                         {DANGER[a.danger].label}
@@ -152,8 +152,8 @@ export function BossCard({
           <div>
             <h4 className="kicker mb-2">Drops</h4>
             <ul className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
-              {loot.map((l) => (
-                <li key={l.itemId} className="flex items-center gap-2 rounded-lg border border-edge/70 bg-night/40 px-2.5 py-2">
+              {loot.map((l, li) => (
+                <li key={`${l.itemId}-${li}`} className="flex items-center gap-2 rounded-lg border border-edge/70 bg-night/40 px-2.5 py-2">
                   <ItemLink id={l.itemId} name={l.name} meta={metas[l.itemId]} className="min-w-0 text-sm" />
                   <span className="ml-auto shrink-0 text-right text-[11px] leading-tight text-dim">
                     {l.slot}

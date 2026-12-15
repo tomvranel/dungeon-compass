@@ -25,7 +25,7 @@ import {
   Lightbulb,
   type LucideIcon,
 } from "lucide-react";
-import { getAllDungeons, getDungeon, getWings, questCount } from "@/lib/dungeons";
+import { getAllDungeons, getDungeon, getWings, questCount, questFactionMap } from "@/lib/dungeons";
 import { itemMeta } from "@/lib/items";
 import type { ItemMeta, Mechanic, Requirement, Role } from "@/lib/types";
 import { DifficultyPips, LevelPill, NewBadge, TagChip } from "@/components/Badges";
@@ -109,7 +109,7 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
     if (m) metas[id] = m;
   });
 
-  const questFactions = Object.fromEntries(d.quests.map((q) => [q.name, q.faction]));
+  const questFactions = questFactionMap(d);
   const bossLite = d.bosses.map((b) => ({ id: b.id, name: b.name, kind: b.kind }));
   const routeOrder = d.route.flatMap((s) => s.bossIds ?? []);
   const bossesInOrder = [...d.bosses].sort((a, b) => {
@@ -449,8 +449,8 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
               against each other on {d.updated}. Details can change with hotfixes.
             </p>
             <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
-              {d.sources.map((s) => (
-                <li key={s.url}>
+              {d.sources.map((s, si) => (
+                <li key={`${s.url}-${si}`}>
                   <a href={s.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 hover:text-parch">
                     {s.label} <ExternalLink className="h-3 w-3" />
                   </a>

@@ -74,3 +74,13 @@ export function toSummary(d: Dungeon): DungeonSummary {
     summary: d.summary,
   };
 }
+
+/** Quest name -> faction, for filtering route objectives. A name used by quests of both factions counts as "both". */
+export function questFactionMap(d: Dungeon): Record<string, FactionScope> {
+  const map: Record<string, FactionScope> = {};
+  for (const q of d.quests) {
+    const prev = map[q.name];
+    map[q.name] = prev && prev !== q.faction ? "both" : q.faction;
+  }
+  return map;
+}

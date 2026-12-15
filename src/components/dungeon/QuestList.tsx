@@ -124,8 +124,8 @@ export function QuestList({ quests, metas }: { quests: Quest[]; metas: Record<nu
         <>
           <h3 className="mb-3 text-lg font-semibold text-parch">Pick up before you go in</h3>
           <ul className={cn("grid gap-4 lg:grid-cols-2", inside.length > 0 && "mb-8")}>
-            {before.map((q) => (
-              <QuestCard key={q.id ?? q.name} q={q} metas={metas} />
+            {before.map((q, i) => (
+              <QuestCard key={`${q.id ?? q.name}-${q.faction}-${i}`} q={q} metas={metas} />
             ))}
           </ul>
         </>
@@ -134,8 +134,8 @@ export function QuestList({ quests, metas }: { quests: Quest[]; metas: Record<nu
         <>
           <h3 className="mb-3 text-lg font-semibold text-parch">Picked up inside the dungeon</h3>
           <ul className="grid gap-4 lg:grid-cols-2">
-            {inside.map((q) => (
-              <QuestCard key={q.id ?? q.name} q={q} metas={metas} />
+            {inside.map((q, i) => (
+              <QuestCard key={`${q.id ?? q.name}-${q.faction}-${i}`} q={q} metas={metas} />
             ))}
           </ul>
         </>

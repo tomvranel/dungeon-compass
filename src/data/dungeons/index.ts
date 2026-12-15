@@ -24,6 +24,7 @@ import d_shapers_terrace from "./shapers-terrace";
 import d_stockade from "./stockade";
 import d_sunken_temple from "./sunken-temple";
 import d_uldaman from "./uldaman";
+import d_upper_blackrock_spire from "./upper-blackrock-spire";
 import d_wailing_caverns from "./wailing-caverns";
 import d_zulfarrak from "./zulfarrak";
 
@@ -52,6 +53,7 @@ export const dungeons: Dungeon[] = [
   d_stockade,
   d_sunken_temple,
   d_uldaman,
+  d_upper_blackrock_spire,
   d_wailing_caverns,
   d_zulfarrak,
 ];

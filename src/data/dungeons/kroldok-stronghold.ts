@@ -54,8 +54,8 @@ const dungeon: Dungeon = {
         from: "Kargath, Badlands",
         steps: [
           "Fly to Kargath in the Badlands.",
-          "Leave the Badlands heading south into the Riverglades. The path comes out in the west of the zone, just north of Twilight's Shroud.",
-          "From there, ride east to the stronghold's hill above Sunnyglade (37.5, 37.5).",
+          "Leave the Badlands heading south into the Riverglades. The path comes out in the west of the zone, near Twilight's Shroud.",
+          "From there, ride to the stronghold's hill above Sunnyglade (37.5, 37.5), north-east of Twilight's Shroud.",
           "Rog'mar, the Horde base with the flight path and the dungeon quests, is further east (around 59.5, 45). Go there first if you still need your quests.",
         ],
       },

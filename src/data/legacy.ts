@@ -31,7 +31,7 @@ export const LEGACY_GROUPS: LegacyGroup[] = [
       one("city-of-dalaran", "City of Dalaran", "Shade of the Archmage"),
       one("blackfathom-deeps", "Blackfathom Deeps", "Aku'mai"),
       one("gnomeregan", "Gnomeregan", "Mekgineer Thermaplugg"),
-      one("drowned-city", "The Drowned City", "Min'oth the Serpent"),
+      one("drowned-city", "The Drowned City", "Min'loth the Serpent"),
       one("scarlet-monastery-graveyard", "Scarlet Monastery: Graveyard", "Bloodmage Thalnos"),
       one("scarlet-monastery-library", "Scarlet Monastery: Library", "Arcanist Doan"),
       one("scarlet-monastery-armory", "Scarlet Monastery: Armory", "Herod"),
