@@ -145,7 +145,7 @@ const dungeon: Dungeon = {
       kind: "other",
       title: "The Sparklematic 5200",
       description:
-        "A machine in the Clean Room. Hand it a Grime-Encrusted Ring from a Dark Iron Agent once. After that, it swaps every Grime-Encrusted Object you loot for a Sparklematic-Wrapped Box.",
+        "A machine in the Clean Zone. Hand it a Grime-Encrusted Ring from a Dark Iron Agent once. After that, it swaps every Grime-Encrusted Object you loot for a Sparklematic-Wrapped Box.",
       stepId: "s5",
       optional: true,
     },
@@ -313,7 +313,7 @@ const dungeon: Dungeon = {
       name: "A Fine Mess",
       faction: "both",
       minLevel: 20,
-      giver: "Kernobee, on the floor of the Dormitory, south of the Clean Room",
+      giver: "Kernobee, on the floor of the Dormitory, south of the Clean Zone",
       giverNpcId: 7850,
       startsInside: true,
       objectives: ["Escort Kernobee to the dungeon entrance (the Clockwerk Run exit)"],
@@ -331,7 +331,7 @@ const dungeon: Dungeon = {
       startsInside: true,
       shareable: false,
       objectives: ["Bring the Grime-Encrusted Ring to The Sparklematic 5200"],
-      turnIn: "The Sparklematic 5200, in the Clean Room",
+      turnIn: "The Sparklematic 5200, in the Clean Zone",
       xp: 6400,
       notes: "Finishing it unlocks the repeatable 'The Sparklematic 5200!'.",
     },
@@ -340,7 +340,7 @@ const dungeon: Dungeon = {
       name: "The Sparklematic 5200!",
       faction: "both",
       minLevel: 25,
-      giver: "The Sparklematic 5200, a machine in the Clean Room",
+      giver: "The Sparklematic 5200, a machine in the Clean Zone",
       startsInside: true,
       prerequisite: "Grime-Encrusted Ring.",
       objectives: ["Insert a Grime-Encrusted Object into The Sparklematic 5200"],
@@ -425,7 +425,7 @@ const dungeon: Dungeon = {
       title: "Hall of Gears",
       kind: "boss",
       text:
-        "Back on the main path, carry on into the Hall of Gears, a huge chamber with walkways on several levels. Irradiated Horrors and Corrosive Lurkers roam here. Viscous Fallout, a large ooze, patrols near the Clean Room. Watch where he is so he doesn't join a trash pull, then fight him on his own.",
+        "Back on the main path, carry on into the Hall of Gears, a huge chamber with walkways on several levels. Irradiated Horrors and Corrosive Lurkers roam here. Viscous Fallout, a large ooze, patrols near the Clean Zone. Watch where he is so he doesn't join a trash pull, then fight him on his own.",
       bossIds: ["viscous-fallout"],
       objectives: [
         {
@@ -442,10 +442,10 @@ const dungeon: Dungeon = {
     },
     {
       id: "s5",
-      title: "Clean Room and Dormitory",
+      title: "Clean Zone and Dormitory",
       kind: "trash",
       text:
-        "The Clean Room is next to where you fight Viscous Fallout. A big machine there, the Sparklematic 5200, swaps grimy loot for gift boxes. South of the Clean Room is the Dormitory. Use Matrix Punchograph 3005-B here, and look for Kernobee lying on the floor.",
+        "The Clean Zone is next to where you fight Viscous Fallout. A big machine there, the Sparklematic 5200, swaps grimy loot for gift boxes. South of the Clean Zone is the Dormitory. Use Matrix Punchograph 3005-B here, and look for Kernobee lying on the floor.",
       objectives: [
         { text: "Use Matrix Punchograph 3005-B to turn the Yellow card Blue", quest: "Data Rescue" },
         {
@@ -537,7 +537,7 @@ const dungeon: Dungeon = {
       title: "Turn-ins",
       kind: "exit",
       text:
-        "Hearth, or walk back out. Got a Grime-Encrusted Ring or Objects? Walk back to the Sparklematic in the Clean Room first. Alliance turn-ins are in Tinker Town, Kharanos and Stormwind. Horde take the blueprints to Nogg in Orgrimmar. A Fine Mess goes to Scooty in Booty Bay for both factions.",
+        "Hearth, or walk back out. Got a Grime-Encrusted Ring or Objects? Walk back to the Sparklematic in the Clean Zone first. Alliance turn-ins are in Tinker Town, Kharanos and Stormwind. Horde take the blueprints to Nogg in Orgrimmar. A Fine Mess goes to Scooty in Booty Bay for both factions.",
       objectives: [
         { text: "Hand the Grime-Encrusted Ring to the Sparklematic", quest: "Grime-Encrusted Ring", optional: true },
         {
@@ -589,7 +589,7 @@ const dungeon: Dungeon = {
       id: "viscous-fallout",
       name: "Viscous Fallout",
       kind: "boss",
-      location: "Patrols the Hall of Gears, near the Clean Room",
+      location: "Patrols the Hall of Gears, near the Clean Zone",
       summary: "A large ooze whose hits are Nature damage, so the tank's armor doesn't help much.",
       abilities: [
         {

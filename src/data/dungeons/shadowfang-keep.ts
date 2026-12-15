@@ -240,18 +240,9 @@ const dungeon: Dungeon = {
     },
     {
       id: "s2",
-      title: "The stables",
+      title: "First worgen packs",
       kind: "trash",
-      text:
-        "Inside the gate you pass the stables, where Fel Steeds and Shadow Chargers stand, and the first worgen packs. Pull the horses one at a time.",
-      objectives: [
-        {
-          text: "Paladins: take Jordan's Smithing Hammer from the top of a crate in the stables",
-          quest: "The Test of Righteousness",
-          optional: true,
-        },
-      ],
-      warnings: ["Fel Steeds' Fel Stomp stuns everyone around them for 3 seconds and makes them take more physical damage."],
+      text: "Inside the gate, the first worgen packs stand between you and the cell block. Let the tank pull each pack back to you.",
     },
     {
       id: "s3",
@@ -270,9 +261,14 @@ const dungeon: Dungeon = {
       title: "The courtyard",
       kind: "travel",
       text:
-        "Go down the stairs into the courtyard. Deathstalker Vincent's body lies to the right of those stairs. From here, either go into the kitchen for Razorclaw and Baron Silverlaine, or take the stairs up to the next floor to skip them.",
+        "Go down the stairs into the courtyard. Deathstalker Vincent's body lies to the right of those stairs. The stables, where Fel Steeds and Shadow Chargers stand, are across the courtyard on its west side. From here, either go into the kitchen for Razorclaw and Baron Silverlaine, or take the stairs up to the next floor to skip them.",
       objectives: [
         { text: "Click Deathstalker Vincent's body to finish the quest", quest: "Deathstalkers in Shadowfang" },
+        {
+          text: "Paladins: take Jordan's Smithing Hammer from the top of a crate in the stables",
+          quest: "The Test of Righteousness",
+          optional: true,
+        },
         {
           text: "Warlocks: kill Shadowfang Darksouls until one drops a Large Soran'ruk Fragment",
           quest: "The Orb of Soran'ruk",
@@ -285,6 +281,9 @@ const dungeon: Dungeon = {
           text: "Take the stairs up from the courtyard instead of entering the kitchen. You skip Razorclaw and Baron Silverlaine and reach Commander Springvale sooner.",
           toStep: "s7",
         },
+      ],
+      warnings: [
+        "In the stables, Fel Steeds' Fel Stomp stuns everyone around them for 3 seconds and makes them take more physical damage. Pull the horses one at a time.",
       ],
     },
     {
@@ -756,7 +755,7 @@ const dungeon: Dungeon = {
     },
     {
       role: "all",
-      text: "Paladins: the stables with Jordan's Smithing Hammer are right inside the entrance, before Rethilgore.",
+      text: "Paladins: Jordan's Smithing Hammer is in the stables on the courtyard's west side, so you reach it after Rethilgore opens the way.",
       fromClassic: true,
     },
     { role: "healer", text: "Bring curse removal if anyone has it. Veil of Shadow, Haunting Spirits and Forsaken Skills are all curses." },

@@ -234,7 +234,7 @@ const dungeon: Dungeon = {
       title: "Court of the Highborne",
       kind: "trash",
       text:
-        "Head upstairs into the Court of the Highborne. Two more pylons are up here, so clear the elementals around both. The Shen'dralar Ancient, a friendly ghost, stands on the bridge on this upper level. Take his quest.",
+        "Head upstairs into the Court of the Highborne. Two more pylons are in the Court, so clear the elementals around both. The Shen'dralar Ancient, a friendly ghost, stands on the bridge on this upper level. Take his quest.",
       objectives: [
         { text: "Shut down pylons 2 and 3" },
         { text: "Accept The Madness Within from the Shen'dralar Ancient", quest: "The Madness Within" },
@@ -260,10 +260,10 @@ const dungeon: Dungeon = {
     },
     {
       id: "s8",
-      title: "Prison doorway pylons",
+      title: "Prison pylons",
       kind: "trash",
       text:
-        "Ahead is the doorway into the Prison of Immol'thar, with one pylon on each side. Clear the elementals at both. When the fifth pylon goes dark, the way to Immol'thar is open.",
+        "Ahead is the Prison of Immol'thar, a round hall with the last two pylons on opposite sides of the ring. Clear the elementals at both. When the fifth pylon goes dark, the way to Immol'thar is open.",
       objectives: [{ text: "Shut down pylons 4 and 5" }],
     },
     {

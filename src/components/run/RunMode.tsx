@@ -8,6 +8,9 @@ import { useFaction, useHydrated, useStore } from "@/lib/store";
 import { EMPTY_PROGRESS, objectiveFaction, routeKey, visibleForFaction, type RouteProgress } from "@/components/dungeon/RouteTimeline";
 import { SHORTCUT_META, STEP_ICON, STEP_LABEL } from "@/components/dungeon/icons";
 import { cn } from "@/lib/cn";
+import { stepPhotos, type DungeonVisuals } from "@/lib/visuals";
+import { RouteMap } from "@/components/visuals/RouteMap";
+import { PhotoStrip } from "@/components/visuals/Photos";
 
 type WakeLockLike = { release: () => Promise<void> };
 
@@ -19,12 +22,14 @@ export function RunMode({
   steps,
   bosses,
   questFactions,
+  visuals,
 }: {
   slug: string;
   name: string;
   steps: RouteStep[];
   bosses: Boss[];
   questFactions: Record<string, FactionScope>;
+  visuals?: DungeonVisuals;
 }) {
   const [progress, setProgress] = useStore<RouteProgress>(routeKey(slug), EMPTY_PROGRESS);
   const [pos, setPos] = useStore<number>(`dc:run:${slug}`, 0);
@@ -92,6 +97,8 @@ export function RunMode({
     .map((o, oi) => ({ o, key: `${step.id}:${oi}` }))
     .filter(({ o }) => visibleForFaction(objectiveFaction(o, questFactions), fac));
   const stepBosses = (step.bossIds ?? []).map((id) => bosses.find((b) => b.id === id)).filter(Boolean) as Boss[];
+  const photos = stepPhotos(visuals, step);
+  const hasMap = !!visuals?.maps.length;
 
   return (
     <div ref={top} className="mx-auto max-w-6xl scroll-mt-20 px-4 pb-32 pt-6 sm:px-6">
@@ -140,7 +147,7 @@ export function RunMode({
         </span>
       </div>
 
-      <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">
+      <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_16rem]">
         <div className="min-w-0 space-y-5">
           <article className="card animate-fade-in p-5 sm:p-7" key={step.id}>
             <div className="flex items-start gap-4">
@@ -161,6 +168,23 @@ export function RunMode({
               </div>
             </div>
             <p className="mt-5 text-lg leading-relaxed text-parch sm:text-xl">{step.text}</p>
+
+            {(photos.length > 0 || hasMap) && (
+              <div className={cn("mt-5 grid grid-cols-1 gap-4", photos.length > 0 && hasMap && "md:grid-cols-2")}>
+                {photos.length > 0 && <PhotoStrip images={photos} large />}
+                {hasMap && visuals && (
+                  <RouteMap
+                    visuals={visuals}
+                    steps={steps}
+                    doneIds={p.steps}
+                    current={step.id}
+                    onSelect={(id) => go(steps.findIndex((s) => s.id === id))}
+                    size="sm"
+                    className={cn(!photos.length && "max-w-2xl")}
+                  />
+                )}
+              </div>
+            )}
 
             {step.warnings?.map((w, wi) => (
               <div key={wi} className="mt-4 flex gap-3 rounded-lg border border-blood/40 bg-blood/10 p-4">

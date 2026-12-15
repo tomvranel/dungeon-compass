@@ -323,12 +323,12 @@ const dungeon: Dungeon = {
       title: "Old Ironbark",
       kind: "travel",
       text:
-        "From the pool, take the south-west door and find Old Ironbark, a friendly treant, by the Conservatory Door. With Zevrim dead, talk to him and he breaks the door down.",
+        "From the pool, take the south-west door into the Conservatory, a big garden room, and find Old Ironbark, a friendly treant. With Zevrim dead, talk to him and he breaks down the Conservatory Door at the room's far end.",
       objectives: [{ text: "Talk to Old Ironbark to open the Conservatory Door" }],
     },
     {
       id: "s8",
-      title: "The Conservatory",
+      title: "The ramp to the Shrine",
       kind: "trash",
       text:
         "Go through the broken door. Kill every Warpwood Crusher on the ramp down, then clear the lashers in the open area below. Lashers come in big groups, so let your AoE (area damage) classes handle them.",
@@ -342,7 +342,7 @@ const dungeon: Dungeon = {
       title: "Alzzin the Wildshaper",
       kind: "boss",
       text:
-        "Alzzin waits at the bottom of the Conservatory. Make sure the ramp is clear, then pull him. Afterwards, the Felvine behind him drops its shards. Miners: two or three Rich Thorium Veins sit in the tunnel behind him.",
+        "Alzzin waits at the bottom of the ramp, in the Shrine of Eldretharr. Make sure the ramp is clear, then pull him. Afterwards, the Felvine behind him drops its shards. Miners: two or three Rich Thorium Veins sit in the tunnel behind him.",
       bossIds: ["alzzin-the-wildshaper"],
       objectives: [
         { text: "Kill Alzzin the Wildshaper" },
@@ -540,7 +540,7 @@ const dungeon: Dungeon = {
       name: "Alzzin the Wildshaper",
       creatureType: "Demon (satyr)",
       kind: "final",
-      location: "At the bottom of the Conservatory, past the door Old Ironbark breaks",
+      location: "In the Shrine of Eldretharr, past the door Old Ironbark breaks",
       summary: "A shapeshifter who switches between satyr, dire wolf and treant forms and forgets who he was fighting every time he does.",
       abilities: [
         {
@@ -617,7 +617,7 @@ const dungeon: Dungeon = {
     },
     {
       name: "Lasher packs",
-      where: "The Conservatory",
+      where: "The open area below the ramp",
       threat: "Lashers come in large groups.",
       counter: "The tank gathers them and AoE classes burn them down. Pull one group at a time.",
     },
@@ -716,7 +716,7 @@ const dungeon: Dungeon = {
     },
     {
       role: "all",
-      text: "Phase Lashers in the Conservatory switch between magic schools and blast the area with a matching spell, so expect mixed damage types when you AoE them.",
+      text: "Phase Lashers past the Conservatory Door switch between magic schools and blast the area with a matching spell, so expect mixed damage types when you AoE them.",
       fromClassic: true,
     },
   ],

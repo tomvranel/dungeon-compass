@@ -115,7 +115,7 @@ const dungeon: Dungeon = {
       title: "Shrine of Gelihast",
       description:
         "After Gelihast dies, click the stone behind him for Blessing of Blackfathom. It's a free one-hour buff with a little Intellect, Spirit and Frost spell damage.",
-      stepId: "s6",
+      stepId: "s5",
       optional: true,
     },
   ],
@@ -339,27 +339,28 @@ const dungeon: Dungeon = {
     },
     {
       id: "s2",
-      title: "Naga tunnel",
+      title: "Entrance tunnel",
       kind: "trash",
       text:
-        "Go through the portal and follow the tunnel down. Naga and Murkshallow Snapclaw crabs guard it. Let the tank pull each pack back to you.",
+        "Go through the portal and follow the tunnel down. Murkshallow Snapclaw crabs and Blindlight murlocs guard it. Let the tank pull each pack back to you.",
       objectives: [{ text: "Keep collecting Corrupted Brain Stems", quest: "Researching the Corruption" }],
-      warnings: [
-        "Snapclaws and Blackfathom Myrmidons can disarm the tank. Healers, expect a few rough seconds.",
-        "Blackfathom Sea Witches freeze everyone near them with Frost Nova. Ranged, keep your distance.",
-      ],
+      warnings: ["Snapclaws hit hard and can disarm the tank. Healers, expect a few rough seconds."],
     },
     {
       id: "s3",
       title: "Pool of Ask'ar",
       kind: "boss",
       text:
-        "The tunnel opens onto a big cave lake, the Pool of Ask'ar. Ghamoo-ra, a giant turtle, lives here. Clear the packs around him, then kill him. Check the alcoves of this cave for the Lorgalis Manuscript and for Argent Guard Thaelrid.",
+        "The tunnel opens onto a big cave lake, the Pool of Ask'ar. Ghamoo-ra, a giant turtle, lives here, and naga guard the shores. Clear the packs around him, then kill him. Check the alcoves of this cave for the Lorgalis Manuscript and for Argent Guard Thaelrid.",
       bossIds: ["ghamoo-ra"],
       objectives: [
         { text: "Find the Lorgalis Manuscript in an alcove", quest: "Knowledge in the Deeps" },
         { text: "Talk to Argent Guard Thaelrid in an alcove", quest: "In Search of Thaelrid" },
         { text: "Accept Blackfathom Villainy from Thaelrid", quest: "Blackfathom Villainy" },
+      ],
+      warnings: [
+        "Blackfathom Myrmidons disarm the tank for 8 seconds. Healers, expect a few rough seconds.",
+        "Blackfathom Sea Witches freeze everyone near them with Frost Nova. Ranged, keep your distance.",
       ],
     },
     {
@@ -370,43 +371,43 @@ const dungeon: Dungeon = {
         "Find the underwater tunnel leading out of the lake and swim through it to a side cave. Lady Sarevess waits there with two naga guards. Fill your breath bar before you dive.",
       bossIds: ["lady-sarevess"],
       objectives: [{ text: "Sarevess drops a Corrupted Brain Stem too", quest: "Researching the Corruption" }],
+      shortcuts: [
+        {
+          kind: "skip",
+          text: "Gelihast's cave is a side path. Skip it unless you want his loot or the Blessing of Blackfathom.",
+          toStep: "s6",
+        },
+      ],
       warnings: [
         "Her Forked Lightning hits a cone in front of her and jumps between players. Stay out of her front and spread out.",
       ],
     },
     {
       id: "s5",
+      title: "Gelihast",
+      kind: "boss",
+      text:
+        "Before the tunnel down to the Moonshrine, a side path leads up to Gelihast's murloc cave. Pull the murlocs one or two at a time and drag them well back toward the way you came, then pull Gelihast alone. Afterwards, click the stone behind him for Blessing of Blackfathom.",
+      bossIds: ["gelihast"],
+      objectives: [{ text: "Click the shrine stone for Blessing of Blackfathom", optional: true }],
+      optional: true,
+    },
+    {
+      id: "s6",
       title: "Twilight tunnels",
       kind: "trash",
       text:
-        "Past Sarevess, the tunnels fill with Fallenroot satyrs and Twilight's Hammer cultists. Some satyrs hide in stealth until they jump you, so let the tank lead. Lorgus Jett, the target of a Horde quest, stands along these tunnels.",
+        "Take the tunnel down toward the Moonshrine. It fills with Fallenroot satyrs and Twilight's Hammer cultists. Some satyrs hide in stealth until they jump you, so let the tank lead. Lorgus Jett, the target of a Horde quest, stands along these tunnels.",
       bossIds: ["lorgus-jett"],
       objectives: [
         { text: "Kill Lorgus Jett", quest: "Allegiance to the Old Gods" },
         { text: "Start collecting Twilight Pendants", quest: "Twilight Falls" },
         { text: "Warlocks: loot Soran'ruk Fragments from Twilight Acolytes", quest: "The Orb of Soran'ruk" },
       ],
-      shortcuts: [
-        {
-          kind: "skip",
-          text: "Gelihast's cave is a side path. Skip it unless you want his loot or the Blessing of Blackfathom.",
-          toStep: "s7",
-        },
-      ],
       warnings: [
         "Fallenroot Hellcallers Mana Burn your healer. Interrupt or stun every cast.",
         "Twilight Shadowmages can take over a player with Dominate Mind. Kill them first.",
       ],
-    },
-    {
-      id: "s6",
-      title: "Gelihast",
-      kind: "boss",
-      text:
-        "A side path leads to Gelihast's murloc cave. Pull the murlocs one or two at a time and drag them well back toward the way you came, then pull Gelihast alone. Afterwards, click the stone behind him for Blessing of Blackfathom.",
-      bossIds: ["gelihast"],
-      objectives: [{ text: "Click the shrine stone for Blessing of Blackfathom", optional: true }],
-      optional: true,
     },
     {
       id: "s7",
@@ -562,6 +563,27 @@ const dungeon: Dungeon = {
       },
     },
     {
+      id: "gelihast",
+      name: "Gelihast",
+      creatureType: "Humanoid (murloc)",
+      kind: "optional",
+      location: "His murloc cave, up a side path before the tunnel down to the Moonshrine, with the Shrine of Gelihast behind him",
+      summary: "A murloc chief in a crowded cave. The fight is the room, not the boss.",
+      abilities: [
+        {
+          name: "Net",
+          description: "Roots a random player in place for 10 seconds. A netted player also loses some threat.",
+          danger: "low",
+          counter: "Nothing to fear on its own. Just don't get netted next to murlocs you haven't killed yet.",
+        },
+      ],
+      strategy: [
+        "Pull the murlocs one or two at a time and drag them far back. There's no good corner to hide behind.",
+        "When the cave is empty, pull Gelihast alone.",
+        "Click the stone behind him for Blessing of Blackfathom.",
+      ],
+    },
+    {
       id: "lorgus-jett",
       name: "Lorgus Jett",
       kind: "optional",
@@ -579,27 +601,6 @@ const dungeon: Dungeon = {
         "Clear any packs near him.",
         "Tank and spank: the tank holds him in place and everyone else simply kills him.",
         "Don't pull threat off the tank early.",
-      ],
-    },
-    {
-      id: "gelihast",
-      name: "Gelihast",
-      creatureType: "Humanoid (murloc)",
-      kind: "optional",
-      location: "His murloc cave on a side path, with the Shrine of Gelihast behind him",
-      summary: "A murloc chief in a crowded cave. The fight is the room, not the boss.",
-      abilities: [
-        {
-          name: "Net",
-          description: "Roots a random player in place for 10 seconds. A netted player also loses some threat.",
-          danger: "low",
-          counter: "Nothing to fear on its own. Just don't get netted next to murlocs you haven't killed yet.",
-        },
-      ],
-      strategy: [
-        "Pull the murlocs one or two at a time and drag them far back. There's no good corner to hide behind.",
-        "When the cave is empty, pull Gelihast alone.",
-        "Click the stone behind him for Blessing of Blackfathom.",
       ],
     },
     {

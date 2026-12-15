@@ -212,7 +212,7 @@ const dungeon: Dungeon = {
       name: "Free Knot!",
       faction: "both",
       minLevel: 57,
-      giver: "Knot Thimblejack, a chained-up gnome downstairs near Guard Slip'kik",
+      giver: "Knot Thimblejack, a chained-up goblin downstairs near Guard Slip'kik",
       giverNpcId: 14338,
       startsInside: true,
       shareable: false,
@@ -327,7 +327,7 @@ const dungeon: Dungeon = {
       title: "Knot Thimblejack",
       kind: "travel",
       text:
-        "Downstairs nearby, the gnome Knot Thimblejack is chained up. Take The Gordok Ogre Suit, and Free Knot! if you want it, but don't hand in Free Knot! yet.",
+        "Downstairs nearby, the goblin Knot Thimblejack is chained up. Take The Gordok Ogre Suit, and Free Knot! if you want it, but don't hand in Free Knot! yet.",
       objectives: [
         { text: "Accept The Gordok Ogre Suit", quest: "The Gordok Ogre Suit" },
         { text: "Accept Free Knot! (hand it in later)", quest: "Free Knot!", optional: true },
