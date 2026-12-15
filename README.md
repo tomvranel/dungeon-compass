@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dungeon Compass
 
-## Getting Started
+**Know the dungeon before you pull.** Interactive, beginner-friendly guides to every dungeon in
+**World of Warcraft: Forever**: how to get there, what to bring, the route room by room, quest
+objectives pinned to the spot you finish them, shortcuts, boss and trash mechanics, and the loot.
 
-First, run the development server:
+## What's in a guide
+
+- **Getting there.** Faction-specific travel steps, the nearest flight paths, entrance coordinates and
+  a copyable `/way` command.
+- **Before you go.** Keys, attunements and required items.
+- **The route.** Every room in order, with progress you can tick off, quest objectives on the step
+  where you complete them, and shortcuts (jumps, swims, skips) marked.
+- **Run mode.** One step at a time, big text, keyboard arrows and a "keep screen on" toggle for a second
+  screen or a phone.
+- **Bosses.** Abilities sorted by danger, each with what to do about it, plus tips for each role.
+- **Loot.** Every drop with Wowhead tooltips, filterable by your class and by source.
+- **Quests.** Where to pick them up, objectives, turn-in and rewards, filtered by faction.
+- Site-wide: a level picker ("what should I run at level 27?"), search (`Ctrl K` or `/`), a
+  new-player primer and a tracker for the Legacy Spelunker challenges.
+
+Preferences and progress (faction, level, class, route ticks) are stored in the browser only.
+
+## Development
+
+Requires Node 24.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
+npm run check        # regenerate the index, validate data, typecheck and lint
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Data
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Each dungeon is one typed file in `src/data/dungeons/<slug>.ts` (see `src/lib/types.ts`;
+`hall-of-thanes.ts` is the reference example).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `npm run gen-index` regenerates `src/data/dungeons/index.ts` (also runs before every build).
+- `npm run validate` checks every file for broken references (boss ids, steps, quests, items).
+- `npm run fetch-items` pulls item name, quality, icon and level for every referenced item ID from
+  Wowhead's WoW: Forever database into `src/data/items.json` and reports IDs whose names don't match.
 
-## Learn More
+Guides are written from community sources (listed on each page and on the About page) and checked
+against each other. Notes marked **Classic tip** come from the original game and haven't been confirmed
+in Forever yet. Found a mistake? [Open an issue](https://github.com/tomvranel/dungeon-compass/issues).
 
-To learn more about Next.js, take a look at the following resources:
+## Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Next.js 16 (App Router, Cache Components, fully static), React 19, Tailwind CSS 4, TypeScript.
+Hosted on Vercel.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Disclaimer
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+A free fan project. Not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft and
+WoW: Forever are trademarks of Blizzard Entertainment, Inc. Item tooltips and icons are provided by
+Wowhead.

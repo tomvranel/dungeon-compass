@@ -1,26 +1,127 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* surfaces */
+  --color-ink: #0e0c0a;
+  --color-night: #15120f;
+  --color-stone: #1d1914;
+  --color-stone-2: #26201a;
+  --color-stone-3: #322a21;
+  --color-edge: #3d3328;
+  --color-edge-2: #54463a;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* text */
+  --color-parch: #efe6d6;
+  --color-parch-2: #cdbfa8;
+  --color-dim: #9d8f7a;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  /* accents */
+  --color-gold: #e3b45c;
+  --color-gold-2: #f3cf85;
+  --color-ember: #e0743a;
+  --color-arcane: #5fc9bf;
+  --color-fel: #8ccf4d;
+  --color-blood: #e5534b;
+  --color-amber: #efa832;
+  --color-alliance: #4f8fe8;
+  --color-horde: #de4b3f;
+
+  /* item quality (lightened a touch for contrast on dark) */
+  --color-q0: #9d9d9d;
+  --color-q1: #f2f2f2;
+  --color-q2: #34e01a;
+  --color-q3: #3d93ff;
+  --color-q4: #b76df5;
+  --color-q5: #ff8a1a;
+
+  --font-display: var(--font-cinzel), "Cinzel", Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-fade-in: fade-in 0.25s ease-out;
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: none; }
   }
 }
 
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-ink);
+  background-image:
+    radial-gradient(1200px 600px at 50% -10%, rgba(227, 180, 92, 0.08), transparent 60%),
+    radial-gradient(800px 400px at 100% 0%, rgba(95, 201, 191, 0.05), transparent 60%);
+  background-attachment: fixed;
+  color: var(--color-parch);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(227, 180, 92, 0.35);
+  color: #fff;
+}
+
+/* Focus ring everywhere */
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-edge bg-stone/80 shadow-[0_1px_0_rgba(255,255,255,0.03)_inset,0_10px_30px_-20px_rgba(0,0,0,0.8)];
+  }
+  .card-hover {
+    @apply transition-colors hover:border-edge-2 hover:bg-stone-2/80;
+  }
+  .h-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    letter-spacing: 0.01em;
+    @apply text-2xl font-semibold text-gold-2 sm:text-[1.7rem];
+  }
+  .kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-dim;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-edge bg-stone-2 px-2.5 py-1 text-xs font-medium text-parch-2;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40 bg-gold text-ink hover:bg-gold-2;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-40 border border-edge bg-stone-2 text-parch hover:border-edge-2 hover:bg-stone-3;
+  }
+  .prose-game p + p {
+    @apply mt-3;
+  }
+  .link {
+    @apply text-gold underline decoration-gold/30 underline-offset-2 hover:decoration-gold;
+  }
+}
+
+/* Wowhead tooltip links: keep our own styling */
+a[data-wh-icon-added] { padding-left: 0 !important; }
+
+/* Hide scrollbars on chip rows but keep scrolling */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media print {
+  body { background: #fff; color: #000; }
+  header, footer, nav, .no-print { display: none !important; }
 }

@@ -1,69 +1,70 @@
-import Image from "next/image";
+import Link from "next/link";
+import { Route, ScrollText, Skull, Gem, Footprints, BookOpen } from "lucide-react";
+import { getAllDungeons, toSummary } from "@/lib/dungeons";
+import { LevelPicker } from "@/components/home/LevelPicker";
+import { LevelChart } from "@/components/home/LevelChart";
+import { DungeonBrowser } from "@/components/home/DungeonBrowser";
+
+const FEATURES = [
+  { Icon: Footprints, title: "Getting there", text: "Step-by-step travel for Alliance and Horde, with entrance coordinates." },
+  { Icon: Route, title: "The route", text: "Every room in order, with shortcuts, jump-downs and swims marked." },
+  { Icon: ScrollText, title: "Objectives on the way", text: "Quest goals pinned to the exact spot you finish them." },
+  { Icon: Skull, title: "What kills you", text: "Boss and trash mechanics, rated by danger, with the fix." },
+  { Icon: Gem, title: "Loot", text: "Every drop, filterable by your class, with hover tooltips." },
+];
 
 export default function Home() {
+  const dungeons = getAllDungeons().map(toSummary);
+  const newCount = dungeons.filter((d) => d.isNew).length;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <section className="grid items-center gap-8 pb-10 pt-10 sm:pt-14 lg:grid-cols-[1.05fr_1fr] lg:gap-12">
+        <div>
+          <p className="kicker text-gold/80">World of Warcraft: Forever dungeon guide</p>
+          <h1 className="h-display mt-3 text-4xl font-bold leading-[1.1] text-parch sm:text-5xl">
+            Know the dungeon <span className="text-gold">before you pull.</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-5 max-w-xl text-lg leading-relaxed text-parch-2">
+            Routes, shortcuts, quest objectives, boss mechanics and loot for all {dungeons.length} dungeons, including
+            the {newCount} new ones. Written for players running them for the first time.
           </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a href="#dungeons" className="btn-primary">
+              Browse dungeons
+            </a>
+            <Link href="/basics" className="btn-ghost">
+              <BookOpen className="h-4 w-4" /> New to dungeons? Start here
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <LevelPicker dungeons={dungeons} />
+      </section>
+
+      <section aria-label="What each guide covers" className="grid gap-3 pb-12 sm:grid-cols-2 lg:grid-cols-5">
+        {FEATURES.map((f) => (
+          <div key={f.title} className="rounded-xl border border-edge/60 bg-stone/40 p-4">
+            <f.Icon className="h-5 w-5 text-gold" aria-hidden />
+            <p className="mt-2 text-sm font-semibold text-parch">{f.title}</p>
+            <p className="mt-1 text-sm leading-relaxed text-dim">{f.text}</p>
+          </div>
+        ))}
+      </section>
+
+      <section id="by-level" className="scroll-mt-32 pb-14 lg:scroll-mt-20">
+        <div className="mb-4 flex items-end justify-between gap-4">
+          <div>
+            <h2 className="section-title">Dungeons by level</h2>
+            <p className="mt-1 text-sm text-dim">Level ranges come from the in-game Looking for Group tool. Click a bar to open the guide.</p>
+          </div>
         </div>
-      </main>
+        <LevelChart dungeons={dungeons} />
+      </section>
+
+      <section id="dungeons" className="scroll-mt-32 pb-6 lg:scroll-mt-20">
+        <h2 className="section-title mb-4">All dungeons</h2>
+        <DungeonBrowser dungeons={dungeons} />
+      </section>
     </div>
   );
 }
