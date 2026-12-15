@@ -37,7 +37,7 @@ const dungeon: Dungeon = {
     },
     flightPaths: {
       horde: "Undercity",
-      alliance: "None nearby. The closest is Southshore, Hillsbrad Foothills.",
+      alliance: "None nearby. Most Alliance players come through Southshore, Hillsbrad Foothills.",
     },
     routes: [
       {
@@ -73,7 +73,7 @@ const dungeon: Dungeon = {
         from: "Stormwind",
         steps: [
           "Take the boat from Stormwind Harbor to Auberdine.",
-          "Take the Auberdine boat to Menethil Harbor and stay on board: it carries on to Southshore.",
+          "In Auberdine, board the boat for Menethil Harbor and don't get off there: it sails on to Southshore.",
           "From Southshore, follow the Menethil Harbor route above.",
           "Skyborne characters can use the portal in Stormwind to Dalaran instead, which is much closer.",
         ],
@@ -317,11 +317,11 @@ const dungeon: Dungeon = {
       title: "Over the wall",
       kind: "travel",
       text:
-        "Behind the Baron is a low wall with a broken pillar next to it. Hunters and warlocks: dismiss your pet first and summon it again on the other side.",
+        "You leave the arena over the wall behind the Baron, using the broken pillar beside it as a step. Hunters and warlocks: dismiss your pet first and summon it again on the other side.",
       shortcuts: [
         {
           kind: "jump",
-          text: "Jump onto the broken pillar, then over the low wall. This is the way forward.",
+          text: "Hop up on the broken pillar behind the Baron and jump the wall from there. This is the way forward.",
         },
       ],
     },
@@ -361,7 +361,7 @@ const dungeon: Dungeon = {
       title: "Stair tower and window",
       kind: "travel",
       text:
-        "Leave the square through the area with a narrow staircase going up. Come out the far end, turn right and jump through the large window.",
+        "Leave the square past the narrow stairs that climb upward. Exit on the far side, turn right and jump through the large window.",
       objectives: [
         {
           text: "Crest check: climb the tower right after The Abandoned and look at the outside wall at the top",
@@ -479,7 +479,7 @@ const dungeon: Dungeon = {
             "A huge hit that takes nearly half the tank's health, knocks them back and stuns them for a few seconds. While the tank is stunned, he usually goes after another player.",
           danger: "high",
           counter:
-            "Keep the tank's back to a wall and their health near full. Whoever he turns to can kite him (keep running so he can't hit you), drop threat, or take a few hits until the tank is back.",
+            "Keep the tank's back to a wall and their health near full. Whoever he turns to can kite him (keep running so he can't hit you), drop threat (use an ability that makes him lose interest), or take a few hits until the tank is back.",
         },
         {
           name: "Cone and area swings",

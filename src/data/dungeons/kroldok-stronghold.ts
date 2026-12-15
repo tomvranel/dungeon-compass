@@ -19,7 +19,7 @@ const dungeon: Dungeon = {
     "The portal is not behind the big fortress gates. It's in a cave tucked just west of them, on the hill above Sunnyglade (37.5, 37.5).",
     "The stronghold is huge, but you can ride your mount inside. Follow the main cobbled road and skip packs you don't need to fight.",
     "Twilight Peons sprint off to fetch help when you pull them. Slow, stun or kill them first, or they bring half the dungeon.",
-    "Bossman Toof is a gauntlet across two bridges. Once you attack the first two Centurions, Brutes keep coming until he dies, so start it with full mana.",
+    "Bossman Toof is a gauntlet across two bridges. Once you attack the first two Centurions, pairs of Brutes keep coming as you cross, so start with full health and mana.",
     "Most quests need long quest chains in the Riverglades first. Also bring 4 Thick Leather and 12 Iron Bars for the key quest that starts inside.",
   ],
   legacy: {
@@ -82,7 +82,7 @@ const dungeon: Dungeon = {
       name: "Krol'dok Compound Key",
       itemId: 267089,
       mandatory: false,
-      unlocks: "A shortcut inside the stronghold that skips several bosses on the way to Overlord Mugg (for repeat runs)",
+      unlocks: "A shortcut inside the stronghold that skips a few bosses on the way to Overlord Mugg (for repeat runs)",
       howToGet:
         "Loot the Krol'dok Moulding from Tunk the blacksmith inside, hand it to Alphonse Dumas (Farholde Keep) or Kreza Darkthorn (Rog'mar), then finish their follow-up 'Key Ingredients'.",
     },
@@ -123,14 +123,14 @@ const dungeon: Dungeon = {
       kind: "event",
       title: "Bossman Toof's bridge gauntlet",
       description:
-        "Attacking the two Krol'dok Centurions at the first bridge starts the encounter. Bossman Toof then keeps sending pairs of Krol'dok Brutes at you until he dies, so you have to push across both bridges without stopping or running out of mana.",
+        "Attacking the two Krol'dok Centurions at the first bridge starts the encounter. Bossman Toof then keeps sending pairs of Krol'dok Brutes at you, and more can arrive during the boss fight itself. Push across both bridges without stopping, and don't run out of mana.",
       stepId: "s11",
     },
     {
       kind: "unlock",
       title: "Krol'dok Compound Key shortcut",
       description:
-        "On repeat runs, the Krol'dok Compound Key opens a shortcut that skips several bosses and gets you to Overlord Mugg sooner. You can't have it on your first run, because the quest that gives it starts inside.",
+        "On repeat runs, the Krol'dok Compound Key opens a shortcut that skips a few bosses and gets you to Overlord Mugg sooner. You can't have it on your first run, because the quest that gives it starts inside.",
       optional: true,
     },
     {
@@ -287,7 +287,7 @@ const dungeon: Dungeon = {
       shortcuts: [
         {
           kind: "door",
-          text: "Repeat runs only: the Krol'dok Compound Key opens a locked shortcut that skips several bosses on the way to Overlord Mugg. Exactly which door it opens isn't documented yet.",
+          text: "Repeat runs only: the Krol'dok Compound Key opens a locked shortcut that skips a few bosses on the way to Overlord Mugg. Exactly which door it opens isn't documented yet.",
         },
       ],
     },
@@ -500,7 +500,7 @@ const dungeon: Dungeon = {
           spellId: 8599,
           description: "At 30% health he enrages, making all of his attacks stronger.",
           danger: "high",
-          counter: "Save cooldowns for 30% and burn him quickly.",
+          counter: "Save your cooldowns (strong abilities with long recharge times) for 30% and burn him quickly.",
         },
       ],
       strategy: [
@@ -532,7 +532,7 @@ const dungeon: Dungeon = {
           name: "Fear",
           description: "Fears the party, which can send people running into other packs.",
           danger: "high",
-          counter: "Clear all nearby Twilight Peons first. A Shaman's Tremor Totem helps.",
+          counter: "Clear every Twilight Peon nearby first, so nobody gets feared into them.",
         },
         {
           name: "Strike",
@@ -563,7 +563,7 @@ const dungeon: Dungeon = {
           spellId: 1280259,
           description: "Mind-controls a player until their health drops to 50%.",
           danger: "high",
-          counter: "Crowd-control (CC) the charmed player, or hit them gently down to 50%. Don't burst them to death.",
+          counter: "Crowd-control (CC) the charmed player, or damage them slowly down to 50%. Avoid big hits, or you might kill them by accident.",
         },
         {
           name: "Shadow Bolt Volley",
@@ -703,11 +703,11 @@ const dungeon: Dungeon = {
       name: "Twilight Outrider",
       where: "Patrolling the long roads",
       threat: "Mounted hunters in groups of three. Hooked Net roots the tank, then they spread out and shoot with Shoot and Multi-Shot.",
-      counter: "Watch for their patrols. Blessing of Freedom frees a netted tank. Tanks, run right up to them or break line of sight so they come in close.",
+      counter: "Look down the road for their patrols before you pull. A Paladin's Blessing of Freedom frees a netted tank. Tanks, get right up next to them, too close for them to shoot.",
     },
     {
       name: "Twilight Lieutenant",
-      threat: "Disarms its target. A disarmed tank deals less damage and struggles to hold aggro.",
+      threat: "Disarms its target. A disarmed tank has a harder time keeping the enemies' attention (holding aggro).",
       counter: "DPS, hold back for a few seconds while the tank is disarmed.",
     },
     {
@@ -784,7 +784,7 @@ const dungeon: Dungeon = {
   tips: [
     { role: "all", text: "Mount up between pulls. The stronghold is huge, and riding saves a lot of time." },
     { role: "all", text: "If you wipe on Nar'gurk, the adds you already killed stay dead, so the next try is easier." },
-    { role: "tank", text: "Pull Krol'dok Shamans and Twilight Outriders around corners: step out of their sight so they come to you instead of casting or shooting from range." },
+    { role: "tank", text: "Pull Krol'dok Shamans around a corner so they have to walk to you instead of casting from range. With Twilight Outriders, do the opposite: get right up next to them so they can't shoot." },
     { role: "healer", text: "Centurions and Bossman Toof use Mortal Strike, which halves your healing on the tank. Ask the group to kill Shamans fast so the Centurions don't get Bloodlust." },
     { role: "dps", text: "Twilight Peons are always your first target. Slow or stun them the moment they start to run." },
   ],

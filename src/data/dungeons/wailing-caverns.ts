@@ -120,7 +120,7 @@ const dungeon: Dungeon = {
       name: "Serpentbloom",
       faction: "horde",
       minLevel: 14,
-      giver: "Apothecary Zamah, in the Pools of Vision cave under the Spirit Rise, Thunder Bluff",
+      giver: "Apothecary Zamah, in the Pools of Vision, the cave on the Spirit Rise, Thunder Bluff",
       giverNpcId: 3419,
       shareable: true,
       objectives: ["Collect 10 Serpentbloom inside or outside the dungeon"],
@@ -199,7 +199,7 @@ const dungeon: Dungeon = {
         { itemId: 6480, name: "Slick Deviate Leggings" },
       ],
       notes:
-        "Any beast inside or in the outer cave can drop a hide, including Kresh and Skum. It's hard to finish in one run, especially when several people need hides.",
+        "Any beast inside or in the outer cave can drop a hide, including Kresh and Skum. If several of you are collecting, expect to need more than one run.",
     },
     {
       id: 959,

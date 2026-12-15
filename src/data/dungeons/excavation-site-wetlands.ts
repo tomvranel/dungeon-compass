@@ -20,7 +20,7 @@ const dungeon: Dungeon = {
     "The raptor thicket is the hard part. Raptors hide in tall grass, some of them stealthed, call friends when attacked, and their bleeds can kill a cloth-wearer in seconds.",
     "Shadetooth fears the whole group. Clear the grass around his path first, or bring Tremor Totem or Fear Ward, so nobody runs into a hidden pack.",
     "Highland Horror is optional and drops only an Alliance quest item. Skip it unless someone needs Horrors in the Highland.",
-    "The last boss is asleep. Click the Archival Panel by a column to his right to wake him up.",
+    "The last boss is asleep. Use the Archival Panel next to a pillar on his right to wake him up.",
     "Horde: stop at Hammerfall on the way and get Dragonmaw Rumors from Zaruk. Without it you can't get Open the Maw.",
   ],
   legacy: {
@@ -35,7 +35,7 @@ const dungeon: Dungeon = {
       subzone: "Hillside path beside Thelgen Rock",
       coords: [48.1, 56.5],
       description:
-        "A winding path climbs the hill to the left of Thelgen Rock, the spider cave. It starts by the dungeon's meeting stone at about 53.9, 65.4, near the Dun Algaz pass. Follow it up past some spiders (not elite) to the portal.",
+        "Left of Thelgen Rock (the spider cave), a winding path climbs the hill. It starts by the dungeon's meeting stone at about 53.9, 65.4, near the Dun Algaz pass. Follow it up past some spiders (not elite) to the portal.",
     },
     flightPaths: {
       alliance: "Menethil Harbor, Wetlands, or Thelsamar, Loch Modan",
@@ -85,7 +85,7 @@ const dungeon: Dungeon = {
       kind: "summon",
       title: "Archival Panel",
       description:
-        "The Relic Guardian stays dormant until someone clicks the Archival Panel, a titan device by one of the columns to his right. Clear the arena and drink to full first.",
+        "The Relic Guardian sleeps until someone uses the Archival Panel, a titan device next to a pillar on his right. Clear the arena and drink to full first.",
       stepId: "s10",
     },
   ],
@@ -96,8 +96,8 @@ const dungeon: Dungeon = {
       name: "Songblade Search",
       faction: "alliance",
       minLevel: 24,
-      giver: "Dorin Songblade, the armorer in Lakeshire, Redridge Mountains (25.6, 46.6)",
-      objectives: ["Find Daewyn's body in a tent in the Dragonmaw area, just past Shadetooth"],
+      giver: "Dorin Songblade, Lakeshire's armorer, Redridge Mountains (25.6, 46.6)",
+      objectives: ["Find Daewyn's body inside a Dragonmaw tent, just past Shadetooth"],
       turnIn: "Daewyn's body, inside the dungeon. Then take 'Fallen in the Fen' from the body back to Dorin.",
       xp: 6150,
       notes: "Dorin calls the place Whelgar's Excavation Site. He means this dungeon, not the Wetlands area with the same name.",
@@ -206,7 +206,7 @@ const dungeon: Dungeon = {
       title: "Lost Marsh",
       kind: "trash",
       text:
-        "The marsh is full of Elder and Young Crocolisks, Marsh Skulkers and Highland Snapper turtles. Saltspine patrols along the edge of the water, so keep an eye on him while you clear.",
+        "Crocolisks (Elder and Young), Marsh Skulkers and Highland Snapper turtles fill the marsh. Saltspine patrols along the edge of the water, so keep an eye on him while you clear.",
       warnings: [
         "Marsh Skulkers cast Muculent Rot, a disease that lowers your Stamina and Spirit. Cure it if you can.",
         "Skulkers and Elder Crocolisks use Tendon Rip, which slows you a lot.",
@@ -240,7 +240,7 @@ const dungeon: Dungeon = {
       title: "Shadetooth",
       kind: "boss",
       text:
-        "Shadetooth walks the narrow clear path through the whole thicket with two Thicket Hunters. Stay out of his way until you're ready, then fight him at the edge of the thicket.",
+        "Shadetooth walks the narrow clear path through the whole thicket with two Thicket Hunters. Stay out of his way until you're ready, then take him on at the thicket's edge.",
       bossIds: ["shadetooth"],
     },
     {
@@ -300,7 +300,7 @@ const dungeon: Dungeon = {
       title: "Site of the Guardian",
       kind: "boss",
       text:
-        "The Relic Guardian stands dormant in the arena. Clear the area and get everyone to full mana. Then click the Archival Panel, a titan device by one of the columns to the boss's right, to wake him.",
+        "The Relic Guardian stands dormant in the arena. Clear the area and get everyone to full mana. Then use the Archival Panel, a titan device next to a pillar on the boss's right, to wake him.",
       bossIds: ["relic-guardian"],
       objectives: [
         { text: "Click the Archival Panel to start the fight" },
@@ -389,13 +389,13 @@ const dungeon: Dungeon = {
           name: "Enrage",
           description: "At 20% health he attacks 30% faster and hits 15% harder.",
           danger: "medium",
-          counter: "Tank: save a defensive cooldown. Healer: save mana. DPS: finish him fast.",
+          counter: "Tank: save a defensive cooldown (an ability that cuts the damage you take). Healer: save mana. DPS: finish him fast.",
         },
       ],
       adds: "Two Thicket Hunters walk with him.",
       strategy: [
         "Clear the raptors in the grass along his path first. They call for help, so take them one pack at a time.",
-        "Start the fight at the edge of the thicket, away from the grass.",
+        "Fight him on the thicket's edge, away from the grass.",
         "Kill the two Thicket Hunters first, then Shadetooth.",
         "Spread out, and use Tremor Totem or Fear Ward against the fear.",
         "Save cooldowns and mana for his enrage at 20%.",
@@ -442,7 +442,7 @@ const dungeon: Dungeon = {
       location: "Site of the Guardian, at the end of the dungeon",
       summary:
         "A dormant titan guardian you wake up yourself. No adds and no tricks: it just hits hard and tests the tank and healer.",
-      trigger: "Stays dormant until someone clicks the Archival Panel by one of the columns to his right.",
+      trigger: "Sleeps until someone uses the Archival Panel next to a pillar on his right.",
       abilities: [
         {
           name: "Thunderclap",
@@ -503,7 +503,7 @@ const dungeon: Dungeon = {
       name: "Young Riptooth",
       where: "Stalker's Thicket",
       threat: "Packs of three that bite hard with Fatal Bite.",
-      counter: "Kill them one at a time instead of using AoE, so the tank and healer aren't swamped.",
+      counter: "Kill them one at a time instead of using AoE (area attacks), so the tank and healer aren't swamped.",
     },
     {
       name: "Marsh Skulker and Elder Crocolisk",
@@ -584,7 +584,7 @@ const dungeon: Dungeon = {
     },
     {
       role: "dps",
-      text: "Kill raptor packs one target at a time instead of with AoE (area attacks), so the tank and healer don't get overwhelmed.",
+      text: "Kill raptor packs one target at a time instead of with AoE, so the tank and healer don't get overwhelmed.",
     },
     { role: "all", text: "Paladins: Blessing of Freedom frees players from Dragonmaw nets and from Highland Horror's roots." },
   ],

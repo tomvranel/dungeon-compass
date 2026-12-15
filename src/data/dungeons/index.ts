@@ -9,6 +9,8 @@ import d_drowned_city from "./drowned-city";
 import d_excavation_site_wetlands from "./excavation-site-wetlands";
 import d_hall_of_thanes from "./hall-of-thanes";
 import d_kroldok_stronghold from "./kroldok-stronghold";
+import d_lower_blackrock_spire from "./lower-blackrock-spire";
+import d_maraudon from "./maraudon";
 import d_ragefire_chasm from "./ragefire-chasm";
 import d_razorfen_downs from "./razorfen-downs";
 import d_razorfen_kraul from "./razorfen-kraul";
@@ -35,6 +37,8 @@ export const dungeons: Dungeon[] = [
   d_excavation_site_wetlands,
   d_hall_of_thanes,
   d_kroldok_stronghold,
+  d_lower_blackrock_spire,
+  d_maraudon,
   d_ragefire_chasm,
   d_razorfen_downs,
   d_razorfen_kraul,

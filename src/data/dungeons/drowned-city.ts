@@ -476,7 +476,7 @@ const dungeon: Dungeon = {
           spellId: 1282511,
           description: "At 30% health he attacks 30% faster and heals himself over time until he dies.",
           danger: "high",
-          counter: "Save damage cooldowns for 30% and burn him. Tank defensives and attack-speed slows like Thunder Clap help.",
+          counter: "Save your damage cooldowns (strong abilities with long recharge times) for 30% and burn him. Tank defensives and attack-speed slows like Thunder Clap help.",
         },
       ],
       strategy: [
@@ -604,7 +604,7 @@ const dungeon: Dungeon = {
         {
           name: "Bloodbolt",
           spellId: 1283034,
-          description: "AoE damage on the group, cast again and again.",
+          description: "Damage on the whole group, cast again and again.",
           danger: "medium",
           counter: "Healers keep the group topped up. The longer the fight, the more mana this costs.",
         },
@@ -655,7 +655,7 @@ const dungeon: Dungeon = {
         {
           name: "Deluge",
           spellId: 1283233,
-          description: "Troll form: when he gets low he channels AoE damage on the whole group.",
+          description: "Troll form: when he gets low he channels damage on the whole group.",
           danger: "medium",
           counter: "Group heals, Health Potions and Healthstones.",
         },
@@ -704,7 +704,7 @@ const dungeon: Dungeon = {
       adds: "Five or six level 38 Saltscale murlocs (Saltscale Muckdwellers) that also cause bleeds.",
       strategy: [
         "Make sure no other pack is close before you pull.",
-        "AoE the murlocs down first, then kill Umbra.",
+        "Kill the murlocs first with area-of-effect (AoE) attacks that hit them all at once, then kill Umbra.",
       ],
     },
     {

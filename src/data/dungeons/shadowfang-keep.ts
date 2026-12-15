@@ -150,7 +150,7 @@ const dungeon: Dungeon = {
         { itemId: 4534, name: "Steel-clasped Bracers" },
         { itemId: 270030, name: "Tattered Mittens" },
       ],
-      notes: "The book is large and pale, so it stands out on the shelf. Grab it so you don't have to walk back.",
+      notes: "Look for a big book with a light cover on the shelf.",
     },
     {
       id: 1014,
@@ -315,7 +315,6 @@ const dungeon: Dungeon = {
       bossIds: ["commander-springvale"],
       warnings: [
         "Wailing Guardsmen silence everyone in melee range for 5 seconds with Screams of the Past, again and again. Healers, stay out of their reach.",
-        "Tormented Officers curse a random skill with Forsaken Skills. Remove Curse if you can.",
       ],
     },
     {
@@ -350,10 +349,7 @@ const dungeon: Dungeon = {
       text:
         "Go on into the tower. Wolf Master Nandos guards the door to Arugal's room, with four wolves around him. Pull the wolves one at a time. Nandos attacks as soon as the last one dies.",
       bossIds: ["wolf-master-nandos"],
-      warnings: [
-        "Lupine Horrors summon Lupine Delusions. Kill them fast.",
-        "Sons of Arugal cast Arugal's Gift, a curse that deals shadow damage every minute for 5 minutes.",
-      ],
+      warnings: ["Lupine Horrors summon Lupine Delusions. Kill them fast, whether they're trash or called in by Nandos."],
     },
     {
       id: "s12",
@@ -652,7 +648,7 @@ const dungeon: Dungeon = {
   dangers: [
     {
       name: "Shadowfang Moonwalker",
-      where: "Worgen packs early in the keep",
+      where: "Worgen packs throughout the keep",
       threat: "Anti-Magic Shield makes it immune to magic damage for 10 seconds.",
       counter: "Casters switch targets until it fades. Melee keep hitting.",
     },
@@ -670,7 +666,7 @@ const dungeon: Dungeon = {
     },
     {
       name: "Haunted Servitor",
-      where: "Kitchen, dining hall and Springvale's room",
+      where: "Razorclaw's kitchen and Springvale's room",
       threat: "Haunting Spirits is a curse that keeps summoning ghosts to attack the target.",
       counter: "Remove Curse. Otherwise kill the ghosts as they appear.",
     },
@@ -682,20 +678,19 @@ const dungeon: Dungeon = {
     },
     {
       name: "Tormented Officer",
-      where: "Springvale's room",
       threat: "Forsaken Skills is a 5-minute curse that lowers a random skill by 100.",
       counter: "Remove Curse.",
     },
     {
       name: "Lupine Horror",
-      where: "The tower, and called in by Wolf Master Nandos",
+      where: "Late in the keep, and called in by Wolf Master Nandos",
       threat: "Summons Lupine Delusions, which quickly swamp the group.",
       counter: "Kill Lupine Horrors first and fast.",
     },
     {
       name: "Son of Arugal",
-      where: "The tower",
-      threat: "Arugal's Gift deals shadow damage every minute for 5 minutes.",
+      where: "Late in the keep",
+      threat: "Casts Arugal's Gift on players, which deals shadow damage every minute for 5 minutes.",
       counter: "Heal through it. Shadow resistance helps.",
     },
   ],

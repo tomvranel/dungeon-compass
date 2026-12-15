@@ -273,7 +273,7 @@ const dungeon: Dungeon = {
       xp: 11550,
       rewards: [{ itemId: 274041, name: "Document Box" }],
       notes:
-        "Sell the Document Box for 25 gold, or give it to Renzik \"The Shiv\" (Alliance) or Nazgrel (Horde) for a Fractured Insignia. Six insignias combine into the Alcaz Operative Insignia toy, but each character can only earn one.",
+        "Sell the Document Box for 25 gold, or give it to Renzik \"The Shiv\" (Alliance) or Nazgrel (Horde) for a Fractured Insignia. Six insignias combine into the Alcaz Operative Insignia toy. Each character can only get one insignia, so the rest have to come from alts or other players.",
     },
   ],
 
@@ -324,7 +324,7 @@ const dungeon: Dungeon = {
       title: "Defias corridor",
       kind: "trash",
       text:
-        "Walk back to the entrance and take the corridor on the other side (on your left if you face Ca'zass's room from the entrance). Defias fill these cells. Follow the corridor to its end.",
+        "Walk back to the entrance. With Ca'zass's corridor in front of you, turn left. Defias fill this side of the prison. Follow the corridor all the way to its end.",
       objectives: [{ text: "Loot 8 Blood Red Bandanas from the Defias guards", quest: "Blood Red Bandanas" }],
     },
     {
@@ -440,7 +440,7 @@ const dungeon: Dungeon = {
           spellId: 8398,
           description: "Heavy frost damage to the whole group. Her Enchantresses cast it too.",
           danger: "high",
-          counter: "Interrupt as many as you can. Agree on a kick order so interrupts don't overlap.",
+          counter: "Interrupt as many as you can. Agree beforehand who interrupts which cast, so two people don't waste interrupts on the same one.",
         },
         {
           name: "Frost Nova",
@@ -465,7 +465,7 @@ const dungeon: Dungeon = {
       ],
       adds: "Two Strashaz Enchantresses that also cast Frostbolt Volley and Polymorph.",
       strategy: [
-        "Set an interrupt order before the pull. Her Frostbolt Volley and the Enchantresses' volleys all need kicks.",
+        "Set an interrupt order before the pull. Her Frostbolt Volley and the Enchantresses' volleys all need interrupting.",
         "Kill or crowd-control (CC) the two Enchantresses first.",
         "Everyone but the tank stays out of the area around her, where Blizzard and Frost Nova land.",
         "Top the group off between volleys, then finish her.",
@@ -489,7 +489,7 @@ const dungeon: Dungeon = {
           spellId: 16856,
           description: "A big hit on the tank that also reduces the healing they receive.",
           danger: "medium",
-          counter: "Tank cooldowns and steady healing.",
+          counter: "The tank uses defensive cooldowns (strong abilities with long recharge times), and the healer heals steadily.",
         },
       ],
       strategy: [
@@ -710,7 +710,7 @@ const dungeon: Dungeon = {
       slot: "Quest",
       type: "Quest Item",
       source: { kind: "boss", bossId: "the-questioner" },
-      note: "For 'The Man in the Iron Chains'. Only drops if you already have the quest.",
+      note: "For 'The Man in the Iron Chains'. Get the quest from Mason Connery before you kill The Questioner.",
     },
     { itemId: 287025, name: "Enchantresses' Spire", slot: "Two-Hand", type: "Staff", source: { kind: "trash", label: "Strashaz Enchantress" } },
     { itemId: 287017, name: "Chaplain's Mitre", slot: "Head", type: "Cloth", source: { kind: "trash", label: "Dungeon-wide drop" } },
@@ -728,7 +728,7 @@ const dungeon: Dungeon = {
     { role: "all", text: "Bring a Shaman for Tremor Totem if you can. Blazeroar fears everyone except the tank." },
     { role: "tank", text: "In Zarla's first phase, step behind one of the torch-lit stone pillars at the side of the room. She has to walk out of her own Flamestrike to reach you." },
     { role: "healer", text: "Cure Poison and Cure Disease both earn their keep here, for Katerina's Deadly Poison and the Slavering Hounds' diseases." },
-    { role: "dps", text: "Agree on an interrupt order. Enchantress and Ca'zass Frostbolt Volleys and Chaplain heals all need kicks." },
+    { role: "dps", text: "Agree on an interrupt order. Enchantress and Ca'zass Frostbolt Volleys and Chaplain heals all need interrupting." },
     {
       role: "all",
       text: "Horde riding east from Brackenwall: give North Point Tower, the Alliance watchtower in the north of the marsh, a wide berth. Its guards attack Horde on sight.",
