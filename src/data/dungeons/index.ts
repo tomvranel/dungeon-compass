@@ -3,6 +3,7 @@ import type { Dungeon } from "@/lib/types";
 import d_alcaz_prison from "./alcaz-prison";
 import d_blackfathom_deeps from "./blackfathom-deeps";
 import d_blackmaw_hold from "./blackmaw-hold";
+import d_blackrock_depths from "./blackrock-depths";
 import d_city_of_dalaran from "./city-of-dalaran";
 import d_deadmines from "./deadmines";
 import d_dire_maul_east from "./dire-maul-east";
@@ -35,6 +36,7 @@ export const dungeons: Dungeon[] = [
   d_alcaz_prison,
   d_blackfathom_deeps,
   d_blackmaw_hold,
+  d_blackrock_depths,
   d_city_of_dalaran,
   d_deadmines,
   d_dire_maul_east,

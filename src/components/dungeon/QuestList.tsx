@@ -81,7 +81,7 @@ function QuestCard({ q, metas }: { q: Quest; metas: Record<number, ItemMeta> }) 
         {!!q.rewards?.length && (
           <div>
             <dt className="kicker mb-1.5 flex items-center gap-1.5">
-              <Gift className="h-3.5 w-3.5" /> Rewards (choose one)
+              <Gift className="h-3.5 w-3.5" /> Rewards
             </dt>
             <dd className="flex flex-wrap gap-x-4 gap-y-2">
               {q.rewards.map((r, i) => (
