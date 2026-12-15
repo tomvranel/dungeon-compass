@@ -70,11 +70,11 @@ const dungeon: Dungeon = {
   requirements: [
     {
       kind: "item",
-      name: "Crate with Holes, Snufflenose Command Stick and Snufflenose Owner's Manual",
+      name: "Crate with Holes",
       itemId: 5880,
       mandatory: false,
-      unlocks: "Lets you summon a Snufflenose Gopher inside the dungeon to dig up Blueleaf Tubers.",
-      howToGet: "Pick up all three next to Mebok Mizzyrix in Ratchet when you take 'Blueleaf Tubers'.",
+      unlocks: "Summons a Snufflenose Gopher inside the dungeon. Use the Snufflenose Command Stick on it and it digs up Blueleaf Tubers.",
+      howToGet: "Pick it up next to Mebok Mizzyrix in Ratchet when you take 'Blueleaf Tubers', together with the Snufflenose Command Stick and the Snufflenose Owner's Manual lying beside it.",
     },
   ],
 

@@ -5,6 +5,7 @@ import d_blackfathom_deeps from "./blackfathom-deeps";
 import d_blackmaw_hold from "./blackmaw-hold";
 import d_city_of_dalaran from "./city-of-dalaran";
 import d_deadmines from "./deadmines";
+import d_dire_maul_east from "./dire-maul-east";
 import d_drowned_city from "./drowned-city";
 import d_excavation_site_wetlands from "./excavation-site-wetlands";
 import d_gnomeregan from "./gnomeregan";
@@ -36,6 +37,7 @@ export const dungeons: Dungeon[] = [
   d_blackmaw_hold,
   d_city_of_dalaran,
   d_deadmines,
+  d_dire_maul_east,
   d_drowned_city,
   d_excavation_site_wetlands,
   d_gnomeregan,

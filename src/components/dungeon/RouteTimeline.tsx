@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Check, RotateCcw, Play, TriangleAlert, ScrollText, ChevronRight, Info } from "lucide-react";
-import type { FactionScope, RouteStep } from "@/lib/types";
+import type { FactionScope, RouteStep, StepObjective } from "@/lib/types";
 import { useFaction, useHydrated, useStore } from "@/lib/store";
 import { cn } from "@/lib/cn";
 import { SHORTCUT_META, STEP_ICON, STEP_LABEL } from "./icons";
@@ -14,6 +14,17 @@ export const EMPTY_PROGRESS: RouteProgress = { steps: [], obj: [] };
 export function visibleForFaction(questFaction: FactionScope | undefined, pref: string) {
   if (!questFaction || pref === "any" || questFaction === "both") return true;
   return questFaction === pref;
+}
+
+/**
+ * Which faction an objective is for. An explicit "Alliance…" / "Horde…" at the start of its text wins:
+ * quests that exist for both factions under one name map to "both", but their pick-up and turn-in
+ * lines still name one side's quest giver.
+ */
+export function objectiveFaction(o: StepObjective, questFactions: Record<string, FactionScope>): FactionScope | undefined {
+  const m = /^(Alliance|Horde)\b/.exec(o.text);
+  if (m) return m[1] === "Alliance" ? "alliance" : "horde";
+  return o.quest ? questFactions[o.quest] : undefined;
 }
 
 export function RouteTimeline({
@@ -106,7 +117,7 @@ export function RouteTimeline({
           const done = p.steps.includes(s.id);
           const isLast = i === steps.length - 1;
           const objectives = (s.objectives ?? []).map((o, oi) => ({ o, key: `${s.id}:${oi}` }));
-          const shownObjectives = objectives.filter(({ o }) => visibleForFaction(o.quest ? questFactions[o.quest] : undefined, fac));
+          const shownObjectives = objectives.filter(({ o }) => visibleForFaction(objectiveFaction(o, questFactions), fac));
           const hidden = objectives.length - shownObjectives.length;
           return (
             <li key={s.id} id={`step-${s.id}`} className="relative scroll-mt-40 pb-5 pl-12 sm:pl-16 lg:scroll-mt-24">

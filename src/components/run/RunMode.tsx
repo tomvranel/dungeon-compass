@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Check, X, TriangleAlert, ScrollText, Sun, RotateCcw, Skull } from "lucide-react";
 import type { Boss, FactionScope, RouteStep } from "@/lib/types";
 import { useFaction, useHydrated, useStore } from "@/lib/store";
-import { EMPTY_PROGRESS, routeKey, visibleForFaction, type RouteProgress } from "@/components/dungeon/RouteTimeline";
+import { EMPTY_PROGRESS, objectiveFaction, routeKey, visibleForFaction, type RouteProgress } from "@/components/dungeon/RouteTimeline";
 import { SHORTCUT_META, STEP_ICON, STEP_LABEL } from "@/components/dungeon/icons";
 import { cn } from "@/lib/cn";
 
@@ -90,7 +90,7 @@ export function RunMode({
   const doneCount = steps.filter((s) => p.steps.includes(s.id)).length;
   const objectives = (step.objectives ?? [])
     .map((o, oi) => ({ o, key: `${step.id}:${oi}` }))
-    .filter(({ o }) => visibleForFaction(o.quest ? questFactions[o.quest] : undefined, fac));
+    .filter(({ o }) => visibleForFaction(objectiveFaction(o, questFactions), fac));
   const stepBosses = (step.bossIds ?? []).map((id) => bosses.find((b) => b.id === id)).filter(Boolean) as Boss[];
 
   return (

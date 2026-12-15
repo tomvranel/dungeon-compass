@@ -306,6 +306,12 @@ const dungeon: Dungeon = {
       kind: "entrance",
       text:
         "Ride to the Valley of Spears in Desolace and go through the big stone door on the west side of the valley (38, 58). Pick up your quests on the way. Most come from Nijel's Point or Shadowprey Village, and Cavindra is waiting in the caves ahead.",
+      objectives: [
+        {
+          text: "Accept Legends of Maraudon from Cavindra, who stands in a blue pool in the outer caves",
+          quest: "Legends of Maraudon",
+        },
+      ],
     },
     {
       id: "s2",
@@ -314,7 +320,6 @@ const dungeon: Dungeon = {
       text:
         "Follow the tunnels down past level 40+ elites until the path splits by two statues. Right, with orange crystals, leads to the orange portal. Left, with purple crystals, leads to the purple portal. The middle path leads to the Scepter teleport room. On a first run, go right.",
       objectives: [
-        { text: "Accept Legends of Maraudon from Cavindra", quest: "Legends of Maraudon" },
         { text: "Collect 10 Shadowshard Fragments from Shadowshard Rumblers and Smashers", quest: "Shadowshard Fragments" },
         {
           text: "Fill your Coated Cerulean Vial at a pool with orange crystals on the right-hand path (not Cavindra's blue pool)",

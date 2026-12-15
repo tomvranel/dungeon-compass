@@ -5256,6 +5256,16 @@
   "type": "Cloth",
   "bind": "BoE"
  },
+ "14326": {
+  "name": "Resplendent Robes",
+  "quality": 2,
+  "icon": "inv_chest_cloth_25",
+  "ilvl": 63,
+  "reqLevel": 58,
+  "slot": "Chest",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
  "14340": {
   "name": "Freezing Lich Robes",
   "quality": 3,
@@ -5693,6 +5703,16 @@
   "type": "Leather",
   "bind": "BoP"
  },
+ "14811": {
+  "name": "Warstrike Chestguard",
+  "quality": 2,
+  "icon": "inv_chest_chain_05",
+  "ilvl": 64,
+  "reqLevel": 59,
+  "slot": "Chest",
+  "type": "Mail",
+  "bind": "BoE"
+ },
  "15109": {
   "name": "Staff of Soran'ruk",
   "quality": 3,
@@ -5871,6 +5891,16 @@
   "reqLevel": 57,
   "slot": "Chest",
   "type": "Leather",
+  "bind": "BoE"
+ },
+ "15988": {
+  "name": "Resplendent Orb",
+  "quality": 2,
+  "icon": "inv_misc_orb_03",
+  "ilvl": 63,
+  "reqLevel": 58,
+  "slot": "Held In Off-hand",
+  "type": "",
   "bind": "BoE"
  },
  "16216": {
@@ -6819,6 +6849,370 @@
   "type": "Mail",
   "bind": "BoP"
  },
+ "18249": {
+  "name": "Crescent Key",
+  "quality": 1,
+  "icon": "inv_misc_key_10",
+  "ilvl": 1,
+  "bind": "BoP"
+ },
+ "18267": {
+  "name": "Recipe: Runn Tum Tuber Surprise",
+  "quality": 2,
+  "icon": "inv_scroll_03",
+  "ilvl": 55,
+  "reqLevel": 35,
+  "bind": "BoP"
+ },
+ "18289": {
+  "name": "Barbed Thorn Necklace",
+  "quality": 3,
+  "icon": "inv_jewelry_necklace_09",
+  "ilvl": 56,
+  "reqLevel": 51,
+  "slot": "Neck",
+  "type": "",
+  "bind": "BoE"
+ },
+ "18295": {
+  "name": "Phasing Boots",
+  "quality": 3,
+  "icon": "inv_boots_06",
+  "ilvl": 55,
+  "reqLevel": 50,
+  "slot": "Feet",
+  "type": "Cloth",
+  "bind": "BoE"
+ },
+ "18296": {
+  "name": "Marksman Bands",
+  "quality": 3,
+  "icon": "inv_bracer_06",
+  "ilvl": 56,
+  "reqLevel": 51,
+  "slot": "Wrist",
+  "type": "Mail",
+  "bind": "BoE"
+ },
+ "18298": {
+  "name": "Unbridled Leggings",
+  "quality": 3,
+  "icon": "inv_pants_11",
+  "ilvl": 56,
+  "reqLevel": 51,
+  "slot": "Legs",
+  "type": "Leather",
+  "bind": "BoE"
+ },
+ "18301": {
+  "name": "Lethtendris's Wand",
+  "quality": 3,
+  "icon": "inv_wand_06",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Ranged",
+  "type": "Wand",
+  "bind": "BoP"
+ },
+ "18302": {
+  "name": "Band of Vigor",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_20",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18303": {
+  "name": "Nimble Buckler",
+  "quality": 2,
+  "icon": "inv_shield_10",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Off Hand",
+  "type": "Shield",
+  "bind": "BoP"
+ },
+ "18304": {
+  "name": "Greenroot Mail",
+  "quality": 2,
+  "icon": "inv_chest_plate07",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Chest",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "18305": {
+  "name": "Breakwater Legguards",
+  "quality": 3,
+  "icon": "inv_pants_04",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Legs",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "18306": {
+  "name": "Gloves of Shadowy Mist",
+  "quality": 3,
+  "icon": "inv_gauntlets_22",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Hands",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "18307": {
+  "name": "Riptide Shoes",
+  "quality": 3,
+  "icon": "inv_boots_05",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Feet",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "18308": {
+  "name": "Clever Hat",
+  "quality": 3,
+  "icon": "inv_helmet_51",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "18309": {
+  "name": "Gloves of Restoration",
+  "quality": 3,
+  "icon": "inv_gauntlets_20",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Hands",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "18310": {
+  "name": "Fiendish Machete",
+  "quality": 3,
+  "icon": "inv_sword_18",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "One-Hand",
+  "type": "Sword",
+  "bind": "BoP"
+ },
+ "18311": {
+  "name": "Quel'dorai Channeling Rod",
+  "quality": 3,
+  "icon": "inv_staff_14",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Two-Hand",
+  "type": "Staff",
+  "bind": "BoP"
+ },
+ "18312": {
+  "name": "Energized Chestplate",
+  "quality": 3,
+  "icon": "inv_chest_plate11",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Chest",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "18313": {
+  "name": "Helm of Awareness",
+  "quality": 3,
+  "icon": "inv_helmet_19",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Head",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "18314": {
+  "name": "Ring of Demonic Guile",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_31",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18315": {
+  "name": "Ring of Demonic Potency",
+  "quality": 3,
+  "icon": "inv_jewelry_ring_28",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Finger",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18316": {
+  "name": "Obsidian Bauble",
+  "quality": 3,
+  "icon": "inv_misc_orb_04",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Held In Off-hand",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18317": {
+  "name": "Tempest Talisman",
+  "quality": 3,
+  "icon": "inv_jewelry_necklace_03",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Neck",
+  "type": "",
+  "bind": "BoP"
+ },
+ "18318": {
+  "name": "Merciful Greaves",
+  "quality": 3,
+  "icon": "inv_boots_01",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Feet",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "18319": {
+  "name": "Fervent Helm",
+  "quality": 3,
+  "icon": "inv_helmet_38",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Head",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "18320": {
+  "name": "Demondash Spaulders",
+  "quality": 3,
+  "icon": "inv_shoulder_23",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Shoulder",
+  "type": "Mail",
+  "bind": "BoP"
+ },
+ "18321": {
+  "name": "Energetic Rod",
+  "quality": 3,
+  "icon": "inv_mace_13",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Main Hand",
+  "type": "Mace",
+  "bind": "BoP"
+ },
+ "18322": {
+  "name": "Waterspout Boots",
+  "quality": 3,
+  "icon": "inv_boots_08",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Feet",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "18323": {
+  "name": "Satyr's Bow",
+  "quality": 3,
+  "icon": "inv_weapon_bow_03",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Ranged",
+  "type": "Bow",
+  "bind": "BoP"
+ },
+ "18324": {
+  "name": "Waveslicer",
+  "quality": 3,
+  "icon": "inv_axe_17",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Two-Hand",
+  "type": "Axe",
+  "bind": "BoP"
+ },
+ "18325": {
+  "name": "Felhide Cap",
+  "quality": 3,
+  "icon": "inv_helmet_31",
+  "ilvl": 58,
+  "reqLevel": 53,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoP"
+ },
+ "18326": {
+  "name": "Razor Gauntlets",
+  "quality": 3,
+  "icon": "inv_gauntlets_31",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Hands",
+  "type": "Plate",
+  "bind": "BoP"
+ },
+ "18327": {
+  "name": "Whipvine Cord",
+  "quality": 3,
+  "icon": "inv_belt_17",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "slot": "Waist",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
+ "18328": {
+  "name": "Shadewood Cloak",
+  "quality": 3,
+  "icon": "inv_misc_cape_17",
+  "ilvl": 59,
+  "reqLevel": 54,
+  "bind": "BoP"
+ },
+ "18332": {
+  "name": "Libram of Rapidity",
+  "quality": 2,
+  "icon": "inv_misc_book_02",
+  "ilvl": 50,
+  "reqLevel": 50
+ },
+ "18333": {
+  "name": "Libram of Focus",
+  "quality": 2,
+  "icon": "inv_misc_book_04",
+  "ilvl": 50,
+  "reqLevel": 50
+ },
+ "18334": {
+  "name": "Libram of Protection",
+  "quality": 2,
+  "icon": "inv_misc_book_11",
+  "ilvl": 50,
+  "reqLevel": 50
+ },
+ "18354": {
+  "name": "Pimgib's Collar",
+  "quality": 3,
+  "icon": "inv_jewelry_amulet_05",
+  "ilvl": 60,
+  "reqLevel": 55,
+  "slot": "Trinket",
+  "type": "",
+  "bind": "BoP"
+ },
  "18657": {
   "name": "Schematic: Hyper-Radiant Flame Reflector",
   "quality": 2,
@@ -7441,6 +7835,16 @@
   "type": "Cloth",
   "bind": "BoP"
  },
+ "22304": {
+  "name": "Ironweave Gloves",
+  "quality": 3,
+  "icon": "inv_gauntlets_27",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Hands",
+  "type": "Cloth",
+  "bind": "BoP"
+ },
  "22306": {
   "name": "Ironweave Belt",
   "quality": 3,
@@ -7469,6 +7873,26 @@
   "reqLevel": 56,
   "slot": "Wrist",
   "type": "Cloth",
+  "bind": "BoP"
+ },
+ "22314": {
+  "name": "Huntsman's Harpoon",
+  "quality": 3,
+  "icon": "inv_spear_06",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Two-Hand",
+  "type": "Polearm",
+  "bind": "BoP"
+ },
+ "22315": {
+  "name": "Hammer of Revitalization",
+  "quality": 3,
+  "icon": "inv_hammer_02",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Main Hand",
+  "type": "Mace",
   "bind": "BoP"
  },
  "22319": {
@@ -7619,6 +8043,16 @@
   "type": "Mail",
   "bind": "BoP"
  },
+ "22345": {
+  "name": "Totem of Tides",
+  "quality": 3,
+  "icon": "inv_relics_totemofrebirth",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Relic",
+  "type": "Totem",
+  "bind": "BoP"
+ },
  "22394": {
   "name": "Staff of Metanoia",
   "quality": 3,
@@ -7639,6 +8073,16 @@
   "type": "Idol",
   "bind": "BoP"
  },
+ "22401": {
+  "name": "Libram of Hope",
+  "quality": 3,
+  "icon": "inv_relics_libramofhope",
+  "ilvl": 62,
+  "reqLevel": 57,
+  "slot": "Relic",
+  "type": "Libram",
+  "bind": "BoP"
+ },
  "22433": {
   "name": "Don Mauricio's Band of Domination",
   "quality": 3,
@@ -7656,6 +8100,16 @@
   "ilvl": 52,
   "slot": "Two-Hand",
   "type": "Staff",
+  "bind": "BoP"
+ },
+ "22472": {
+  "name": "Boots of Ferocity",
+  "quality": 3,
+  "icon": "inv_boots_08",
+  "ilvl": 61,
+  "reqLevel": 56,
+  "slot": "Feet",
+  "type": "Leather",
   "bind": "BoP"
  },
  "23169": {
@@ -7808,6 +8262,16 @@
   "icon": "jewelcrafting_uncut-epic-gem_color1",
   "ilvl": 1,
   "bind": "Quest"
+ },
+ "252891": {
+  "name": "Pattern: Living Crown",
+  "quality": 4,
+  "icon": "inv_scroll_06",
+  "ilvl": 60,
+  "reqLevel": 56,
+  "slot": "Head",
+  "type": "Leather",
+  "bind": "BoE"
  },
  "252893": {
   "name": "Pattern: Timbermaw Tunic",
@@ -10854,6 +11318,13 @@
   "slot": "Hands",
   "type": "Plate",
   "bind": "BoP"
+ },
+ "282712": {
+  "name": "Libram of Binding",
+  "quality": 2,
+  "icon": "inv_misc_book_07",
+  "ilvl": 50,
+  "reqLevel": 50
  },
  "284715": {
   "name": "First Mate Band",

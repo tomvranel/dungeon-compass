@@ -280,7 +280,7 @@ const dungeon: Dungeon = {
       title: "Top of the pyramid",
       kind: "event",
       text:
-        "Go back to the main path and climb the big pyramid in the middle of the city. Sergeant Bly and his adventurers are locked in cages at the top. In Classic you kill the Sandfury Executioner up here and use his Executioner's Key on a cage. Freeing them starts the stairs event right away.",
+        "Next, head for the big pyramid and climb to the top. Sergeant Bly and his adventurers are locked in cages up there. In Classic you kill the Sandfury Executioner up here and use his Executioner's Key on a cage. Freeing them starts the stairs event right away.",
       objectives: [{ text: "Free Sergeant Bly's crew from their cages (Classic: use the Executioner's Key)" }],
       warnings: ["The waves start the moment a cage opens. Get to full health and mana first, and keep everyone at the top."],
     },
