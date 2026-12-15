@@ -101,7 +101,7 @@ const dungeon: Dungeon = {
       kind: "summon",
       title: "Black Guard Swordsmith",
       description:
-        "A parchment called Blacksmithing Plans lies to the right of the first ziggurat's stairs. Trying to pick it up summons the Black Guard Swordsmith. He usually shows up as a surprise add when someone clicks it mid-pull, so only click it on purpose with the area clear.",
+        "A parchment called Blacksmithing Plans lies to the right of the stairs of the second ziggurat, Baroness Anastari's. Trying to pick it up summons the Black Guard Swordsmith. He usually shows up as a surprise add when someone clicks it mid-pull, so only click it on purpose with the area clear.",
       stepId: "s4",
       optional: true,
     },
@@ -278,13 +278,12 @@ const dungeon: Dungeon = {
       title: "First ziggurat: Nerub'enkan",
       kind: "boss",
       text:
-        "Nerub'enkan guards the top of the first, smaller ziggurat, off to the left. Clear the packs around it, then pull him. Afterwards, go inside and kill every Thuzadin Acolyte. Blacksmithing Plans to the right of the ziggurat's stairs summon the Black Guard Swordsmith.",
-      bossIds: ["nerubenkan", "black-guard-swordsmith"],
+        "Nerub'enkan guards the top of the first, smaller ziggurat, off to the left. Clear the packs around it, then pull him. Afterwards, go inside and kill every Thuzadin Acolyte.",
+      bossIds: ["nerubenkan"],
       objectives: [
         { text: "Kill every Thuzadin Acolyte inside (ziggurat 1 of 3)" },
         { text: "Look for the small box with Scourge Data. It spawns in one of the three ziggurats.", quest: "The Active Agent" },
       ],
-      warnings: ["Don't let anyone click the Blacksmithing Plans by the stairs in the middle of a pull."],
     },
     {
       id: "s5",
@@ -300,9 +299,10 @@ const dungeon: Dungeon = {
       title: "Second ziggurat: Baroness Anastari",
       kind: "boss",
       text:
-        "Baroness Anastari, a banshee, waits on top of the second ziggurat. Kill her, then clear every Thuzadin Acolyte inside.",
-      bossIds: ["baroness-anastari"],
+        "Baroness Anastari, a banshee, waits on top of the second ziggurat. Kill her, then clear every Thuzadin Acolyte inside. Blacksmithing Plans to the right of this ziggurat's stairs summon the Black Guard Swordsmith.",
+      bossIds: ["baroness-anastari", "black-guard-swordsmith"],
       objectives: [{ text: "Kill every Thuzadin Acolyte inside (ziggurat 2 of 3)" }],
+      warnings: ["Don't let anyone click the Blacksmithing Plans by the stairs in the middle of a pull."],
     },
     {
       id: "s7",
@@ -427,9 +427,9 @@ const dungeon: Dungeon = {
       id: "black-guard-swordsmith",
       name: "Black Guard Swordsmith",
       kind: "event",
-      location: "Summoned to the right of the first ziggurat's stairs",
+      location: "Summoned to the right of Baroness Anastari's ziggurat stairs",
       summary: "Usually a surprise add when someone clicks his plans mid-pull. Summon him on purpose and he's an easy kill.",
-      trigger: "Spawns when someone tries to pick up the Blacksmithing Plans to the right of the first ziggurat's stairs.",
+      trigger: "Spawns when someone tries to pick up the Blacksmithing Plans to the right of Baroness Anastari's ziggurat stairs.",
       abilities: [],
       strategy: [
         "Don't click the plans during a fight.",

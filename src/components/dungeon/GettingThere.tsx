@@ -3,10 +3,12 @@
 import { MapPin, Plane, TriangleAlert, Navigation, Copy, Check } from "lucide-react";
 import { useState } from "react";
 import type { GettingThere as GT } from "@/lib/types";
+import type { Img } from "@/lib/visuals";
 import { useFaction, useHydrated } from "@/lib/store";
 import { FactionBadge } from "@/components/Badges";
+import { PhotoStrip } from "@/components/visuals/Photos";
 
-export function GettingThere({ data, name }: { data: GT; name: string }) {
+export function GettingThere({ data, name, photos }: { data: GT; name: string; photos?: Img[] }) {
   const [faction] = useFaction();
   const hydrated = useHydrated();
   const fac = hydrated ? faction : "any";
@@ -16,7 +18,7 @@ export function GettingThere({ data, name }: { data: GT; name: string }) {
   const way = coords ? `/way ${data.entrance.zone} ${coords[0]} ${coords[1]} ${name} entrance` : null;
 
   return (
-    <div className="grid gap-4 lg:grid-cols-[1fr_1.35fr]">
+    <div className="grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)]">
       <div className="space-y-4">
         <div className="card p-5">
           <p className="kicker mb-2 flex items-center gap-1.5">
@@ -49,6 +51,7 @@ export function GettingThere({ data, name }: { data: GT; name: string }) {
             </div>
           )}
           <p className="mt-3 leading-relaxed text-parch-2">{data.entrance.description}</p>
+          {!!photos?.length && <PhotoStrip images={photos} className="mt-4" />}
         </div>
 
         {data.flightPaths && (data.flightPaths.alliance || data.flightPaths.horde) && (

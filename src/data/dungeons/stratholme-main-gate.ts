@@ -246,7 +246,7 @@ const dungeon: Dungeon = {
       title: "Main Gate",
       kind: "entrance",
       text:
-        "Cross the bridge and go through the Main Gate. The rare Skul sometimes waits just inside. All quests here start outside, so have them with you: two from Light's Hope Chapel, The Restless Souls from Terrordale and Of Love and Family from Caer Darrow.",
+        "Cross the bridge and go through the Main Gate. The rare Skul sometimes wanders the first streets inside. All quests here start outside, so have them with you: two from Light's Hope Chapel, The Restless Souls from Terrordale and Of Love and Family from Caer Darrow.",
       bossIds: ["skul"],
       objectives: [
         { text: "Accept The Great Ezra Grimm from Smokey LaRue", quest: "The Great Ezra Grimm" },
@@ -361,9 +361,10 @@ const dungeon: Dungeon = {
       title: "Archivist Galford's library",
       kind: "boss",
       text:
-        "Near the end of the Bastion, Archivist Galford guards his library across from the last hall. Kill him, then click the Scarlet Archive on the table behind him to burn the room. The Unfinished Painting hangs on a wall here.",
+        "Near the end of the Bastion, open the door to the Hall of High Command with The Scarlet Key. Archivist Galford guards his library off this hall, across from the last chamber. Kill him, then click the Scarlet Archive on the table behind him to burn the room. The Unfinished Painting hangs on a wall here.",
       bossIds: ["archivist-galford"],
       objectives: [
+        { text: "Open the Hall of High Command with The Scarlet Key" },
         { text: "Kill Archivist Galford", quest: "The Archivist" },
         { text: "Burn the Scarlet Archive", quest: "The Archivist" },
         { text: "Take Of Love and Family from the Unfinished Painting", quest: "Of Love and Family" },
@@ -371,13 +372,12 @@ const dungeon: Dungeon = {
     },
     {
       id: "s12",
-      title: "Hall of High Command",
+      title: "The Crimson Throne",
       kind: "boss",
       text:
-        "Open the Hall of High Command across the way with The Scarlet Key. Clear the waves of Crusaders, then fight Grand Crusader Dathrohan. Partway through he turns into Balnazzar.",
+        "The last chamber is across the hall from the library. Clear the waves of Crusaders, then fight Grand Crusader Dathrohan. Partway through he turns into Balnazzar.",
       bossIds: ["balnazzar"],
       objectives: [
-        { text: "Open the Hall of High Command with The Scarlet Key" },
         { text: "Kill Balnazzar and loot the Head of Balnazzar (only if The Archivist is handed in)", quest: "The Truth Comes Crashing Down" },
       ],
     },
@@ -418,7 +418,7 @@ const dungeon: Dungeon = {
       id: "skul",
       name: "Skul",
       kind: "rare",
-      location: "Just inside the Main Gate",
+      location: "The first streets inside the Main Gate",
       summary: "A rare spawn by the entrance. Groups that come in through the Service Entrance never pass him.",
       abilities: [],
       strategy: ["Tank and spank: the tank holds him and everyone hits him.", "Interrupt his casts whenever you can."],
@@ -614,7 +614,7 @@ const dungeon: Dungeon = {
       id: "archivist-galford",
       name: "Archivist Galford",
       kind: "boss",
-      location: "His library near the end of the Bastion, across from the Hall of High Command",
+      location: "His library off the Hall of High Command, across from the Crimson Throne",
       summary: "A fire caster whose spells hit several people at once.",
       abilities: [
         {
@@ -636,7 +636,7 @@ const dungeon: Dungeon = {
       name: "Grand Crusader Dathrohan / Balnazzar",
       creatureType: "Demon (dreadlord)",
       kind: "final",
-      location: "The Hall of High Command at the end of the Scarlet Bastion",
+      location: "The Crimson Throne, at the end of the Hall of High Command",
       summary: "Grand Crusader Dathrohan is an easy fight until he drops his disguise and becomes the dreadlord Balnazzar.",
       abilities: [
         {

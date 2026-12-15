@@ -35,6 +35,7 @@ import { RouteTimeline } from "@/components/dungeon/RouteTimeline";
 import { LootTable } from "@/components/dungeon/LootTable";
 import { QuestList } from "@/components/dungeon/QuestList";
 import { GettingThere } from "@/components/dungeon/GettingThere";
+import { getVisuals } from "@/data/visuals";
 import { SectionNav, type NavItem } from "@/components/dungeon/SectionNav";
 import { WhLink } from "@/components/WhLink";
 import { SITE } from "@/lib/site";
@@ -111,6 +112,7 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
   });
 
   const questFactions = questFactionMap(d);
+  const visuals = getVisuals(d.slug);
   const bossLite = d.bosses.map((b) => ({ id: b.id, name: b.name, kind: b.kind }));
   const routeOrder = d.route.flatMap((s) => s.bossIds ?? []);
   const bossesInOrder = [...d.bosses].sort((a, b) => {
@@ -225,7 +227,7 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
 
       <SectionNav items={nav} variant="bar" />
 
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_15rem]">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_15rem]">
         <div className="min-w-0">
           <Section id="overview" title="Overview">
             {d.classicSources && (
@@ -315,7 +317,7 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
           </Section>
 
           <Section id="getting-there" title="Getting there">
-            <GettingThere data={d.gettingThere} name={d.name} />
+            <GettingThere data={d.gettingThere} name={d.name} photos={visuals?.entrance} />
           </Section>
 
           <Section
@@ -375,7 +377,7 @@ export default async function DungeonPage({ params }: PageProps<"/dungeons/[slug
             title="The route"
             intro="Follow the steps in order. Tick a step's circle when it's done and tick objectives as you finish them. Your progress is saved in this browser."
           >
-            <RouteTimeline slug={d.slug} steps={d.route} bosses={bossLite} questFactions={questFactions} />
+            <RouteTimeline slug={d.slug} steps={d.route} bosses={bossLite} questFactions={questFactions} visuals={visuals} />
           </Section>
 
           <Section id="bosses" title="Bosses" intro="Abilities are sorted by how likely they are to wipe your group.">

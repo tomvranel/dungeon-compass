@@ -423,7 +423,7 @@ const dungeon: Dungeon = {
       title: "The Viewing Room",
       kind: "event",
       text:
-        "Go back up and open the Viewing Room door with the key. The room is full of neutral Scholomance students. Vectus and Marduk Blackpool (north-east corner) only fight groups that are on their quests. Place Dawn's Gambit here if you have it, then kill Vectus.",
+        "Go back up and open the Viewing Room door with the key. The room is full of neutral Scholomance students. Vectus and Marduk Blackpool only fight groups that are on their quests. Place Dawn's Gambit here if you have it, then kill Vectus.",
       bossIds: ["vectus", "marduk-blackpool"],
       objectives: [
         { text: "Open the Viewing Room door with the Viewing Room Key" },
