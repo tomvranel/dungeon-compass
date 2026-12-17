@@ -1,6 +1,6 @@
 /**
  * Maps and screenshots for a guide. They live apart from the guide text because most of them are
- * third-party images: the files under public/visuals stay out of git until their use is cleared.
+ * third-party images, each credited to where it came from.
  */
 
 /** Where an image came from. */

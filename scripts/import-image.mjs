@@ -1,6 +1,6 @@
 // Converts a downloaded image into a web-ready WebP under public/visuals/<slug>/ and prints its entry.
 // Usage: node scripts/import-image.mjs <input file> <slug> <name> [--max 1400] [--quality 80]
-// public/visuals is git-ignored: third-party images stay out of the repo until their use is cleared.
+// Add the printed src, width and height to the guide's visuals data, with a credit to where the image came from.
 import { mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";

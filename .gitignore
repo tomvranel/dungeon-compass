@@ -42,6 +42,3 @@ next-env.d.ts
 
 # local tooling
 /.claude/
-
-# Third-party images for the visuals pilot: keep out of git until their copyright is cleared
-/public/visuals/
