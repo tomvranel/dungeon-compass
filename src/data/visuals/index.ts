@@ -1,5 +1,5 @@
-// Server-only: reads the file system to leave out any image that isn't on disk. The image files are
-// git-ignored until their use is cleared, so a build from git shows the guides without them.
+// Server-only: reads the file system to leave out any image whose file is missing, so a mistyped path drops that
+// image instead of showing a broken one.
 // When you add a guide's maps (<slug>.ts) or screenshots (<slug>.photos.ts), import them and add the guide to `all`.
 import { existsSync } from "node:fs";
 import { join } from "node:path";
